@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-26T15:27:41.061Z",
-  "ultima_execucao": "2026-11-26T15:27:17.730Z",
+  "atualizado_em": "2026-11-28T14:39:00.397Z",
+  "ultima_execucao": "2026-11-28T14:19:34.765Z",
   "uf": "MG",
   "casa": "cm-arinos",
   "orgao": "Câmara Municipal de Arinos",
   "host": "sapl.arinos.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-26"
+    "fim": "2026-11-28"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Arinos (API REST pública)",
       "url": "https://sapl.arinos.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Arinos",
-      "acessado_em": "2026-11-26"
+      "acessado_em": "2026-11-28"
     }
   ],
   "robots": {
-    "sapl.arinos.mg.leg.br": null
+    "sapl.arinos.mg.leg.br": {
+      "lido_em": "2026-11-28T14:19:34.765Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 329,
+    "proposicoes": 337,
     "normas": 591,
     "sessoes": 100,
     "itens_pauta": 109,
@@ -195,7 +202,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-05T23:14:45.068Z",
+      "legislaturas": "2026-11-28T14:39:00.397Z",
       "tipos_resultado": "2026-11-05T23:15:45.877Z",
       "tipos_materia": "2026-11-05T23:16:48.372Z",
       "mandatos": "2026-11-05T23:17:47.915Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-11-05T23:33:05.422Z",
       "autores": "2026-11-05T23:34:04.748Z"
     },
-    "ultima_requisicao": "2026-11-26T15:27:17.730Z",
+    "ultima_requisicao": "2026-11-28T14:38:58.569Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
