@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-27T21:14:26.207Z",
-  "ultima_execucao": "2026-11-27T21:10:27.779Z",
+  "atualizado_em": "2026-11-28T19:52:04.917Z",
+  "ultima_execucao": "2026-11-28T19:48:12.524Z",
   "uf": "DF",
   "casa": "cldf",
   "orgao": "Câmara Legislativa do Distrito Federal (CLDF)",
@@ -8,7 +8,7 @@
     "anos": [
       2026
     ],
-    "fim": "2026-11-27"
+    "fim": "2026-11-28"
   },
   "modo": "incremental",
   "fontes": [
@@ -16,20 +16,20 @@
       "titulo": "API pública do Processo Legislativo Eletrônico (PLe) da CLDF",
       "url": "https://ple.cl.df.gov.br/pleservico/api/public",
       "orgao": "Câmara Legislativa do Distrito Federal (CLDF)",
-      "acessado_em": "2026-11-27"
+      "acessado_em": "2026-11-28"
     },
     {
       "titulo": "Documentação da API (Portal de Dados Abertos da CLDF)",
       "url": "https://dados.cl.df.gov.br/dataset/proposicoes",
       "orgao": "Câmara Legislativa do Distrito Federal (CLDF)",
-      "acessado_em": "2026-11-27"
+      "acessado_em": "2026-11-28"
     }
   ],
   "robots": {
     "ple.cl.df.gov.br": {
       "url": "https://ple.cl.df.gov.br/robots.txt",
       "status": 200,
-      "lido_em": "2026-11-27T21:10:27.815Z",
+      "lido_em": "2026-11-28T19:48:12.548Z",
       "crawl_delay_s": null,
       "intervalo_usado_s": 2,
       "disallow": [],
@@ -37,16 +37,15 @@
     }
   },
   "execucao": {
-    "requisicoes": 104,
+    "requisicoes": 103,
     "falhas": [
-      "POST https://ple.cl.df.gov.br/pleservico/api/public/proposicao/filter?page=13&size=100&sort=dataLeitura,DESC: fetch failed",
-      "POST https://ple.cl.df.gov.br/pleservico/api/public/proposicao/filter?page=19&size=100&sort=dataLeitura,DESC: fetch failed",
-      "POST https://ple.cl.df.gov.br/pleservico/api/public/norma/buscar?page=3&size=100: fetch failed",
-      "POST https://ple.cl.df.gov.br/pleservico/api/public/norma/buscar?page=9&size=100: fetch failed",
-      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/40913: fetch failed",
-      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/40890: fetch failed",
-      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/40701: fetch failed",
-      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/40698: fetch failed"
+      "POST https://ple.cl.df.gov.br/pleservico/api/public/proposicao/filter?page=1&size=100&sort=dataLeitura,DESC: fetch failed",
+      "POST https://ple.cl.df.gov.br/pleservico/api/public/proposicao/filter?page=16&size=100&sort=dataLeitura,DESC: fetch failed",
+      "POST https://ple.cl.df.gov.br/pleservico/api/public/proposicao/filter?page=25&size=100&sort=dataLeitura,DESC: fetch failed",
+      "POST https://ple.cl.df.gov.br/pleservico/api/public/norma/buscar?page=6&size=100: fetch failed",
+      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/40556: fetch failed",
+      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/40537: fetch failed",
+      "GET https://ple.cl.df.gov.br/pleservico/api/public/norma/42072: fetch failed"
     ]
   },
   "contagens": {
@@ -64,7 +63,7 @@
       "2026": 1880
     },
     "normas_detalhadas_nesta_execucao": 40,
-    "normas_sem_detalhe": 1800
+    "normas_sem_detalhe": 1760
   },
   "observacoes": [
     "Fonte: API pública documentada do PLe da CLDF (\"Autenticação: não requerida\"; \"Estrutura pode evoluir sem aviso prévio\"). O host não publica robots.txt (devolve a página do sistema); intervalo mínimo de 2 s. A API de dados do portal dados.cl.df.gov.br (/api/) é proibida pelo robots.txt e não é usada.",
