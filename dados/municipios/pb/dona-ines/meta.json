@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-27T01:13:13.485Z",
-  "ultima_execucao": "2026-11-27T01:13:03.482Z",
+  "atualizado_em": "2026-11-28T23:19:50.015Z",
+  "ultima_execucao": "2026-11-28T23:00:28.137Z",
   "uf": "PB",
   "casa": "cm-dona-ines",
   "orgao": "Câmara Municipal de Dona Inês",
   "host": "sapl.donaines.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-26"
+    "fim": "2026-11-28"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Dona Inês (API REST pública)",
       "url": "https://sapl.donaines.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Dona Inês",
-      "acessado_em": "2026-11-26"
+      "acessado_em": "2026-11-28"
     }
   ],
   "robots": {
-    "sapl.donaines.pb.leg.br": null
+    "sapl.donaines.pb.leg.br": {
+      "lido_em": "2026-11-28T23:00:28.137Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 421,
+    "proposicoes": 429,
     "normas": 225,
     "sessoes": 198,
     "itens_pauta": 868,
@@ -195,7 +202,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-11-17T14:54:34.601Z",
-      "tipos_resultado": "2026-11-06T10:39:28.956Z",
+      "tipos_resultado": "2026-11-28T23:19:50.015Z",
       "tipos_materia": "2026-11-06T10:40:33.019Z",
       "mandatos": "2026-11-06T10:41:32.194Z",
       "tipos_norma": "2026-11-06T10:50:41.733Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-11-06T10:56:50.431Z",
       "autores": "2026-11-06T10:57:49.727Z"
     },
-    "ultima_requisicao": "2026-11-27T01:13:03.482Z",
+    "ultima_requisicao": "2026-11-28T23:19:49.505Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
