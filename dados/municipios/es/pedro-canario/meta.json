@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-27T15:14:54.699Z",
-  "ultima_execucao": "2026-11-27T15:14:25.167Z",
+  "atualizado_em": "2026-11-29T14:42:26.076Z",
+  "ultima_execucao": "2026-11-29T14:23:01.045Z",
   "uf": "ES",
   "casa": "cm-pedro-canario",
   "orgao": "Câmara Municipal de Pedro Canário",
   "host": "sapl.pedrocanario.es.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-27"
+    "fim": "2026-11-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pedro Canário (API REST pública)",
       "url": "https://sapl.pedrocanario.es.leg.br/api/",
       "orgao": "Câmara Municipal de Pedro Canário",
-      "acessado_em": "2026-11-27"
+      "acessado_em": "2026-11-29"
     }
   ],
   "robots": {
-    "sapl.pedrocanario.es.leg.br": null
+    "sapl.pedrocanario.es.leg.br": {
+      "lido_em": "2026-11-29T14:23:01.045Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 610,
-    "normas": 297,
+    "proposicoes": 621,
+    "normas": 299,
     "sessoes": 198,
     "itens_pauta": 394,
     "votacoes": 295,
@@ -156,28 +163,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3512,
+            "hi": 3515,
             "lo": 2937,
-            "n": 571,
+            "n": 574,
             "lo_data": "2024-11-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3482
+        "total_fonte": 3485
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 4273,
+            "hi": 4274,
             "lo": 3979,
-            "n": 295,
+            "n": 296,
             "lo_data": "1998-01-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4232
+        "total_fonte": 4233
       },
       "tramitacao": {
         "faixas": [
@@ -195,7 +202,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-11-14T22:02:45.114Z",
-      "tipos_resultado": "2026-11-06T22:47:10.971Z",
+      "tipos_resultado": "2026-11-29T14:42:26.076Z",
       "tipos_materia": "2026-11-06T22:48:11.582Z",
       "mandatos": "2026-11-06T22:49:13.404Z",
       "tipos_norma": "2026-11-06T22:58:22.379Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-11-06T23:03:26.451Z",
       "autores": "2026-11-06T23:04:27.910Z"
     },
-    "ultima_requisicao": "2026-11-27T15:14:25.167Z",
+    "ultima_requisicao": "2026-11-29T14:42:24.672Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
