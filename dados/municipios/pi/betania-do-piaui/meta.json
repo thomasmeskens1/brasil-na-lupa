@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-28T14:29:53.225Z",
-  "ultima_execucao": "2026-11-28T14:19:35.298Z",
+  "atualizado_em": "2026-11-29T23:36:57.419Z",
+  "ultima_execucao": "2026-11-29T23:24:37.708Z",
   "uf": "PI",
   "casa": "cm-betania-do-piaui",
   "orgao": "Câmara Municipal de Betânia do Piauí",
   "host": "sapl.betaniadopiaui.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-28"
+    "fim": "2026-11-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,12 +15,12 @@
       "titulo": "SAPL — Câmara Municipal de Betânia do Piauí (API REST pública)",
       "url": "https://sapl.betaniadopiaui.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Betânia do Piauí",
-      "acessado_em": "2026-11-28"
+      "acessado_em": "2026-11-29"
     }
   ],
   "robots": {
     "sapl.betaniadopiaui.pi.leg.br": {
-      "lido_em": "2026-11-28T14:19:35.298Z",
+      "lido_em": "2026-11-29T23:24:37.708Z",
       "status": 200,
       "crawl_delay_s": 60,
       "intervalo_usado_s": 61,
@@ -31,8 +31,11 @@
     }
   },
   "execucao": {
-    "requisicoes": 11,
-    "falhas": []
+    "requisicoes": 13,
+    "falhas": [
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: fetch failed",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: fetch failed"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -198,13 +201,13 @@
       "mandatos": "2026-11-25T15:56:24.751Z",
       "tipos_norma": "2026-11-27T01:23:16.703Z",
       "tipos_sessao": "2026-11-28T14:29:53.225Z",
-      "partidos": "2026-11-05T23:29:07.324Z",
+      "partidos": "2026-11-29T23:36:57.419Z",
       "filiacoes": "2026-11-05T23:30:05.102Z",
       "parlamentares": "2026-11-05T23:31:06.183Z",
       "status_tramitacao": "2026-11-05T23:32:07.212Z",
       "autores": "2026-11-05T23:33:11.272Z"
     },
-    "ultima_requisicao": "2026-11-28T14:29:47.811Z",
+    "ultima_requisicao": "2026-11-29T23:36:50.221Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
