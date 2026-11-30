@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-28T23:00:43.080Z",
-  "ultima_execucao": "2026-11-28T23:00:29.014Z",
+  "atualizado_em": "2026-11-30T17:14:44.137Z",
+  "ultima_execucao": "2026-11-30T17:03:21.887Z",
   "uf": "PR",
   "casa": "cm-joaquim-tavora",
   "orgao": "Câmara Municipal de Joaquim Távora",
   "host": "sapl.joaquimtavora.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-28"
+    "fim": "2026-11-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Joaquim Távora (API REST pública)",
       "url": "https://sapl.joaquimtavora.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Joaquim Távora",
-      "acessado_em": "2026-11-28"
+      "acessado_em": "2026-11-30"
     }
   ],
   "robots": {
-    "sapl.joaquimtavora.pr.leg.br": null
+    "sapl.joaquimtavora.pr.leg.br": {
+      "lido_em": "2026-11-30T17:03:21.887Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1135,
+    "proposicoes": 1136,
     "normas": 306,
     "sessoes": 87,
     "itens_pauta": 911,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1189,
+            "hi": 1190,
             "lo": 1,
-            "n": 1135,
+            "n": 1136,
             "lo_data": "2025-01-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1134
+        "total_fonte": 1135
       },
       "normajuridica": {
         "faixas": [
@@ -201,12 +208,12 @@
       "tipos_norma": "2026-11-22T13:38:39.843Z",
       "tipos_sessao": "2026-11-24T16:11:12.770Z",
       "partidos": "2026-11-26T01:27:31.024Z",
-      "filiacoes": "2026-11-06T13:34:32.349Z",
+      "filiacoes": "2026-11-30T17:14:44.137Z",
       "parlamentares": "2026-11-06T13:35:31.321Z",
       "status_tramitacao": "2026-11-06T13:36:34.057Z",
       "autores": "2026-11-06T13:37:35.219Z"
     },
-    "ultima_requisicao": "2026-11-28T23:00:29.014Z",
+    "ultima_requisicao": "2026-11-30T17:14:38.217Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

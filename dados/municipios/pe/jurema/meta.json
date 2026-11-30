@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-28T23:00:42.295Z",
-  "ultima_execucao": "2026-11-28T23:00:29.108Z",
+  "atualizado_em": "2026-11-30T17:14:42.730Z",
+  "ultima_execucao": "2026-11-30T17:03:22.017Z",
   "uf": "PE",
   "casa": "cm-jurema",
   "orgao": "Câmara Municipal de Jurema",
   "host": "sapl.jurema.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-28"
+    "fim": "2026-11-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jurema (API REST pública)",
       "url": "https://sapl.jurema.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Jurema",
-      "acessado_em": "2026-11-28"
+      "acessado_em": "2026-11-30"
     }
   ],
   "robots": {
-    "sapl.jurema.pe.leg.br": null
+    "sapl.jurema.pe.leg.br": {
+      "lido_em": "2026-11-30T17:03:22.017Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 99,
-    "normas": 201,
+    "proposicoes": 102,
+    "normas": 202,
     "sessoes": 40,
     "itens_pauta": 97,
     "votacoes": 77,
@@ -155,41 +162,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 104,
+            "hi": 107,
             "lo": 1,
-            "n": 99,
+            "n": 102,
             "lo_data": "2026-01-06"
           }
         ],
         "concluido": true,
-        "tamanho_pagina": null,
-        "total_fonte": 99
+        "tamanho_pagina": 100,
+        "total_fonte": 102
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 350,
+            "hi": 351,
             "lo": 151,
-            "n": 198,
+            "n": 199,
             "lo_data": "2021-04-29"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 347
+        "total_fonte": 348
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 134,
+            "hi": 138,
             "lo": 1,
-            "n": 113,
+            "n": 116,
             "lo_data": "2026-01-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 113
+        "total_fonte": 112
       }
     },
     "tabelas_em": {
@@ -200,12 +207,12 @@
       "tipos_norma": "2026-11-22T13:38:40.877Z",
       "tipos_sessao": "2026-11-24T16:11:12.383Z",
       "partidos": "2026-11-26T01:26:31.015Z",
-      "filiacoes": "2026-11-06T13:34:31.728Z",
+      "filiacoes": "2026-11-30T17:14:42.730Z",
       "parlamentares": "2026-11-06T13:35:31.957Z",
       "status_tramitacao": "2026-11-06T13:36:34.833Z",
       "autores": "2026-11-06T13:37:34.815Z"
     },
-    "ultima_requisicao": "2026-11-28T23:00:29.108Z",
+    "ultima_requisicao": "2026-11-30T17:14:38.220Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
