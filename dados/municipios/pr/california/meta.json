@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-29T23:24:54.601Z",
-  "ultima_execucao": "2026-11-29T23:24:38.092Z",
+  "atualizado_em": "2026-12-02T00:19:54.384Z",
+  "ultima_execucao": "2026-12-02T00:00:24.216Z",
   "uf": "PR",
   "casa": "cm-california",
   "orgao": "Câmara Municipal de Califórnia",
   "host": "sapl.california.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-29"
+    "fim": "2026-12-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Califórnia (API REST pública)",
       "url": "https://sapl.california.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Califórnia",
-      "acessado_em": "2026-11-29"
+      "acessado_em": "2026-12-01"
     }
   ],
   "robots": {
-    "sapl.california.pr.leg.br": null
+    "sapl.california.pr.leg.br": {
+      "lido_em": "2026-12-02T00:00:24.216Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,46 +81,46 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 638,
+    "proposicoes": 660,
     "normas": 335,
     "sessoes": 300,
     "itens_pauta": 796,
-    "votacoes": 500,
+    "votacoes": 503,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 21,
       "inexistentes-na-fonte": 305,
       "nao-se-aplica": 3,
-      "coletados": 171
+      "coletados": 174
     },
-    "votos_individuais": 1394
+    "votos_individuais": 1421
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1715,
+            "hi": 1718,
             "lo": 1204,
-            "n": 500,
+            "n": 503,
             "lo_data": "2024-02-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1651
+        "total_fonte": 1654
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 5350,
+            "hi": 5377,
             "lo": 3939,
-            "n": 1394,
+            "n": 1421,
             "lo_data": "2024-11-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5109
+        "total_fonte": 5136
       },
       "ordemdia": {
         "faixas": [
@@ -157,15 +164,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1730,
+            "hi": 1744,
             "lo": 1129,
-            "n": 590,
+            "n": 604,
             "lo_data": "2023-11-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1693
+        "total_fonte": 1707
       },
       "normajuridica": {
         "faixas": [
@@ -201,13 +208,13 @@
       "mandatos": "2026-11-24T03:51:42.231Z",
       "tipos_norma": "2026-11-25T16:05:37.917Z",
       "tipos_sessao": "2026-11-27T01:32:28.313Z",
-      "partidos": "2026-11-06T10:52:30.136Z",
+      "partidos": "2026-12-02T00:19:54.384Z",
       "filiacoes": "2026-11-06T10:53:30.000Z",
       "parlamentares": "2026-11-06T10:55:31.747Z",
       "status_tramitacao": "2026-11-06T10:56:33.912Z",
       "autores": "2026-11-06T10:57:34.086Z"
     },
-    "ultima_requisicao": "2026-11-29T23:24:38.093Z",
+    "ultima_requisicao": "2026-12-02T00:19:50.176Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

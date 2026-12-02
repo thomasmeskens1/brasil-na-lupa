@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-29T23:24:56.138Z",
-  "ultima_execucao": "2026-11-29T23:24:38.370Z",
+  "atualizado_em": "2026-12-02T00:11:47.572Z",
+  "ultima_execucao": "2026-12-02T00:00:24.474Z",
   "uf": "PI",
   "casa": "cm-campinas-do-piaui",
   "orgao": "Câmara Municipal de Campinas do Piauí",
   "host": "sapl.campinasdopiaui.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-29"
+    "fim": "2026-12-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Campinas do Piauí (API REST pública)",
       "url": "https://sapl.campinasdopiaui.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Campinas do Piauí",
-      "acessado_em": "2026-11-29"
+      "acessado_em": "2026-12-01"
     }
   ],
   "robots": {
-    "sapl.campinasdopiaui.pi.leg.br": null
+    "sapl.campinasdopiaui.pi.leg.br": {
+      "lido_em": "2026-12-02T00:00:24.474Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -78,39 +85,39 @@
     "normas": 17,
     "sessoes": 43,
     "itens_pauta": 137,
-    "votacoes": 67,
+    "votacoes": 68,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 67
+      "coletados": 68
     },
-    "votos_individuais": 564
+    "votos_individuais": 572
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 67,
+            "hi": 68,
             "lo": 1,
-            "n": 67,
+            "n": 68,
             "lo_data": "2025-02-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 67
+        "total_fonte": 68
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 577,
+            "hi": 585,
             "lo": 3,
-            "n": 564,
+            "n": 572,
             "lo_data": "2025-02-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 564
+        "total_fonte": 572
       },
       "ordemdia": {
         "faixas": [
@@ -200,11 +207,11 @@
       "tipos_sessao": "2026-11-24T03:43:37.394Z",
       "partidos": "2026-11-25T15:57:31.406Z",
       "filiacoes": "2026-11-27T01:24:22.504Z",
-      "parlamentares": "2026-11-06T10:54:33.542Z",
+      "parlamentares": "2026-12-02T00:11:47.572Z",
       "status_tramitacao": "2026-11-06T10:55:35.722Z",
       "autores": "2026-11-06T10:56:37.253Z"
     },
-    "ultima_requisicao": "2026-11-29T23:24:38.370Z",
+    "ultima_requisicao": "2026-12-02T00:11:41.960Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-29T23:24:56.362Z",
-  "ultima_execucao": "2026-11-29T23:24:38.595Z",
+  "atualizado_em": "2026-12-02T00:59:31.329Z",
+  "ultima_execucao": "2026-12-02T00:00:24.779Z",
   "uf": "PR",
   "casa": "cm-campo-mourao",
   "orgao": "Câmara Municipal de Campo Mourão",
   "host": "sapl.campomourao.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-29"
+    "fim": "2026-12-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Campo Mourão (API REST pública)",
       "url": "https://sapl.campomourao.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Campo Mourão",
-      "acessado_em": "2026-11-29"
+      "acessado_em": "2026-12-01"
     }
   ],
   "robots": {
-    "sapl.campomourao.pr.leg.br": null
+    "sapl.campomourao.pr.leg.br": {
+      "lido_em": "2026-12-02T00:00:24.779Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 59,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -57,7 +64,7 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2025-06-24",
+      "desde": "2025-05-07",
       "concluida": false
     }
   },
@@ -75,7 +82,7 @@
     "parlamentares": 15,
     "parlamentares_em_exercicio": 13,
     "proposicoes": 3498,
-    "normas": 2528,
+    "normas": 2544,
     "sessoes": 203,
     "itens_pauta": 1530,
     "votacoes": 1402,
@@ -170,28 +177,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 29856,
+            "hi": 29872,
             "lo": 27340,
-            "n": 2510,
+            "n": 2526,
             "lo_data": "2024-11-29"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 29762
+        "total_fonte": 29778
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 224883,
-            "lo": 198604,
-            "n": 25784,
-            "lo_data": "2025-06-24"
+            "hi": 224893,
+            "lo": 194543,
+            "n": 29800,
+            "lo_data": "2025-05-07"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 205362
+        "total_fonte": 205372
       }
     },
     "tabelas_em": {
@@ -203,11 +210,11 @@
       "tipos_sessao": "2026-11-24T03:51:43.760Z",
       "partidos": "2026-11-25T15:58:33.688Z",
       "filiacoes": "2026-11-27T01:26:22.825Z",
-      "parlamentares": "2026-11-06T10:57:37.339Z",
+      "parlamentares": "2026-12-02T00:12:50.264Z",
       "status_tramitacao": "2026-11-06T10:58:37.650Z",
       "autores": "2026-11-06T11:00:41.356Z"
     },
-    "ultima_requisicao": "2026-11-29T23:24:38.595Z",
+    "ultima_requisicao": "2026-12-02T00:59:29.213Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

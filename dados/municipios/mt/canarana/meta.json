@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-29T23:24:59.235Z",
-  "ultima_execucao": "2026-11-29T23:24:38.853Z",
+  "atualizado_em": "2026-12-02T00:19:55.966Z",
+  "ultima_execucao": "2026-12-02T00:00:25.111Z",
   "uf": "MT",
   "casa": "cm-canarana",
   "orgao": "Câmara Municipal de Canarana",
   "host": "sapl.canarana.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-29"
+    "fim": "2026-12-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Canarana (API REST pública)",
       "url": "https://sapl.canarana.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Canarana",
-      "acessado_em": "2026-11-29"
+      "acessado_em": "2026-12-01"
     }
   ],
   "robots": {
-    "sapl.canarana.mt.leg.br": null
+    "sapl.canarana.mt.leg.br": {
+      "lido_em": "2026-12-02T00:00:25.111Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 12,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1431,
-    "normas": 496,
+    "proposicoes": 1464,
+    "normas": 499,
     "sessoes": 199,
     "itens_pauta": 1771,
     "votacoes": 751,
@@ -155,28 +162,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5019,
+            "hi": 5044,
             "lo": 3633,
-            "n": 1375,
+            "n": 1400,
             "lo_data": "2024-10-31"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4936
+        "total_fonte": 4961
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 3618,
+            "hi": 3621,
             "lo": 3138,
-            "n": 481,
+            "n": 484,
             "lo_data": "2024-02-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3612
+        "total_fonte": 3615
       },
       "tramitacao": {
         "faixas": [
@@ -200,12 +207,12 @@
       "tipos_norma": "2026-11-20T14:27:48.622Z",
       "tipos_sessao": "2026-11-24T03:51:44.840Z",
       "partidos": "2026-11-27T01:32:31.069Z",
-      "filiacoes": "2026-11-06T10:53:35.576Z",
+      "filiacoes": "2026-12-02T00:19:55.965Z",
       "parlamentares": "2026-11-06T10:54:35.287Z",
       "status_tramitacao": "2026-11-06T10:55:39.128Z",
       "autores": "2026-11-06T10:56:40.677Z"
     },
-    "ultima_requisicao": "2026-11-29T23:24:38.853Z",
+    "ultima_requisicao": "2026-12-02T00:19:50.180Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

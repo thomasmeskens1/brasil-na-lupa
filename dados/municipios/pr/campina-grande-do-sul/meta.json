@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-29T23:24:52.403Z",
-  "ultima_execucao": "2026-11-29T23:24:38.361Z",
+  "atualizado_em": "2026-12-02T00:12:49.058Z",
+  "ultima_execucao": "2026-12-02T00:00:24.464Z",
   "uf": "PR",
   "casa": "cm-campina-grande-do-sul",
   "orgao": "Câmara Municipal de Campina Grande do Sul",
   "host": "sapl.campinagrandedosul.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-29"
+    "fim": "2026-12-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Campina Grande do Sul (API REST pública)",
       "url": "https://sapl.campinagrandedosul.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Campina Grande do Sul",
-      "acessado_em": "2026-11-29"
+      "acessado_em": "2026-12-01"
     }
   ],
   "robots": {
-    "sapl.campinagrandedosul.pr.leg.br": null
+    "sapl.campinagrandedosul.pr.leg.br": {
+      "lido_em": "2026-12-02T00:00:24.464Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 13,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1120,
-    "normas": 322,
+    "proposicoes": 1122,
+    "normas": 323,
     "sessoes": 299,
-    "itens_pauta": 2006,
+    "itens_pauta": 2008,
     "votacoes": 797,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 679,
@@ -125,20 +132,20 @@
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1717
+        "total_fonte": 1716
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1572,
+            "hi": 1575,
             "lo": 501,
-            "n": 946,
+            "n": 948,
             "lo_data": "2024-05-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1382
+        "total_fonte": 1384
       },
       "sessaoplenaria": {
         "faixas": [
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 4365,
+            "hi": 4368,
             "lo": 3207,
-            "n": 1118,
+            "n": 1120,
             "lo_data": "2024-05-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4274
+        "total_fonte": 4276
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 3034,
+            "hi": 3035,
             "lo": 2727,
-            "n": 305,
+            "n": 306,
             "lo_data": "2023-07-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2772
+        "total_fonte": 2773
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 13124,
+            "hi": 13135,
             "lo": 5705,
-            "n": 6930,
+            "n": 6937,
             "lo_data": "2024-12-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 12009
+        "total_fonte": 12015
       }
     },
     "tabelas_em": {
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-24T03:43:35.783Z",
       "partidos": "2026-11-25T15:58:34.323Z",
       "filiacoes": "2026-11-27T01:25:24.069Z",
-      "parlamentares": "2026-11-06T10:56:37.015Z",
+      "parlamentares": "2026-12-02T00:12:49.056Z",
       "status_tramitacao": "2026-11-06T10:57:38.576Z",
       "autores": "2026-11-06T10:58:37.527Z"
     },
-    "ultima_requisicao": "2026-11-29T23:24:38.361Z",
+    "ultima_requisicao": "2026-12-02T00:12:42.978Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
