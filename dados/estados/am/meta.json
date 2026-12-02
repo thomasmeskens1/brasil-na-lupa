@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-01T05:10:00.348Z",
-  "ultima_execucao": "2026-12-01T04:46:33.417Z",
+  "atualizado_em": "2026-12-02T12:55:29.527Z",
+  "ultima_execucao": "2026-12-02T12:32:04.345Z",
   "uf": "AM",
   "casa": "aleam",
   "orgao": "Assembleia Legislativa do Estado do Amazonas (ALEAM)",
   "host": "sapl.al.am.leg.br",
   "periodo": {
     "inicio": "2023-02-01",
-    "fim": "2026-12-01"
+    "fim": "2026-12-02"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,24 +15,31 @@
       "titulo": "SAPL — Assembleia Legislativa do Estado do Amazonas (ALEAM) (API REST pública)",
       "url": "https://sapl.al.am.leg.br/api/",
       "orgao": "Assembleia Legislativa do Estado do Amazonas (ALEAM)",
-      "acessado_em": "2026-12-01"
+      "acessado_em": "2026-12-02"
     }
   ],
   "robots": {
     "sapl.al.am.leg.br": {
-      "lido_em": "2026-12-01T04:46:33.417Z",
-      "status": 200,
-      "crawl_delay_s": 60,
+      "lido_em": "2026-12-02T12:32:04.345Z",
+      "status": 503,
+      "crawl_delay_s": null,
       "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
+      "disallow": []
     }
   },
   "execucao": {
     "requisicoes": 24,
-    "falhas": []
+    "falhas": [
+      "fluxo-registrovotacao: HTTP 503 em /api/sessao/registrovotacao/?o=-id&page=1&page_size=1000",
+      "fluxo-votoparlamentar: HTTP 503 em /api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 503"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -81,9 +88,9 @@
   "contagens": {
     "parlamentares": 26,
     "parlamentares_em_exercicio": 24,
-    "proposicoes": 2895,
+    "proposicoes": 2927,
     "normas": 228,
-    "sessoes": 202,
+    "sessoes": 205,
     "itens_pauta": 500,
     "votacoes": 400,
     "votacoes_por_situacao_dos_votos": {
@@ -149,28 +156,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 2669,
+            "hi": 2672,
             "lo": 2468,
-            "n": 202,
+            "n": 205,
             "lo_data": "2026-04-08"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 2656
+        "total_fonte": 2659
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 185278,
+            "hi": 185298,
             "lo": 182785,
-            "n": 2475,
+            "n": 2495,
             "lo_data": "2026-05-27"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 79531
+        "total_fonte": 79551
       },
       "normajuridica": {
         "faixas": [
@@ -188,15 +195,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 184226,
+            "hi": 184270,
             "lo": 182406,
-            "n": 1749,
+            "n": 1793,
             "lo_data": "2026-10-28"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 177354
+        "total_fonte": 177398
       }
     },
     "tabelas_em": {
@@ -212,7 +219,7 @@
       "status_tramitacao": "2026-12-01T05:05:53.567Z",
       "autores": "2026-11-20T22:12:18.268Z"
     },
-    "ultima_requisicao": "2026-12-01T05:09:56.787Z",
+    "ultima_requisicao": "2026-12-02T12:55:27.726Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
