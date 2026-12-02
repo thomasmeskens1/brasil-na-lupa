@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-11-30T17:03:34.808Z",
-  "ultima_execucao": "2026-11-30T17:03:22.234Z",
+  "atualizado_em": "2026-12-02T15:01:35.707Z",
+  "ultima_execucao": "2026-12-02T14:42:05.623Z",
   "uf": "MG",
   "casa": "cm-lajinha",
   "orgao": "Câmara Municipal de Lajinha",
   "host": "sapl.lajinha.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-11-30"
+    "fim": "2026-12-02"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lajinha (API REST pública)",
       "url": "https://sapl.lajinha.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Lajinha",
-      "acessado_em": "2026-11-30"
+      "acessado_em": "2026-12-02"
     }
   ],
   "robots": {
-    "sapl.lajinha.mg.leg.br": null
+    "sapl.lajinha.mg.leg.br": {
+      "lido_em": "2026-12-02T14:42:05.623Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 983,
+    "proposicoes": 1028,
     "normas": 299,
-    "sessoes": 81,
-    "itens_pauta": 1222,
+    "sessoes": 82,
+    "itens_pauta": 1262,
     "votacoes": 924,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 786,
@@ -117,54 +124,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1724,
+            "hi": 1759,
             "lo": 662,
-            "n": 924,
+            "n": 959,
             "lo_data": "2024-12-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1461
+        "total_fonte": 1496
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 654,
+            "hi": 659,
             "lo": 335,
-            "n": 298,
+            "n": 303,
             "lo_data": "2024-08-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 507
+        "total_fonte": 512
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 107,
+            "hi": 108,
             "lo": 4,
-            "n": 81,
+            "n": 82,
             "lo_data": "2023-06-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 81
+        "total_fonte": 82
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1481,
+            "hi": 1518,
             "lo": 518,
-            "n": 943,
+            "n": 980,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1436
+        "total_fonte": 1473
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 972,
+            "hi": 990,
             "lo": 1,
-            "n": 867,
+            "n": 885,
             "lo_data": "2023-05-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 867
+        "total_fonte": 885
       }
     },
     "tabelas_em": {
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-20T23:46:02.862Z",
       "partidos": "2026-11-22T13:46:50.586Z",
       "filiacoes": "2026-11-26T01:34:37.816Z",
-      "parlamentares": "2026-11-06T13:35:34.710Z",
+      "parlamentares": "2026-12-02T15:01:35.707Z",
       "status_tramitacao": "2026-11-06T13:36:37.078Z",
       "autores": "2026-11-06T13:37:37.219Z"
     },
-    "ultima_requisicao": "2026-11-30T17:03:22.234Z",
+    "ultima_requisicao": "2026-12-02T15:01:30.317Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
