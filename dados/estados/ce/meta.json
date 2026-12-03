@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-02T11:07:34.390Z",
-  "ultima_execucao": "2026-12-02T11:06:38.042Z",
+  "atualizado_em": "2026-12-03T15:07:28.608Z",
+  "ultima_execucao": "2026-12-03T15:06:15.789Z",
   "uf": "CE",
   "casa": "alece",
   "orgao": "Assembleia Legislativa do Estado do Ceará (ALECE)",
@@ -8,7 +8,7 @@
     "anos": [
       2026
     ],
-    "fim": "2026-12-02"
+    "fim": "2026-12-03"
   },
   "modo": "incremental",
   "fontes": [
@@ -16,32 +16,32 @@
       "titulo": "Votação nominal — Portal da Transparência da ALECE",
       "url": "https://transparencia.al.ce.gov.br/consultas-gerais/votacao-nominal",
       "orgao": "Assembleia Legislativa do Estado do Ceará (ALECE)",
-      "acessado_em": "2026-12-02"
+      "acessado_em": "2026-12-03"
     },
     {
       "titulo": "Proposições — sistema de proposições da ALECE",
       "url": "https://www.al.ce.gov.br/paginas/proposicoes?menu=96",
       "orgao": "Assembleia Legislativa do Estado do Ceará (ALECE)",
-      "acessado_em": "2026-12-02"
+      "acessado_em": "2026-12-03"
     },
     {
       "titulo": "Deputados — portal da ALECE",
       "url": "https://www.al.ce.gov.br/deputados",
       "orgao": "Assembleia Legislativa do Estado do Ceará (ALECE)",
-      "acessado_em": "2026-12-02"
+      "acessado_em": "2026-12-03"
     },
     {
       "titulo": "Diário Oficial do Estado do Ceará (PDF por edição)",
       "url": "https://imagens.seplag.ce.gov.br/PDF/",
       "orgao": "Diário Oficial do Estado do Ceará (DOE-CE)",
-      "acessado_em": "2026-12-02"
+      "acessado_em": "2026-12-03"
     }
   ],
   "robots": {
     "www.al.ce.gov.br": {
       "url": "https://www.al.ce.gov.br/robots.txt",
       "status": 200,
-      "lido_em": "2026-12-02T11:06:38.215Z",
+      "lido_em": "2026-12-03T15:06:15.925Z",
       "crawl_delay_s": null,
       "intervalo_usado_s": 2,
       "disallow": [
@@ -52,7 +52,16 @@
     "imagens.seplag.ce.gov.br": {
       "url": "https://imagens.seplag.ce.gov.br/robots.txt",
       "status": 404,
-      "lido_em": "2026-12-02T11:06:38.184Z",
+      "lido_em": "2026-12-03T15:06:15.902Z",
+      "crawl_delay_s": null,
+      "intervalo_usado_s": 2,
+      "disallow": [],
+      "observacao": "sem robots.txt (HTTP 404): nenhuma restrição declarada (RFC 9309)"
+    },
+    "www2.al.ce.gov.br": {
+      "url": "https://www2.al.ce.gov.br/robots.txt",
+      "status": 404,
+      "lido_em": "2026-12-03T15:06:18.321Z",
       "crawl_delay_s": null,
       "intervalo_usado_s": 2,
       "disallow": [],
@@ -61,20 +70,11 @@
     "transparencia.al.ce.gov.br": {
       "url": "https://transparencia.al.ce.gov.br/robots.txt",
       "status": 200,
-      "lido_em": "2026-12-02T11:06:40.674Z",
+      "lido_em": "2026-12-03T15:06:18.320Z",
       "crawl_delay_s": null,
       "intervalo_usado_s": 2,
       "disallow": [],
       "observacao": "robots.txt lido e obedecido"
-    },
-    "www2.al.ce.gov.br": {
-      "url": "https://www2.al.ce.gov.br/robots.txt",
-      "status": 404,
-      "lido_em": "2026-12-02T11:06:40.675Z",
-      "crawl_delay_s": null,
-      "intervalo_usado_s": 2,
-      "disallow": [],
-      "observacao": "sem robots.txt (HTTP 404): nenhuma restrição declarada (RFC 9309)"
     },
     "www.ce.gov.br": {
       "status": 403,
@@ -82,14 +82,14 @@
     }
   },
   "execucao": {
-    "requisicoes": 37,
+    "requisicoes": 46,
     "python": true,
     "falhas": []
   },
   "contagens": {
-    "parlamentares": 54,
+    "parlamentares": 53,
     "proposicoes_por_ano": {
-      "2026": 781
+      "2026": 798
     },
     "normas_por_ano": {
       "2026": 68
@@ -112,13 +112,13 @@
     "votacoes_ligadas_a_projeto": 9,
     "votos_sem_ligacao_com_deputado": 379,
     "proposicoes_sem_ficha": 1,
-    "fichas_lidas_nesta_execucao": 13,
+    "fichas_lidas_nesta_execucao": 22,
     "listas_de_proposicoes_lidas": 12,
     "listas_de_proposicoes_com_falha": 0,
     "edicoes_doe_lidas": 35,
     "edicoes_doe_lidas_nesta_execucao": 0,
     "dias_sem_edicao_doe": 114,
-    "edicoes_doe_sem_texto": 187,
+    "edicoes_doe_sem_texto": 188,
     "leis_ligadas_a_projeto": 22
   },
   "observacoes": [
@@ -1941,19 +1941,25 @@
     },
     "2026-11-30": {
       "situacao": "sem-texto",
-      "lida_em": "2026-12-02",
+      "lida_em": "2026-12-03",
       "url": "https://imagens.seplag.ce.gov.br/PDF/20261130/do20261130p01.pdf",
       "motivo": "leitor de PDF falhou: spawn scripts/coleta/estados/ce/.venv/bin/python ENOENT"
     },
     "2026-12-02": {
-      "situacao": "sem-edicao",
-      "lida_em": "2026-12-02"
+      "situacao": "sem-texto",
+      "lida_em": "2026-12-03",
+      "url": "https://imagens.seplag.ce.gov.br/PDF/20261202/do20261202p01.pdf",
+      "motivo": "leitor de PDF falhou: spawn scripts/coleta/estados/ce/.venv/bin/python ENOENT"
     },
     "2026-12-01": {
       "situacao": "sem-texto",
-      "lida_em": "2026-12-02",
+      "lida_em": "2026-12-03",
       "url": "https://imagens.seplag.ce.gov.br/PDF/20261201/do20261201p01.pdf",
       "motivo": "leitor de PDF falhou: spawn scripts/coleta/estados/ce/.venv/bin/python ENOENT"
+    },
+    "2026-12-03": {
+      "situacao": "sem-edicao",
+      "lida_em": "2026-12-03"
     }
   }
 }
