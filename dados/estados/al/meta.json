@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-02T12:55:31.056Z",
-  "ultima_execucao": "2026-12-02T12:32:04.853Z",
+  "atualizado_em": "2026-12-03T17:03:11.956Z",
+  "ultima_execucao": "2026-12-03T16:39:45.334Z",
   "uf": "AL",
   "casa": "aleal",
   "orgao": "Assembleia Legislativa do Estado de Alagoas (ALE-AL)",
   "host": "sapl.al.al.leg.br",
   "periodo": {
     "inicio": "2023-02-01",
-    "fim": "2026-12-02"
+    "fim": "2026-12-03"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,27 +15,24 @@
       "titulo": "SAPL — Assembleia Legislativa do Estado de Alagoas (ALE-AL) (API REST pública)",
       "url": "https://sapl.al.al.leg.br/api/",
       "orgao": "Assembleia Legislativa do Estado de Alagoas (ALE-AL)",
-      "acessado_em": "2026-12-02"
+      "acessado_em": "2026-12-03"
     }
   ],
   "robots": {
     "sapl.al.al.leg.br": {
-      "lido_em": "2026-12-02T12:32:04.853Z",
-      "status": 503,
-      "crawl_delay_s": null,
+      "lido_em": "2026-12-03T16:39:45.334Z",
+      "status": 200,
+      "crawl_delay_s": 60,
       "intervalo_usado_s": 61,
-      "disallow": []
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
     }
   },
   "execucao": {
     "requisicoes": 24,
-    "falhas": [
-      "fluxo-registrovotacao: HTTP 503 em /api/sessao/registrovotacao/?o=-id&page=1&page_size=1000",
-      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
-      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
-      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
-      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 503"
-    ]
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -67,7 +64,7 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2026-05-20",
+      "desde": "2026-05-19",
       "concluida": false
     }
   },
@@ -84,8 +81,8 @@
   "contagens": {
     "parlamentares": 34,
     "parlamentares_em_exercicio": 33,
-    "proposicoes": 7133,
-    "normas": 1790,
+    "proposicoes": 7145,
+    "normas": 1792,
     "sessoes": 100,
     "itens_pauta": 100,
     "votacoes": 100,
@@ -157,41 +154,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 16175,
+            "hi": 16178,
             "lo": 9163,
-            "n": 6962,
+            "n": 6965,
             "lo_data": "2022-12-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 15758
+        "total_fonte": 15761
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 4151,
+            "hi": 4153,
             "lo": 2347,
-            "n": 1786,
+            "n": 1788,
             "lo_data": "2022-07-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4066
+        "total_fonte": 4068
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 84316,
-            "lo": 79721,
-            "n": 4508,
-            "lo_data": "2026-05-20"
+            "hi": 84452,
+            "lo": 79457,
+            "n": 4900,
+            "lo_data": "2026-05-19"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 79946
+        "total_fonte": 80078
       }
     },
     "tabelas_em": {
@@ -205,9 +202,9 @@
       "filiacoes": "2026-11-29T22:08:06.520Z",
       "parlamentares": "2026-12-01T05:05:54.821Z",
       "status_tramitacao": "2026-12-02T12:54:30.053Z",
-      "autores": "2026-11-21T20:54:15.443Z"
+      "autores": "2026-12-03T17:00:07.645Z"
     },
-    "ultima_requisicao": "2026-12-02T12:55:27.852Z",
+    "ultima_requisicao": "2026-12-03T17:03:08.339Z",
     "pendencias_inexistentes": [
       "materia-8494"
     ],
