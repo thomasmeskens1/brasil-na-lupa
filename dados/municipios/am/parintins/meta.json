@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-02T14:42:17.264Z",
-  "ultima_execucao": "2026-12-02T14:42:06.930Z",
+  "atualizado_em": "2026-12-05T01:17:06.376Z",
+  "ultima_execucao": "2026-12-05T00:18:03.415Z",
   "uf": "AM",
   "casa": "cm-parintins",
   "orgao": "Câmara Municipal de Parintins",
   "host": "sapl.parintins.am.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-02"
+    "fim": "2026-12-04"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,21 +15,28 @@
       "titulo": "SAPL — Câmara Municipal de Parintins (API REST pública)",
       "url": "https://sapl.parintins.am.leg.br/api/",
       "orgao": "Câmara Municipal de Parintins",
-      "acessado_em": "2026-12-02"
+      "acessado_em": "2026-12-04"
     }
   ],
   "robots": {
-    "sapl.parintins.am.leg.br": null
+    "sapl.parintins.am.leg.br": {
+      "lido_em": "2026-12-05T00:18:03.415Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 59,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
-      "desde": "2025-05-20",
+      "desde": "2025-03-25",
       "concluida": false
     },
     "votoparlamentar": {
@@ -37,11 +44,11 @@
       "concluida": false
     },
     "ordemdia": {
-      "desde": "2025-05-27",
+      "desde": "2025-03-25",
       "concluida": false
     },
     "expedientemateria": {
-      "desde": "2025-05-27",
+      "desde": "2025-03-24",
       "concluida": false
     },
     "sessaoplenaria": {
@@ -49,7 +56,7 @@
       "concluida": false
     },
     "materialegislativa": {
-      "desde": "2025-05-27",
+      "desde": "2025-03-31",
       "concluida": false
     },
     "normajuridica": {
@@ -74,129 +81,129 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 3038,
-    "normas": 226,
-    "sessoes": 203,
-    "itens_pauta": 6368,
-    "votacoes": 3011,
+    "proposicoes": 3633,
+    "normas": 295,
+    "sessoes": 211,
+    "itens_pauta": 7590,
+    "votacoes": 3504,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 1068,
-      "em-coleta": 28,
-      "inexistentes-na-fonte": 1915
+      "coletados": 1147,
+      "em-coleta": 5,
+      "inexistentes-na-fonte": 2352
     },
-    "votos_individuais": 11739
+    "votos_individuais": 12664
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 10862,
-            "lo": 7826,
-            "n": 3007,
-            "lo_data": "2025-05-20"
-          }
-        ],
-        "concluido": false,
-        "tamanho_pagina": 100,
-        "total_fonte": 10727
-      },
-      "votoparlamentar": {
-        "faixas": [
-          {
-            "hi": 12680,
-            "lo": 884,
-            "n": 11739,
+            "hi": 10944,
+            "lo": 7404,
+            "n": 3500,
             "lo_data": "2025-03-25"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 12610
+        "total_fonte": 10806
+      },
+      "votoparlamentar": {
+        "faixas": [
+          {
+            "hi": 13638,
+            "lo": 884,
+            "n": 12664,
+            "lo_data": "2025-03-25"
+          }
+        ],
+        "concluido": false,
+        "tamanho_pagina": 100,
+        "total_fonte": 13535
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 9802,
-            "lo": 6380,
-            "n": 3255,
-            "lo_data": "2025-05-27"
+            "hi": 9898,
+            "lo": 5846,
+            "n": 3880,
+            "lo_data": "2025-03-25"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 9100
+        "total_fonte": 9194
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 9298,
-            "lo": 6081,
-            "n": 3108,
-            "lo_data": "2025-05-27"
+            "hi": 9375,
+            "lo": 5558,
+            "n": 3705,
+            "lo_data": "2025-03-24"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 8934
+        "total_fonte": 9011
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 862,
+            "hi": 870,
             "lo": 654,
-            "n": 203,
+            "n": 211,
             "lo_data": "2025-01-02"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 816
+        "total_fonte": 824
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 11377,
-            "lo": 8321,
-            "n": 3026,
-            "lo_data": "2025-05-27"
+            "hi": 11497,
+            "lo": 7874,
+            "n": 3589,
+            "lo_data": "2025-03-31"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 11230
+        "total_fonte": 11349
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1640,
+            "hi": 1679,
             "lo": 1482,
-            "n": 159,
+            "n": 198,
             "lo_data": "1950-02-17"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 1626
+        "total_fonte": 1665
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 38662,
+            "hi": 39471,
             "lo": 37990,
-            "n": 659,
+            "n": 1443,
             "lo_data": "2026-10-26"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 36358
+        "total_fonte": 37121
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-11-14T22:02:44.915Z",
       "tipos_resultado": "2026-11-18T00:21:24.379Z",
-      "tipos_materia": "2026-11-06T22:48:08.977Z",
+      "tipos_materia": "2026-12-05T00:54:44.132Z",
       "mandatos": "2026-11-06T22:49:12.211Z",
       "tipos_norma": "2026-11-06T22:58:19.364Z",
       "tipos_sessao": "2026-11-06T22:59:19.433Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-11-06T23:03:23.466Z",
       "autores": "2026-11-06T23:04:27.854Z"
     },
-    "ultima_requisicao": "2026-12-02T14:42:06.930Z",
+    "ultima_requisicao": "2026-12-05T01:17:04.569Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
