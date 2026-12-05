@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-03T19:08:45.742Z",
-  "ultima_execucao": "2026-12-03T19:08:29.950Z",
+  "atualizado_em": "2026-12-05T14:53:28.284Z",
+  "ultima_execucao": "2026-12-05T14:42:00.966Z",
   "uf": "MG",
   "casa": "cm-cana-verde",
   "orgao": "Câmara Municipal de Cana Verde",
   "host": "sapl.canaverde.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-03"
+    "fim": "2026-12-05"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cana Verde (API REST pública)",
       "url": "https://sapl.canaverde.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Cana Verde",
-      "acessado_em": "2026-12-03"
+      "acessado_em": "2026-12-05"
     }
   ],
   "robots": {
-    "sapl.canaverde.mg.leg.br": null
+    "sapl.canaverde.mg.leg.br": {
+      "lido_em": "2026-12-05T14:42:00.966Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -78,41 +85,41 @@
     "normas": 228,
     "sessoes": 81,
     "itens_pauta": 188,
-    "votacoes": 118,
+    "votacoes": 119,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 33,
-      "coletados": 83,
+      "coletados": 84,
       "nao-se-aplica": 2
     },
-    "votos_individuais": 740
+    "votos_individuais": 749
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 126,
+            "hi": 127,
             "lo": 1,
-            "n": 118,
+            "n": 119,
             "lo_data": "2022-06-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 118
+        "total_fonte": 119
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 796,
+            "hi": 805,
             "lo": 2,
-            "n": 740,
+            "n": 749,
             "lo_data": "2022-12-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 740
+        "total_fonte": 749
       },
       "ordemdia": {
         "faixas": [
@@ -203,10 +210,10 @@
       "partidos": "2026-11-25T15:57:33.142Z",
       "filiacoes": "2026-11-27T01:24:26.005Z",
       "parlamentares": "2026-12-02T00:12:49.286Z",
-      "status_tramitacao": "2026-11-06T10:56:37.043Z",
+      "status_tramitacao": "2026-12-05T14:53:28.283Z",
       "autores": "2026-11-06T10:57:36.409Z"
     },
-    "ultima_requisicao": "2026-12-03T19:08:29.951Z",
+    "ultima_requisicao": "2026-12-05T14:53:17.240Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

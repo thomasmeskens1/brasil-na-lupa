@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-03T05:11:24.175Z",
-  "ultima_execucao": "2026-12-03T05:11:14.183Z",
+  "atualizado_em": "2026-12-05T14:53:16.773Z",
+  "ultima_execucao": "2026-12-05T14:41:57.450Z",
   "uf": "RN",
   "casa": "cm-varzea",
   "orgao": "Câmara Municipal de Várzea",
   "host": "sapl.varzea.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-03"
+    "fim": "2026-12-05"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Várzea (API REST pública)",
       "url": "https://sapl.varzea.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Várzea",
-      "acessado_em": "2026-12-03"
+      "acessado_em": "2026-12-05"
     }
   ],
   "robots": {
-    "sapl.varzea.rn.leg.br": null
+    "sapl.varzea.rn.leg.br": {
+      "lido_em": "2026-12-05T14:41:57.450Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,57 +81,57 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 85,
+    "proposicoes": 87,
     "normas": 51,
     "sessoes": 53,
-    "itens_pauta": 80,
-    "votacoes": 70,
+    "itens_pauta": 82,
+    "votacoes": 72,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 34,
-      "coletados": 36
+      "coletados": 38
     },
-    "votos_individuais": 276
+    "votos_individuais": 290
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 81,
+            "hi": 83,
             "lo": 1,
-            "n": 70,
+            "n": 72,
             "lo_data": "2023-05-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 70
+        "total_fonte": 72
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 276,
+            "hi": 290,
             "lo": 1,
-            "n": 276,
+            "n": 290,
             "lo_data": "2023-05-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 276
+        "total_fonte": 290
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 50,
+            "hi": 52,
             "lo": 1,
-            "n": 48,
+            "n": 50,
             "lo_data": "2023-05-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 48
+        "total_fonte": 50
       },
       "expedientemateria": {
         "faixas": [
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 85,
+            "hi": 87,
             "lo": 1,
-            "n": 85,
+            "n": 87,
             "lo_data": "2023-05-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 85
+        "total_fonte": 87
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 95,
+            "hi": 99,
             "lo": 1,
-            "n": 90,
+            "n": 94,
             "lo_data": "2023-05-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 90
+        "total_fonte": 94
       }
     },
     "tabelas_em": {
@@ -197,7 +204,7 @@
       "tipos_resultado": "2026-11-17T01:20:14.715Z",
       "tipos_materia": "2026-11-21T13:45:21.722Z",
       "mandatos": "2026-11-23T16:18:50.309Z",
-      "tipos_norma": "2026-11-07T21:29:38.110Z",
+      "tipos_norma": "2026-12-05T14:53:16.773Z",
       "tipos_sessao": "2026-11-07T21:30:42.306Z",
       "partidos": "2026-11-07T21:31:40.409Z",
       "filiacoes": "2026-11-07T21:32:42.417Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-07T21:34:43.104Z",
       "autores": "2026-11-07T21:35:44.414Z"
     },
-    "ultima_requisicao": "2026-12-03T05:11:14.183Z",
+    "ultima_requisicao": "2026-12-05T14:53:10.768Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

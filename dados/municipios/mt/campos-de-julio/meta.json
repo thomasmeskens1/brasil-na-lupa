@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-03T19:08:45.447Z",
-  "ultima_execucao": "2026-12-03T19:08:29.909Z",
+  "atualizado_em": "2026-12-05T14:54:25.745Z",
+  "ultima_execucao": "2026-12-05T14:42:00.923Z",
   "uf": "MT",
   "casa": "cm-campos-de-julio",
   "orgao": "Câmara Municipal de Campos de Júlio",
   "host": "sapl.camposdejulio.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-03"
+    "fim": "2026-12-05"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Campos de Júlio (API REST pública)",
       "url": "https://sapl.camposdejulio.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Campos de Júlio",
-      "acessado_em": "2026-12-03"
+      "acessado_em": "2026-12-05"
     }
   ],
   "robots": {
-    "sapl.camposdejulio.mt.leg.br": null
+    "sapl.camposdejulio.mt.leg.br": {
+      "lido_em": "2026-12-05T14:42:00.923Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 13,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -73,11 +80,11 @@
   ],
   "contagens": {
     "parlamentares": 10,
-    "parlamentares_em_exercicio": 10,
-    "proposicoes": 364,
+    "parlamentares_em_exercicio": 9,
+    "proposicoes": 383,
     "normas": 160,
-    "sessoes": 10,
-    "itens_pauta": 204,
+    "sessoes": 11,
+    "itens_pauta": 243,
     "votacoes": 184,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 81,
@@ -116,28 +123,28 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 275,
+            "hi": 335,
             "lo": 31,
-            "n": 186,
+            "n": 224,
             "lo_data": "2026-08-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 186
+        "total_fonte": 224
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 28,
+            "hi": 29,
             "lo": 5,
-            "n": 18,
+            "n": 19,
             "lo_data": "2026-08-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 18
+        "total_fonte": 19
       },
       "sessaoplenaria": {
         "faixas": [
@@ -150,20 +157,20 @@
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 10
+        "total_fonte": 11
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 394,
+            "hi": 414,
             "lo": 4,
-            "n": 364,
+            "n": 383,
             "lo_data": "2026-07-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 364
+        "total_fonte": 383
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1208,
+            "hi": 1324,
             "lo": 17,
-            "n": 1088,
+            "n": 1200,
             "lo_data": "2026-07-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1085
+        "total_fonte": 1197
       }
     },
     "tabelas_em": {
@@ -201,11 +208,11 @@
       "tipos_sessao": "2026-11-25T15:58:33.270Z",
       "partidos": "2026-11-27T01:24:29.263Z",
       "filiacoes": "2026-12-02T00:11:50.422Z",
-      "parlamentares": "2026-11-06T10:54:35.715Z",
+      "parlamentares": "2026-12-05T14:54:25.745Z",
       "status_tramitacao": "2026-11-06T10:55:36.922Z",
       "autores": "2026-11-06T10:56:38.908Z"
     },
-    "ultima_requisicao": "2026-12-03T19:08:29.909Z",
+    "ultima_requisicao": "2026-12-05T14:54:18.501Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

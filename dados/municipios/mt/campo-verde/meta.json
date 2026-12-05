@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-03T19:08:44.639Z",
-  "ultima_execucao": "2026-12-03T19:08:29.899Z",
+  "atualizado_em": "2026-12-05T15:01:31.106Z",
+  "ultima_execucao": "2026-12-05T14:42:00.914Z",
   "uf": "MT",
   "casa": "cm-campo-verde",
   "orgao": "Câmara Municipal de Campo Verde",
   "host": "sapl.campoverde.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-03"
+    "fim": "2026-12-05"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Campo Verde (API REST pública)",
       "url": "https://sapl.campoverde.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Campo Verde",
-      "acessado_em": "2026-12-03"
+      "acessado_em": "2026-12-05"
     }
   ],
   "robots": {
-    "sapl.campoverde.mt.leg.br": null
+    "sapl.campoverde.mt.leg.br": {
+      "lido_em": "2026-12-05T14:42:00.914Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,11 @@
     "proposicoes": 1652,
     "normas": 482,
     "sessoes": 203,
-    "itens_pauta": 2502,
+    "itens_pauta": 2510,
     "votacoes": 1593,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 1209,
-      "em-coleta": 61,
+      "inexistentes-na-fonte": 1217,
+      "em-coleta": 53,
       "coletados": 323
     },
     "votos_individuais": 4113
@@ -203,10 +210,10 @@
       "partidos": "2026-11-25T16:05:39.373Z",
       "filiacoes": "2026-11-27T01:32:30.627Z",
       "parlamentares": "2026-12-02T00:19:56.165Z",
-      "status_tramitacao": "2026-11-06T10:55:34.690Z",
+      "status_tramitacao": "2026-12-05T15:01:31.106Z",
       "autores": "2026-11-06T10:56:37.905Z"
     },
-    "ultima_requisicao": "2026-12-03T19:08:29.899Z",
+    "ultima_requisicao": "2026-12-05T15:01:25.723Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

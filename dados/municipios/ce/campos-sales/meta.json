@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-03T19:08:45.532Z",
-  "ultima_execucao": "2026-12-03T19:08:29.941Z",
+  "atualizado_em": "2026-12-05T14:50:26.445Z",
+  "ultima_execucao": "2026-12-05T14:42:00.956Z",
   "uf": "CE",
   "casa": "cm-campos-sales",
   "orgao": "Câmara Municipal de Campos Sales",
   "host": "sapl.campossales.ce.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-03"
+    "fim": "2026-12-05"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Campos Sales (API REST pública)",
       "url": "https://sapl.campossales.ce.leg.br/api/",
       "orgao": "Câmara Municipal de Campos Sales",
-      "acessado_em": "2026-12-03"
+      "acessado_em": "2026-12-05"
     }
   ],
   "robots": {
-    "sapl.campossales.ce.leg.br": null
+    "sapl.campossales.ce.leg.br": {
+      "lido_em": "2026-12-05T14:42:00.956Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 9,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 12,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 837,
+    "proposicoes": 846,
     "normas": 0,
-    "sessoes": 116,
-    "itens_pauta": 1143,
+    "sessoes": 117,
+    "itens_pauta": 1155,
     "votacoes": 707,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 106,
@@ -116,15 +123,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1414,
+            "hi": 1426,
             "lo": 45,
-            "n": 1106,
+            "n": 1118,
             "lo_data": "2024-03-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1145
+        "total_fonte": 1157
       },
       "expedientemateria": {
         "faixas": [
@@ -142,28 +149,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 148,
+            "hi": 149,
             "lo": 3,
-            "n": 116,
+            "n": 117,
             "lo_data": "2023-12-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 116
+        "total_fonte": 117
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 873,
+            "hi": 882,
             "lo": 6,
-            "n": 837,
+            "n": 846,
             "lo_data": "2023-12-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 837
+        "total_fonte": 846
       },
       "normajuridica": {
         "faixas": [],
@@ -188,10 +195,10 @@
       "partidos": "2026-11-25T15:54:30.647Z",
       "filiacoes": "2026-11-27T01:21:22.517Z",
       "parlamentares": "2026-12-02T00:08:48.043Z",
-      "status_tramitacao": "2026-11-06T10:55:36.534Z",
+      "status_tramitacao": "2026-12-05T14:50:26.445Z",
       "autores": "2026-11-06T10:56:38.464Z"
     },
-    "ultima_requisicao": "2026-12-03T19:08:29.941Z",
+    "ultima_requisicao": "2026-12-05T14:50:11.132Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
