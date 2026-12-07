@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T00:18:31.821Z",
-  "ultima_execucao": "2026-12-05T00:18:07.198Z",
+  "atualizado_em": "2026-12-07T00:13:55.900Z",
+  "ultima_execucao": "2026-12-06T23:54:30.063Z",
   "uf": "MG",
   "casa": "cm-andradas",
   "orgao": "Câmara Municipal de Andradas",
   "host": "sapl.andradas.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-04"
+    "fim": "2026-12-06"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Andradas (API REST pública)",
       "url": "https://sapl.andradas.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Andradas",
-      "acessado_em": "2026-12-04"
+      "acessado_em": "2026-12-06"
     }
   ],
   "robots": {
-    "sapl.andradas.mg.leg.br": null
+    "sapl.andradas.mg.leg.br": {
+      "lido_em": "2026-12-06T23:54:30.063Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 4426,
-    "normas": 297,
+    "proposicoes": 4467,
+    "normas": 327,
     "sessoes": 188,
     "itens_pauta": 396,
     "votacoes": 198,
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 17558,
+            "hi": 17592,
             "lo": 13162,
-            "n": 4345,
+            "n": 4379,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 17197
+        "total_fonte": 17230
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1041,
+            "hi": 1071,
             "lo": 741,
-            "n": 297,
+            "n": 327,
             "lo_data": "2023-07-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1014
+        "total_fonte": 1044
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 19722,
+            "hi": 19772,
             "lo": 16049,
-            "n": 3638,
+            "n": 3688,
             "lo_data": "2024-11-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 19257
+        "total_fonte": 19307
       }
     },
     "tabelas_em": {
@@ -200,13 +207,13 @@
       "mandatos": "2026-11-21T13:53:26.620Z",
       "tipos_norma": "2026-11-23T16:26:54.707Z",
       "tipos_sessao": "2026-11-28T01:06:10.026Z",
-      "partidos": "2026-11-05T17:10:01.640Z",
+      "partidos": "2026-12-07T00:13:55.900Z",
       "filiacoes": "2026-11-05T17:11:02.673Z",
       "parlamentares": "2026-11-05T17:12:05.549Z",
       "status_tramitacao": "2026-11-05T17:13:06.725Z",
       "autores": "2026-11-05T17:14:06.292Z"
     },
-    "ultima_requisicao": "2026-12-05T00:18:07.198Z",
+    "ultima_requisicao": "2026-12-07T00:13:49.067Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

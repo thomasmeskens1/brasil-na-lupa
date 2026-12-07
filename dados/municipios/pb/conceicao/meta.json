@@ -1,0 +1,206 @@
+{
+  "atualizado_em": "2026-12-07T00:44:21.139Z",
+  "ultima_execucao": "2026-12-06T23:54:28.311Z",
+  "uf": "PB",
+  "casa": "cm-conceicao",
+  "orgao": "Câmara Municipal de Conceição",
+  "host": "sapl.conceicao.pb.leg.br",
+  "periodo": {
+    "inicio": "2025-01-01",
+    "fim": "2026-12-06"
+  },
+  "modo": "incremental",
+  "fontes": [
+    {
+      "titulo": "SAPL — Câmara Municipal de Conceição (API REST pública)",
+      "url": "https://sapl.conceicao.pb.leg.br/api/",
+      "orgao": "Câmara Municipal de Conceição",
+      "acessado_em": "2026-12-06"
+    }
+  ],
+  "robots": {
+    "sapl.conceicao.pb.leg.br": {
+      "lido_em": "2026-12-06T23:54:28.311Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
+  },
+  "execucao": {
+    "requisicoes": 50,
+    "falhas": []
+  },
+  "cobertura": {
+    "registrovotacao": {
+      "desde": "0000-00-00",
+      "concluida": true
+    },
+    "votoparlamentar": {
+      "desde": "0000-00-00",
+      "concluida": true
+    },
+    "ordemdia": {
+      "desde": "0000-00-00",
+      "concluida": true
+    },
+    "expedientemateria": {
+      "desde": null,
+      "concluida": true
+    },
+    "sessaoplenaria": {
+      "desde": "0000-00-00",
+      "concluida": true
+    },
+    "materialegislativa": {
+      "desde": "0000-00-00",
+      "concluida": true
+    },
+    "normajuridica": {
+      "desde": null,
+      "concluida": true
+    },
+    "tramitacao": {
+      "desde": "0000-00-00",
+      "concluida": true
+    }
+  },
+  "observacoes": [
+    "Fonte: API REST pública do SAPL 3 (Interlegis) da Câmara Municipal. robots.txt lido antes de qualquer outra requisição; no máximo 1 requisição a cada 61 s (ou Crawl-delay + 1 s) por host, inclusive entre execuções; /materia/docacessorio/ nunca é acessado; nenhum PDF é baixado.",
+    "Carga incremental e retomável: cada rota é lida do registro mais novo para o mais antigo (o=-id); o cursor guarda as faixas de ids já lidas e a cobertura (data mais antiga contígua). Prioridade: o que é novo; depois retroage até o início da legislatura atual.",
+    "Tipo de votação vem do item da pauta (Ordem do Dia ou Expediente): 1 Simbólica, 2 Nominal, 3 Secreta. Voto individual só a partir do registro oficial por parlamentar (votoparlamentar), com o rótulo literal da fonte (\"Não Votou\" não é voto contrário). Nunca deduzido de \"unanimidade\" nem dos totais.",
+    "Votação nominal sem voto por parlamentar na fonte: \"Informação não disponível em fonte oficial\", só depois que a coleta dos votos já passou da data da votação; antes disso a situação é \"em-coleta\".",
+    "Votação simbólica: placar null e votos vazios; os números lançados no registro ficam em \"totais_registrados\" e não são votos.",
+    "Partido no voto: filiação registrada no SAPL vigente na data da votação; sem filiação registrada ou com mais de uma, null.",
+    "Sem CPF, RG, telefone, endereço, data de nascimento, IP ou usuário do sistema; e-mail só do domínio institucional da Casa. Ementas, observações e tramitações passam pelo mascaramento de nomes de particulares (diretriz 12); trechos em dúvida ficam marcados até a curadoria (revisao/mascaras.json).",
+    "Datas impossíveis ou posteriores à coleta (ex.: erros de digitação) ficam null, com o valor bruto anotado em lacunas; nada é corrigido."
+  ],
+  "contagens": {
+    "parlamentares": 13,
+    "parlamentares_em_exercicio": 11,
+    "proposicoes": 294,
+    "normas": 0,
+    "sessoes": 94,
+    "itens_pauta": 388,
+    "votacoes": 276,
+    "votacoes_por_situacao_dos_votos": {
+      "coletados": 126,
+      "inexistentes-na-fonte": 80,
+      "em-coleta": 70
+    },
+    "votos_individuais": 1174
+  },
+  "cursor": {
+    "fluxos": {
+      "registrovotacao": {
+        "faixas": [
+          {
+            "hi": 280,
+            "lo": 2,
+            "n": 276,
+            "lo_data": "2023-04-11"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": 100,
+        "total_fonte": 276
+      },
+      "votoparlamentar": {
+        "faixas": [
+          {
+            "hi": 2503,
+            "lo": 1328,
+            "n": 1176,
+            "lo_data": "2024-08-20"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": 100,
+        "total_fonte": 2463
+      },
+      "ordemdia": {
+        "faixas": [
+          {
+            "hi": 525,
+            "lo": 121,
+            "n": 388,
+            "lo_data": "2023-11-22"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": 100,
+        "total_fonte": 504
+      },
+      "expedientemateria": {
+        "faixas": [],
+        "concluido": true,
+        "tamanho_pagina": null,
+        "total_fonte": 0
+      },
+      "sessaoplenaria": {
+        "faixas": [
+          {
+            "hi": 103,
+            "lo": 2,
+            "n": 94,
+            "lo_data": "2023-04-11"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": null,
+        "total_fonte": 94
+      },
+      "materialegislativa": {
+        "faixas": [
+          {
+            "hi": 370,
+            "lo": 77,
+            "n": 294,
+            "lo_data": "2023-10-23"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": 100,
+        "total_fonte": 370
+      },
+      "normajuridica": {
+        "faixas": [],
+        "concluido": true,
+        "tamanho_pagina": null,
+        "total_fonte": 0
+      },
+      "tramitacao": {
+        "faixas": [
+          {
+            "hi": 375,
+            "lo": 82,
+            "n": 294,
+            "lo_data": "2023-10-24"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": 100,
+        "total_fonte": 375
+      }
+    },
+    "tabelas_em": {
+      "legislaturas": "2026-12-06T23:55:35.277Z",
+      "tipos_resultado": "2026-12-06T23:56:35.069Z",
+      "tipos_materia": "2026-12-06T23:57:36.026Z",
+      "mandatos": "2026-12-06T23:58:37.505Z",
+      "tipos_norma": "2026-12-07T00:07:45.706Z",
+      "tipos_sessao": "2026-12-07T00:08:46.722Z",
+      "partidos": "2026-12-07T00:09:50.079Z",
+      "filiacoes": "2026-12-07T00:10:49.161Z",
+      "parlamentares": "2026-12-07T00:11:50.096Z",
+      "status_tramitacao": "2026-12-07T00:12:50.965Z",
+      "autores": "2026-12-07T00:13:52.340Z"
+    },
+    "ultima_requisicao": "2026-12-07T00:44:17.750Z",
+    "pendencias_inexistentes": [],
+    "page_size_solicitado": 1000
+  }
+}

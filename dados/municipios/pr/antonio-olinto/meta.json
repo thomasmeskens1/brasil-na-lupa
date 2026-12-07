@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T00:18:32.368Z",
-  "ultima_execucao": "2026-12-05T00:18:07.250Z",
+  "atualizado_em": "2026-12-07T00:13:55.692Z",
+  "ultima_execucao": "2026-12-06T23:54:30.114Z",
   "uf": "PR",
   "casa": "cm-antonio-olinto",
   "orgao": "Câmara Municipal de Antônio Olinto",
   "host": "sapl.antonioolinto.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-04"
+    "fim": "2026-12-06"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Antônio Olinto (API REST pública)",
       "url": "https://sapl.antonioolinto.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Antônio Olinto",
-      "acessado_em": "2026-12-04"
+      "acessado_em": "2026-12-06"
     }
   ],
   "robots": {
-    "sapl.antonioolinto.pr.leg.br": null
+    "sapl.antonioolinto.pr.leg.br": {
+      "lido_em": "2026-12-06T23:54:30.114Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 575,
-    "normas": 199,
+    "proposicoes": 583,
+    "normas": 209,
     "sessoes": 272,
     "itens_pauta": 403,
-    "votacoes": 389,
+    "votacoes": 399,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 21,
-      "inexistentes-na-fonte": 367,
+      "inexistentes-na-fonte": 377,
       "coletados": 1
     },
     "votos_individuais": 17
@@ -91,15 +98,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 834,
+            "hi": 844,
             "lo": 434,
-            "n": 388,
+            "n": 398,
             "lo_data": "2024-03-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 801
+        "total_fonte": 811
       },
       "votoparlamentar": {
         "faixas": [
@@ -169,28 +176,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 606,
+            "hi": 616,
             "lo": 372,
-            "n": 199,
+            "n": 209,
             "lo_data": "2003-12-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 570
+        "total_fonte": 580
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 3444,
+            "hi": 3483,
             "lo": 1899,
-            "n": 1492,
+            "n": 1530,
             "lo_data": "2024-08-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3269
+        "total_fonte": 3307
       }
     },
     "tabelas_em": {
@@ -200,13 +207,13 @@
       "mandatos": "2026-11-21T13:53:26.221Z",
       "tipos_norma": "2026-11-23T16:26:55.511Z",
       "tipos_sessao": "2026-11-28T01:05:12.184Z",
-      "partidos": "2026-11-05T17:10:02.839Z",
+      "partidos": "2026-12-07T00:13:55.692Z",
       "filiacoes": "2026-11-05T17:11:03.691Z",
       "parlamentares": "2026-11-05T17:12:06.793Z",
       "status_tramitacao": "2026-11-05T17:13:05.689Z",
       "autores": "2026-11-05T17:15:07.909Z"
     },
-    "ultima_requisicao": "2026-12-05T00:18:07.250Z",
+    "ultima_requisicao": "2026-12-07T00:13:49.126Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

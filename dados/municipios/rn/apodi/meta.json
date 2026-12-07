@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T00:18:32.732Z",
-  "ultima_execucao": "2026-12-05T00:18:07.283Z",
+  "atualizado_em": "2026-12-07T00:04:48.896Z",
+  "ultima_execucao": "2026-12-06T23:54:30.147Z",
   "uf": "RN",
   "casa": "cm-apodi",
   "orgao": "Câmara Municipal de Apodi",
   "host": "sapl.apodi.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-04"
+    "fim": "2026-12-06"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Apodi (API REST pública)",
       "url": "https://sapl.apodi.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Apodi",
-      "acessado_em": "2026-12-04"
+      "acessado_em": "2026-12-06"
     }
   ],
   "robots": {
-    "sapl.apodi.rn.leg.br": null
+    "sapl.apodi.rn.leg.br": {
+      "lido_em": "2026-12-06T23:54:30.147Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 1338,
+    "proposicoes": 1360,
     "normas": 392,
     "sessoes": 167,
-    "itens_pauta": 613,
+    "itens_pauta": 621,
     "votacoes": 141,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 141
@@ -115,28 +122,28 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 278,
+            "hi": 284,
             "lo": 1,
-            "n": 263,
+            "n": 269,
             "lo_data": "2023-10-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 263
+        "total_fonte": 269
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 355,
+            "hi": 357,
             "lo": 2,
-            "n": 350,
+            "n": 352,
             "lo_data": "2023-08-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 350
+        "total_fonte": 352
       },
       "sessaoplenaria": {
         "faixas": [
@@ -154,15 +161,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3497,
+            "hi": 3519,
             "lo": 2153,
-            "n": 1338,
+            "n": 1360,
             "lo_data": "2024-08-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3489
+        "total_fonte": 3511
       },
       "normajuridica": {
         "faixas": [
@@ -191,13 +198,13 @@
       "mandatos": "2026-11-21T13:44:21.768Z",
       "tipos_norma": "2026-11-23T16:17:49.384Z",
       "tipos_sessao": "2026-11-28T00:57:10.613Z",
-      "partidos": "2026-11-05T17:10:01.839Z",
+      "partidos": "2026-12-07T00:04:48.896Z",
       "filiacoes": "2026-11-05T17:11:02.882Z",
       "parlamentares": "2026-11-05T17:13:04.919Z",
       "status_tramitacao": "2026-11-05T17:14:05.443Z",
       "autores": "2026-11-05T17:15:06.493Z"
     },
-    "ultima_requisicao": "2026-12-05T00:18:07.283Z",
+    "ultima_requisicao": "2026-12-07T00:04:40.147Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
