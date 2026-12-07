@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:08.113Z",
-  "ultima_execucao": "2026-12-05T23:31:51.793Z",
+  "atualizado_em": "2026-12-07T17:38:00.578Z",
+  "ultima_execucao": "2026-12-07T17:29:35.704Z",
   "uf": "PB",
   "casa": "cm-lagoa",
   "orgao": "Câmara Municipal de Lagoa",
   "host": "sapl.lagoa.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lagoa (API REST pública)",
       "url": "https://sapl.lagoa.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Lagoa",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.lagoa.pb.leg.br": null
+    "sapl.lagoa.pb.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.704Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 9,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -187,10 +194,10 @@
       "partidos": "2026-11-26T01:23:29.506Z",
       "filiacoes": "2026-12-02T14:50:27.782Z",
       "parlamentares": "2026-12-04T06:24:04.064Z",
-      "status_tramitacao": "2026-11-06T13:36:36.477Z",
+      "status_tramitacao": "2026-12-07T17:38:00.578Z",
       "autores": "2026-11-06T13:37:36.579Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.793Z",
+    "ultima_requisicao": "2026-12-07T17:37:46.905Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

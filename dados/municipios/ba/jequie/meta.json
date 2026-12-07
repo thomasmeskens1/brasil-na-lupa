@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:06.983Z",
-  "ultima_execucao": "2026-12-05T23:31:51.632Z",
+  "atualizado_em": "2026-12-07T17:49:06.664Z",
+  "ultima_execucao": "2026-12-07T17:29:35.461Z",
   "uf": "BA",
   "casa": "cm-jequie",
   "orgao": "Câmara Municipal de Jequié",
   "host": "sapl.jequie.ba.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jequié (API REST pública)",
       "url": "https://sapl.jequie.ba.leg.br/api/",
       "orgao": "Câmara Municipal de Jequié",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jequie.ba.leg.br": null
+    "sapl.jequie.ba.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.461Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 19,
     "parlamentares_em_exercicio": 19,
-    "proposicoes": 2804,
-    "normas": 703,
+    "proposicoes": 2821,
+    "normas": 706,
     "sessoes": 303,
-    "itens_pauta": 2921,
+    "itens_pauta": 2927,
     "votacoes": 683,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 161,
@@ -131,15 +138,15 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 7001,
+            "hi": 7007,
             "lo": 4459,
-            "n": 2231,
+            "n": 2237,
             "lo_data": "2024-08-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5622
+        "total_fonte": 5628
       },
       "sessaoplenaria": {
         "faixas": [
@@ -157,41 +164,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 8372,
+            "hi": 8381,
             "lo": 5447,
-            "n": 2746,
+            "n": 2755,
             "lo_data": "2024-09-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 7288
+        "total_fonte": 7297
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2198,
+            "hi": 2201,
             "lo": 1490,
-            "n": 702,
+            "n": 705,
             "lo_data": "2007-11-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2169
+        "total_fonte": 2172
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 36560,
+            "hi": 36587,
             "lo": 22679,
-            "n": 13176,
+            "n": 13203,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 34281
+        "total_fonte": 34308
       }
     },
     "tabelas_em": {
@@ -205,9 +212,9 @@
       "filiacoes": "2026-11-30T17:22:50.687Z",
       "parlamentares": "2026-12-02T15:01:34.379Z",
       "status_tramitacao": "2026-12-04T06:36:07.303Z",
-      "autores": "2026-11-06T13:37:34.839Z"
+      "autores": "2026-12-07T17:49:06.664Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.632Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.333Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:02.832Z",
-  "ultima_execucao": "2026-12-05T23:31:51.394Z",
+  "atualizado_em": "2026-12-07T17:50:18.755Z",
+  "ultima_execucao": "2026-12-07T17:29:35.211Z",
   "uf": "PR",
   "casa": "cm-ivaipora",
   "orgao": "Câmara Municipal de Ivaiporã",
   "host": "sapl.ivaipora.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ivaiporã (API REST pública)",
       "url": "https://sapl.ivaipora.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Ivaiporã",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.ivaipora.pr.leg.br": null
+    "sapl.ivaipora.pr.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.211Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 8,
-    "proposicoes": 4201,
-    "normas": 771,
+    "proposicoes": 4219,
+    "normas": 773,
     "sessoes": 300,
-    "itens_pauta": 2164,
+    "itens_pauta": 2168,
     "votacoes": 791,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 546,
@@ -117,28 +124,28 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1347,
+            "hi": 1350,
             "lo": 369,
-            "n": 845,
+            "n": 848,
             "lo_data": "2024-06-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1183
+        "total_fonte": 1186
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 3616,
+            "hi": 3617,
             "lo": 2129,
-            "n": 1319,
+            "n": 1320,
             "lo_data": "2024-10-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3343
+        "total_fonte": 3344
       },
       "sessaoplenaria": {
         "faixas": [
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 14228,
+            "hi": 14238,
             "lo": 10071,
-            "n": 4137,
+            "n": 4147,
             "lo_data": "2022-10-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 14107
+        "total_fonte": 14117
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 11265,
+            "hi": 11268,
             "lo": 6686,
-            "n": 4438,
+            "n": 4441,
             "lo_data": "2024-12-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10995
+        "total_fonte": 10998
       }
     },
     "tabelas_em": {
@@ -204,9 +211,9 @@
       "filiacoes": "2026-11-30T17:23:50.292Z",
       "parlamentares": "2026-12-02T15:02:33.007Z",
       "status_tramitacao": "2026-12-04T06:35:06.903Z",
-      "autores": "2026-11-06T13:40:35.181Z"
+      "autores": "2026-12-07T17:50:18.755Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.394Z",
+    "ultima_requisicao": "2026-12-07T17:50:00.331Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

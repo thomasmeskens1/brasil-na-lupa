@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:05.349Z",
-  "ultima_execucao": "2026-12-05T23:31:51.041Z",
+  "atualizado_em": "2026-12-07T17:49:01.524Z",
+  "ultima_execucao": "2026-12-07T17:29:34.481Z",
   "uf": "SP",
   "casa": "cm-galia",
   "orgao": "Câmara Municipal de Gália",
   "host": "sapl.galia.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Gália (API REST pública)",
       "url": "https://sapl.galia.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Gália",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.galia.sp.leg.br": null
+    "sapl.galia.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:34.481Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 658,
+    "proposicoes": 666,
     "normas": 6,
     "sessoes": 202,
     "itens_pauta": 704,
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-30T17:22:44.548Z",
       "partidos": "2026-12-02T15:01:31.230Z",
       "filiacoes": "2026-12-04T06:35:04.387Z",
-      "parlamentares": "2026-11-06T10:54:48.726Z",
+      "parlamentares": "2026-12-07T17:49:01.524Z",
       "status_tramitacao": "2026-11-06T10:55:48.533Z",
       "autores": "2026-11-06T10:57:50.737Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.041Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.323Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

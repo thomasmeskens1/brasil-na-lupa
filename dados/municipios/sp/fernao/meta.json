@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:05.409Z",
-  "ultima_execucao": "2026-12-05T23:31:51.032Z",
+  "atualizado_em": "2026-12-07T17:49:01.235Z",
+  "ultima_execucao": "2026-12-07T17:29:34.466Z",
   "uf": "SP",
   "casa": "cm-fernao",
   "orgao": "Câmara Municipal de Fernão",
   "host": "sapl.fernao.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Fernão (API REST pública)",
       "url": "https://sapl.fernao.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Fernão",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.fernao.sp.leg.br": null
+    "sapl.fernao.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:34.466Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 836,
-    "normas": 499,
-    "sessoes": 200,
-    "itens_pauta": 791,
+    "proposicoes": 844,
+    "normas": 500,
+    "sessoes": 201,
+    "itens_pauta": 793,
     "votacoes": 401,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 151,
@@ -130,28 +137,28 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 4059,
+            "hi": 4062,
             "lo": 3529,
-            "n": 491,
+            "n": 493,
             "lo_data": "2024-03-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1905
+        "total_fonte": 1907
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 3017,
+            "hi": 3018,
             "lo": 1810,
-            "n": 200,
+            "n": 201,
             "lo_data": "2019-09-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1031
+        "total_fonte": 1032
       },
       "materialegislativa": {
         "faixas": [
@@ -169,28 +176,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 42847,
+            "hi": 42848,
             "lo": 42443,
-            "n": 399,
+            "n": 400,
             "lo_data": "2024-01-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3236
+        "total_fonte": 3237
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 13573,
+            "hi": 13580,
             "lo": 10234,
-            "n": 3122,
+            "n": 3129,
             "lo_data": "2024-10-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8981
+        "total_fonte": 8988
       }
     },
     "tabelas_em": {
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-30T17:22:46.208Z",
       "partidos": "2026-12-02T15:01:31.657Z",
       "filiacoes": "2026-12-04T06:35:04.018Z",
-      "parlamentares": "2026-11-06T10:54:47.942Z",
+      "parlamentares": "2026-12-07T17:49:01.234Z",
       "status_tramitacao": "2026-11-06T10:55:49.095Z",
       "autores": "2026-11-06T10:57:51.181Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.032Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.323Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

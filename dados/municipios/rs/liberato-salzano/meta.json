@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:09.464Z",
-  "ultima_execucao": "2026-12-05T23:31:52.017Z",
+  "atualizado_em": "2026-12-07T17:50:02.532Z",
+  "ultima_execucao": "2026-12-07T17:29:36.061Z",
   "uf": "RS",
   "casa": "cm-liberato-salzano",
   "orgao": "Câmara Municipal de Liberato Salzano",
   "host": "sapl.liberatosalzano.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Liberato Salzano (API REST pública)",
       "url": "https://sapl.liberatosalzano.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Liberato Salzano",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.liberatosalzano.rs.leg.br": null
+    "sapl.liberatosalzano.rs.leg.br": {
+      "lido_em": "2026-12-07T17:29:36.061Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 470,
+    "proposicoes": 479,
     "normas": 300,
     "sessoes": 200,
     "itens_pauta": 792,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1307,
+            "hi": 1308,
             "lo": 900,
-            "n": 398,
+            "n": 399,
             "lo_data": "2023-02-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1273
+        "total_fonte": 1274
       },
       "normajuridica": {
         "faixas": [
@@ -201,11 +208,11 @@
       "tipos_sessao": "2026-11-20T23:46:04.279Z",
       "partidos": "2026-11-22T13:46:51.989Z",
       "filiacoes": "2026-12-04T06:36:07.533Z",
-      "parlamentares": "2026-11-06T13:37:38.364Z",
+      "parlamentares": "2026-12-07T17:50:02.532Z",
       "status_tramitacao": "2026-11-06T13:38:38.687Z",
       "autores": "2026-11-06T13:39:39.629Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:52.017Z",
+    "ultima_requisicao": "2026-12-07T17:50:00.335Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:06.619Z",
-  "ultima_execucao": "2026-12-05T23:31:51.513Z",
+  "atualizado_em": "2026-12-07T17:49:07.015Z",
+  "ultima_execucao": "2026-12-07T17:29:35.359Z",
   "uf": "PR",
   "casa": "cm-jardim-alegre",
   "orgao": "Câmara Municipal de Jardim Alegre",
   "host": "sapl.jardimalegre.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jardim Alegre (API REST pública)",
       "url": "https://sapl.jardimalegre.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Jardim Alegre",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jardimalegre.pr.leg.br": null
+    "sapl.jardimalegre.pr.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.359Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1004,
+    "proposicoes": 1013,
     "normas": 499,
     "sessoes": 180,
-    "itens_pauta": 1381,
+    "itens_pauta": 1397,
     "votacoes": 595,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 127,
-      "em-coleta": 24,
+      "inexistentes-na-fonte": 135,
+      "em-coleta": 16,
       "coletados": 442,
       "nao-se-aplica": 2
     },
@@ -131,15 +138,15 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1329,
+            "hi": 1338,
             "lo": 438,
-            "n": 856,
+            "n": 864,
             "lo_data": "2024-07-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1258
+        "total_fonte": 1266
       },
       "sessaoplenaria": {
         "faixas": [
@@ -157,15 +164,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2227,
+            "hi": 2236,
             "lo": 1269,
-            "n": 946,
+            "n": 955,
             "lo_data": "2024-07-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2197
+        "total_fonte": 2206
       },
       "normajuridica": {
         "faixas": [
@@ -183,19 +190,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 7119,
+            "hi": 7129,
             "lo": 3003,
-            "n": 4076,
+            "n": 4084,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 6964
+        "total_fonte": 6972
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-18T00:22:16.376Z",
+      "legislaturas": "2026-12-07T17:49:07.015Z",
       "tipos_resultado": "2026-11-19T14:51:32.879Z",
       "tipos_materia": "2026-11-20T23:45:58.380Z",
       "mandatos": "2026-11-22T13:46:48.213Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-02T15:01:33.049Z",
       "autores": "2026-12-04T06:35:07.521Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.513Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.331Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

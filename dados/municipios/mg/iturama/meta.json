@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:03.186Z",
-  "ultima_execucao": "2026-12-05T23:31:51.342Z",
+  "atualizado_em": "2026-12-07T17:50:02.332Z",
+  "ultima_execucao": "2026-12-07T17:29:35.129Z",
   "uf": "MG",
   "casa": "cm-iturama",
   "orgao": "Câmara Municipal de Iturama",
   "host": "sapl.iturama.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Iturama (API REST pública)",
       "url": "https://sapl.iturama.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Iturama",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.iturama.mg.leg.br": null
+    "sapl.iturama.mg.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.129Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 1083,
+    "proposicoes": 1096,
     "normas": 1366,
     "sessoes": 120,
     "itens_pauta": 1078,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 4222,
+            "hi": 4227,
             "lo": 3207,
-            "n": 1011,
+            "n": 1016,
             "lo_data": "2022-04-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4154
+        "total_fonte": 4159
       },
       "normajuridica": {
         "faixas": [
@@ -203,9 +210,9 @@
       "filiacoes": "2026-11-30T17:22:49.728Z",
       "parlamentares": "2026-12-02T15:02:32.793Z",
       "status_tramitacao": "2026-12-04T06:35:05.616Z",
-      "autores": "2026-11-06T13:39:33.384Z"
+      "autores": "2026-12-07T17:50:02.332Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.342Z",
+    "ultima_requisicao": "2026-12-07T17:50:00.329Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

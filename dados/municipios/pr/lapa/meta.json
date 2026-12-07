@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:08.764Z",
-  "ultima_execucao": "2026-12-05T23:31:51.963Z",
+  "atualizado_em": "2026-12-07T17:54:05.575Z",
+  "ultima_execucao": "2026-12-07T17:29:35.973Z",
   "uf": "PR",
   "casa": "cm-lapa",
   "orgao": "Câmara Municipal de Lapa - PR",
   "host": "sapl.lapa.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lapa - PR (API REST pública)",
       "url": "https://sapl.lapa.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Lapa - PR",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.lapa.pr.leg.br": null
+    "sapl.lapa.pr.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.973Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 25,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 2624,
+    "proposicoes": 2633,
     "normas": 582,
-    "sessoes": 204,
-    "itens_pauta": 2285,
+    "sessoes": 206,
+    "itens_pauta": 2295,
     "votacoes": 2188,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 14,
@@ -117,15 +124,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 7356,
+            "hi": 7366,
             "lo": 5044,
-            "n": 2267,
+            "n": 2277,
             "lo_data": "2024-07-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 6739
+        "total_fonte": 6749
       },
       "expedientemateria": {
         "faixas": [
@@ -143,28 +150,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 632,
+            "hi": 634,
             "lo": 426,
-            "n": 204,
+            "n": 206,
             "lo_data": "2023-02-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 621
+        "total_fonte": 623
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 14393,
+            "hi": 14394,
             "lo": 11791,
-            "n": 2552,
+            "n": 2553,
             "lo_data": "2024-10-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13964
+        "total_fonte": 13965
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 27704,
+            "hi": 28011,
             "lo": 18602,
-            "n": 8314,
+            "n": 8620,
             "lo_data": "2024-12-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 26431
+        "total_fonte": 26737
       }
     },
     "tabelas_em": {
@@ -204,9 +211,9 @@
       "filiacoes": "2026-11-26T01:35:36.946Z",
       "parlamentares": "2026-12-02T15:05:35.586Z",
       "status_tramitacao": "2026-12-04T06:35:08.694Z",
-      "autores": "2026-11-06T13:41:40.094Z"
+      "autores": "2026-12-07T17:54:05.575Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.963Z",
+    "ultima_requisicao": "2026-12-07T17:54:04.339Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

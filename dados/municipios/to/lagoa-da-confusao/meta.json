@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:08.180Z",
-  "ultima_execucao": "2026-12-05T23:31:51.836Z",
+  "atualizado_em": "2026-12-07T17:41:02.654Z",
+  "ultima_execucao": "2026-12-07T17:29:35.772Z",
   "uf": "TO",
   "casa": "cm-lagoa-da-confusao",
   "orgao": "Câmara Municipal de Lagoa da Confusão",
   "host": "sapl.lagoadaconfusao.to.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lagoa da Confusão (API REST pública)",
       "url": "https://sapl.lagoadaconfusao.to.leg.br/api/",
       "orgao": "Câmara Municipal de Lagoa da Confusão",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.lagoadaconfusao.to.leg.br": null
+    "sapl.lagoadaconfusao.to.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.772Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1230,
+    "proposicoes": 1232,
     "normas": 489,
-    "sessoes": 401,
-    "itens_pauta": 1754,
+    "sessoes": 402,
+    "itens_pauta": 1757,
     "votacoes": 881,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 37,
@@ -116,54 +123,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1051,
+            "hi": 1052,
             "lo": 1,
-            "n": 914,
+            "n": 915,
             "lo_data": "2023-02-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 914
+        "total_fonte": 915
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 983,
+            "hi": 985,
             "lo": 1,
-            "n": 840,
+            "n": 842,
             "lo_data": "2023-09-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 840
+        "total_fonte": 842
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 1155,
+            "hi": 1156,
             "lo": 758,
-            "n": 392,
+            "n": 393,
             "lo_data": "2007-03-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1130
+        "total_fonte": 1131
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 7754,
+            "hi": 7756,
             "lo": 6529,
-            "n": 1201,
+            "n": 1203,
             "lo_data": "1999-03-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 7646
+        "total_fonte": 7648
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 2694,
+            "hi": 2697,
             "lo": 207,
-            "n": 2400,
+            "n": 2403,
             "lo_data": "2024-11-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2579
+        "total_fonte": 2582
       }
     },
     "tabelas_em": {
@@ -202,10 +209,10 @@
       "partidos": "2026-11-26T01:34:39.779Z",
       "filiacoes": "2026-12-02T14:59:33.426Z",
       "parlamentares": "2026-12-04T06:27:08.126Z",
-      "status_tramitacao": "2026-11-06T13:36:35.878Z",
+      "status_tramitacao": "2026-12-07T17:41:02.653Z",
       "autores": "2026-11-06T13:37:36.717Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.836Z",
+    "ultima_requisicao": "2026-12-07T17:40:50.105Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

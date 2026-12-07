@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:03.465Z",
-  "ultima_execucao": "2026-12-05T23:31:51.304Z",
+  "atualizado_em": "2026-12-07T17:49:02.465Z",
+  "ultima_execucao": "2026-12-07T17:29:35.074Z",
   "uf": "SP",
   "casa": "cm-ituverava",
   "orgao": "Câmara Municipal de Ituverava",
   "host": "sapl.ituverava.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ituverava (API REST pública)",
       "url": "https://sapl.ituverava.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Ituverava",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.ituverava.sp.leg.br": null
+    "sapl.ituverava.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.074Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 14,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 2685,
+    "proposicoes": 2698,
     "normas": 113,
     "sessoes": 81,
     "itens_pauta": 2691,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3271,
+            "hi": 3276,
             "lo": 622,
-            "n": 2637,
+            "n": 2642,
             "lo_data": "2024-09-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3247
+        "total_fonte": 3252
       },
       "normajuridica": {
         "faixas": [
@@ -203,10 +210,10 @@
       "partidos": "2026-11-30T17:22:49.437Z",
       "filiacoes": "2026-12-02T15:21:51.201Z",
       "parlamentares": "2026-12-04T06:35:06.452Z",
-      "status_tramitacao": "2026-11-06T10:55:50.906Z",
+      "status_tramitacao": "2026-12-07T17:49:02.465Z",
       "autores": "2026-11-06T10:56:52.892Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.304Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.326Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

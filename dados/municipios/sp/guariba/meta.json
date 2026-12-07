@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:04.508Z",
-  "ultima_execucao": "2026-12-05T23:31:51.146Z",
+  "atualizado_em": "2026-12-07T17:40:56.461Z",
+  "ultima_execucao": "2026-12-07T17:29:34.685Z",
   "uf": "SP",
   "casa": "cm-guariba",
   "orgao": "Câmara Municipal de Guariba",
   "host": "sapl.guariba.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Guariba (API REST pública)",
       "url": "https://sapl.guariba.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Guariba",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.guariba.sp.leg.br": null
+    "sapl.guariba.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:34.685Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 799,
+    "proposicoes": 805,
     "normas": 402,
-    "sessoes": 202,
-    "itens_pauta": 993,
+    "sessoes": 203,
+    "itens_pauta": 1012,
     "votacoes": 410,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 7,
@@ -117,54 +124,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1363,
+            "hi": 1364,
             "lo": 1051,
-            "n": 306,
+            "n": 307,
             "lo_data": "2023-12-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1266
+        "total_fonte": 1267
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 4518,
+            "hi": 4536,
             "lo": 3803,
-            "n": 683,
+            "n": 701,
             "lo_data": "2024-06-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4331
+        "total_fonte": 4349
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 417,
+            "hi": 418,
             "lo": 213,
-            "n": 202,
+            "n": 203,
             "lo_data": "2020-12-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 411
+        "total_fonte": 412
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 11713,
+            "hi": 11719,
             "lo": 10910,
-            "n": 773,
+            "n": 779,
             "lo_data": "2024-04-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 11540
+        "total_fonte": 11546
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 32118,
+            "hi": 32155,
             "lo": 28562,
-            "n": 3443,
+            "n": 3480,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 31402
+        "total_fonte": 31439
       }
     },
     "tabelas_em": {
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-30T17:14:38.703Z",
       "partidos": "2026-12-02T14:53:23.504Z",
       "filiacoes": "2026-12-04T06:27:05.994Z",
-      "parlamentares": "2026-11-06T10:54:48.921Z",
+      "parlamentares": "2026-12-07T17:40:56.460Z",
       "status_tramitacao": "2026-11-06T10:55:50.306Z",
       "autores": "2026-11-06T10:56:53.330Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.146Z",
+    "ultima_requisicao": "2026-12-07T17:40:50.090Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

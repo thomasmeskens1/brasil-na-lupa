@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:06.960Z",
-  "ultima_execucao": "2026-12-05T23:31:51.550Z",
+  "atualizado_em": "2026-12-07T17:40:57.710Z",
+  "ultima_execucao": "2026-12-07T17:29:35.396Z",
   "uf": "PE",
   "casa": "cm-jatoba",
   "orgao": "Câmara Municipal de Jatobá",
   "host": "sapl.jatoba.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-02",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jatobá (API REST pública)",
       "url": "https://sapl.jatoba.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Jatobá",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jatoba.pe.leg.br": null
+    "sapl.jatoba.pe.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.396Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 416,
+    "proposicoes": 449,
     "normas": 202,
     "sessoes": 30,
     "itens_pauta": 69,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1501,
+            "hi": 1534,
             "lo": 1052,
-            "n": 416,
+            "n": 449,
             "lo_data": "2023-12-29"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1467
+        "total_fonte": 1500
       },
       "normajuridica": {
         "faixas": [
@@ -203,9 +210,9 @@
       "filiacoes": "2026-11-30T17:14:42.547Z",
       "parlamentares": "2026-12-02T14:53:30.681Z",
       "status_tramitacao": "2026-12-04T06:27:03.150Z",
-      "autores": "2026-11-06T13:37:34.178Z"
+      "autores": "2026-12-07T17:40:57.710Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.550Z",
+    "ultima_requisicao": "2026-12-07T17:40:50.100Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

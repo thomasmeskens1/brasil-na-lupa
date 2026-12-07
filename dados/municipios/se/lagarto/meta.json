@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:07.687Z",
-  "ultima_execucao": "2026-12-05T23:31:51.789Z",
+  "atualizado_em": "2026-12-07T17:49:03.308Z",
+  "ultima_execucao": "2026-12-07T17:29:35.697Z",
   "uf": "SE",
   "casa": "cm-lagarto",
   "orgao": "Câmara Municipal de Lagarto",
   "host": "sapl.lagarto.se.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lagarto (API REST pública)",
       "url": "https://sapl.lagarto.se.leg.br/api/",
       "orgao": "Câmara Municipal de Lagarto",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.lagarto.se.leg.br": null
+    "sapl.lagarto.se.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.697Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 19,
     "parlamentares_em_exercicio": 14,
-    "proposicoes": 2237,
+    "proposicoes": 2248,
     "normas": 395,
     "sessoes": 304,
     "itens_pauta": 608,
@@ -157,15 +164,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 7735,
+            "hi": 7738,
             "lo": 5576,
-            "n": 2139,
+            "n": 2142,
             "lo_data": "2024-04-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 7652
+        "total_fonte": 7655
       },
       "normajuridica": {
         "faixas": [
@@ -195,7 +202,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T22:02:38.709Z",
+      "legislaturas": "2026-12-07T17:49:03.307Z",
       "tipos_resultado": "2026-11-16T14:05:40.317Z",
       "tipos_materia": "2026-11-18T00:21:17.012Z",
       "mandatos": "2026-11-19T14:51:33.149Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-02T15:01:34.221Z",
       "autores": "2026-12-04T06:35:08.594Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.789Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.329Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

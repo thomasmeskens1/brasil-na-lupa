@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:06.858Z",
-  "ultima_execucao": "2026-12-05T23:31:51.544Z",
+  "atualizado_em": "2026-12-07T17:40:57.264Z",
+  "ultima_execucao": "2026-12-07T17:29:35.390Z",
   "uf": "PR",
   "casa": "cm-jataizinho",
   "orgao": "Câmara Municipal de Jataizinho",
   "host": "sapl.jataizinho.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jataizinho (API REST pública)",
       "url": "https://sapl.jataizinho.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Jataizinho",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jataizinho.pr.leg.br": null
+    "sapl.jataizinho.pr.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.390Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,9 +81,9 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 531,
+    "proposicoes": 536,
     "normas": 340,
-    "sessoes": 202,
+    "sessoes": 204,
     "itens_pauta": 418,
     "votacoes": 424,
     "votacoes_por_situacao_dos_votos": {
@@ -143,28 +150,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 729,
+            "hi": 731,
             "lo": 526,
-            "n": 202,
+            "n": 204,
             "lo_data": "2022-12-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 724
+        "total_fonte": 726
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2414,
+            "hi": 2419,
             "lo": 1999,
-            "n": 415,
+            "n": 420,
             "lo_data": "2023-09-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2392
+        "total_fonte": 2397
       },
       "normajuridica": {
         "faixas": [
@@ -182,19 +189,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 20146,
+            "hi": 20171,
             "lo": 17192,
-            "n": 2912,
+            "n": 2937,
             "lo_data": "2024-10-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 19459
+        "total_fonte": 19484
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-18T00:22:16.577Z",
+      "legislaturas": "2026-12-07T17:40:57.263Z",
       "tipos_resultado": "2026-11-19T14:51:29.789Z",
       "tipos_materia": "2026-11-20T23:46:02.235Z",
       "mandatos": "2026-11-22T13:46:47.795Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-02T14:54:26.166Z",
       "autores": "2026-12-04T06:27:03.728Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.544Z",
+    "ultima_requisicao": "2026-12-07T17:40:50.098Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:02.814Z",
-  "ultima_execucao": "2026-12-05T23:31:51.399Z",
+  "atualizado_em": "2026-12-07T17:39:56.095Z",
+  "ultima_execucao": "2026-12-07T17:29:35.217Z",
   "uf": "RN",
   "casa": "cm-jacana",
   "orgao": "Câmara Municipal de Jaçanã",
   "host": "sapl.jacana.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jaçanã (API REST pública)",
       "url": "https://sapl.jacana.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Jaçanã",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jacana.rn.leg.br": null
+    "sapl.jacana.rn.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.217Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -195,9 +202,9 @@
       "filiacoes": "2026-11-30T17:13:38.771Z",
       "parlamentares": "2026-12-02T14:52:26.560Z",
       "status_tramitacao": "2026-12-04T06:26:02.967Z",
-      "autores": "2026-11-06T13:37:31.808Z"
+      "autores": "2026-12-07T17:39:56.095Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.399Z",
+    "ultima_requisicao": "2026-12-07T17:39:49.096Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

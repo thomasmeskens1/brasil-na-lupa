@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:04.040Z",
-  "ultima_execucao": "2026-12-05T23:31:51.215Z",
+  "atualizado_em": "2026-12-07T17:49:03.015Z",
+  "ultima_execucao": "2026-12-07T17:29:34.814Z",
   "uf": "SP",
   "casa": "cm-ilha-comprida",
   "orgao": "Câmara Municipal de Ilha Comprida",
   "host": "sapl.ilhacomprida.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ilha Comprida (API REST pública)",
       "url": "https://sapl.ilhacomprida.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Ilha Comprida",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.ilhacomprida.sp.leg.br": null
+    "sapl.ilhacomprida.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:34.814Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 2126,
+    "proposicoes": 2136,
     "normas": 612,
     "sessoes": 202,
     "itens_pauta": 2018,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 9701,
+            "hi": 9703,
             "lo": 7623,
-            "n": 2070,
+            "n": 2072,
             "lo_data": "2024-10-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 9485
+        "total_fonte": 9487
       },
       "normajuridica": {
         "faixas": [
@@ -203,10 +210,10 @@
       "partidos": "2026-11-30T17:22:52.009Z",
       "filiacoes": "2026-12-02T15:01:34.727Z",
       "parlamentares": "2026-12-04T06:35:06.265Z",
-      "status_tramitacao": "2026-11-06T10:55:51.300Z",
+      "status_tramitacao": "2026-12-07T17:49:03.015Z",
       "autores": "2026-11-06T10:56:52.145Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.215Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.327Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

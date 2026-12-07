@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:06.532Z",
-  "ultima_execucao": "2026-12-05T23:31:51.474Z",
+  "atualizado_em": "2026-12-07T17:39:03.698Z",
+  "ultima_execucao": "2026-12-07T17:29:35.323Z",
   "uf": "AL",
   "casa": "cm-japaratinga",
   "orgao": "Câmara Municipal de Japaratinga",
   "host": "sapl.japaratinga.al.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Japaratinga (API REST pública)",
       "url": "https://sapl.japaratinga.al.leg.br/api/",
       "orgao": "Câmara Municipal de Japaratinga",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.japaratinga.al.leg.br": null
+    "sapl.japaratinga.al.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.323Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -179,7 +186,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-18T00:19:13.003Z",
+      "legislaturas": "2026-12-07T17:39:03.698Z",
       "tipos_resultado": "2026-11-19T14:49:29.200Z",
       "tipos_materia": "2026-11-20T23:43:56.680Z",
       "mandatos": "2026-11-22T13:44:45.275Z",
@@ -191,7 +198,7 @@
       "status_tramitacao": "2026-12-02T14:51:33.350Z",
       "autores": "2026-12-04T06:25:06.764Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.474Z",
+    "ultima_requisicao": "2026-12-07T17:38:48.097Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

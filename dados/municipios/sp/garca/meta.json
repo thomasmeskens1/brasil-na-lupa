@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:04.631Z",
-  "ultima_execucao": "2026-12-05T23:31:51.129Z",
+  "atualizado_em": "2026-12-07T18:28:39.552Z",
+  "ultima_execucao": "2026-12-07T17:29:34.654Z",
   "uf": "SP",
   "casa": "cm-garca",
   "orgao": "Câmara Municipal de Garça",
   "host": "sapl.garca.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Garça (API REST pública)",
       "url": "https://sapl.garca.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Garça",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.garca.sp.leg.br": null
+    "sapl.garca.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:34.654Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 59,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -57,7 +64,7 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2025-12-04",
+      "desde": "2025-10-13",
       "concluida": false
     }
   },
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 14,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 5843,
+    "proposicoes": 5852,
     "normas": 512,
     "sessoes": 299,
     "itens_pauta": 4129,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 117966,
+            "hi": 117967,
             "lo": 112138,
-            "n": 5811,
+            "n": 5812,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 57698
+        "total_fonte": 57699
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 99325,
-            "lo": 85416,
-            "n": 13860,
-            "lo_data": "2025-12-04"
+            "hi": 99327,
+            "lo": 82178,
+            "n": 17100,
+            "lo_data": "2025-10-13"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 91935
+        "total_fonte": 91937
       }
     },
     "tabelas_em": {
@@ -201,11 +208,11 @@
       "tipos_sessao": "2026-11-30T17:22:48.999Z",
       "partidos": "2026-12-02T15:06:58.083Z",
       "filiacoes": "2026-12-04T06:35:06.047Z",
-      "parlamentares": "2026-11-06T10:56:53.787Z",
+      "parlamentares": "2026-12-07T17:51:03.627Z",
       "status_tramitacao": "2026-11-06T10:57:51.939Z",
       "autores": "2026-11-06T10:59:54.936Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.129Z",
+    "ultima_requisicao": "2026-12-07T18:28:38.382Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

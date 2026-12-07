@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:07.316Z",
-  "ultima_execucao": "2026-12-05T23:31:51.653Z",
+  "atualizado_em": "2026-12-07T17:41:01.169Z",
+  "ultima_execucao": "2026-12-07T17:29:35.487Z",
   "uf": "RO",
   "casa": "cm-ji-parana",
   "orgao": "Câmara Municipal de Ji-Paraná",
   "host": "sapl.jiparana.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ji-Paraná (API REST pública)",
       "url": "https://sapl.jiparana.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Ji-Paraná",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jiparana.ro.leg.br": null
+    "sapl.jiparana.ro.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.487Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 18,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 1981,
+    "proposicoes": 1993,
     "normas": 3,
     "sessoes": 80,
-    "itens_pauta": 2053,
+    "itens_pauta": 2072,
     "votacoes": 180,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 83,
@@ -129,15 +136,15 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1946,
+            "hi": 1965,
             "lo": 3,
-            "n": 1933,
+            "n": 1952,
             "lo_data": "2025-08-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1933
+        "total_fonte": 1952
       },
       "sessaoplenaria": {
         "faixas": [
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2075,
+            "hi": 2087,
             "lo": 56,
-            "n": 1981,
+            "n": 1993,
             "lo_data": "2025-08-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1981
+        "total_fonte": 1993
       },
       "normajuridica": {
         "faixas": [
@@ -203,9 +210,9 @@
       "filiacoes": "2026-11-30T17:14:43.533Z",
       "parlamentares": "2026-12-02T14:53:27.401Z",
       "status_tramitacao": "2026-12-04T06:27:04.344Z",
-      "autores": "2026-11-06T13:37:40.016Z"
+      "autores": "2026-12-07T17:41:01.169Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.653Z",
+    "ultima_requisicao": "2026-12-07T17:40:50.108Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:09.246Z",
-  "ultima_execucao": "2026-12-05T23:31:51.982Z",
+  "atualizado_em": "2026-12-07T17:49:04.514Z",
+  "ultima_execucao": "2026-12-07T17:29:36.001Z",
   "uf": "SP",
   "casa": "cm-laranjal-paulista",
   "orgao": "Câmara Municipal de Laranjal Paulista",
   "host": "sapl.laranjalpaulista.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Laranjal Paulista (API REST pública)",
       "url": "https://sapl.laranjalpaulista.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Laranjal Paulista",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.laranjalpaulista.sp.leg.br": null
+    "sapl.laranjalpaulista.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:36.001Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 634,
+    "proposicoes": 638,
     "normas": 294,
     "sessoes": 198,
-    "itens_pauta": 868,
+    "itens_pauta": 872,
     "votacoes": 480,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 10,
-      "inexistentes-na-fonte": 134,
+      "inexistentes-na-fonte": 138,
+      "em-coleta": 6,
       "coletados": 336
     },
     "votos_individuais": 3626
@@ -203,10 +210,10 @@
       "partidos": "2026-11-22T13:46:49.978Z",
       "filiacoes": "2026-12-02T15:01:32.910Z",
       "parlamentares": "2026-12-04T06:36:08.348Z",
-      "status_tramitacao": "2026-11-06T13:37:37.745Z",
+      "status_tramitacao": "2026-12-07T17:49:04.514Z",
       "autores": "2026-11-06T13:38:38.467Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.982Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.334Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

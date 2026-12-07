@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:04.318Z",
-  "ultima_execucao": "2026-12-05T23:31:51.169Z",
+  "atualizado_em": "2026-12-07T17:49:03.463Z",
+  "ultima_execucao": "2026-12-07T17:29:34.729Z",
   "uf": "SP",
   "casa": "cm-igarapava",
   "orgao": "Câmara Municipal de Igarapava",
   "host": "sapl.igarapava.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Igarapava (API REST pública)",
       "url": "https://sapl.igarapava.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Igarapava",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.igarapava.sp.leg.br": null
+    "sapl.igarapava.sp.leg.br": {
+      "lido_em": "2026-12-07T17:29:34.730Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 786,
+    "proposicoes": 799,
     "normas": 413,
-    "sessoes": 202,
-    "itens_pauta": 2110,
+    "sessoes": 203,
+    "itens_pauta": 2123,
     "votacoes": 883,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 42,
@@ -117,54 +124,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1254,
+            "hi": 1257,
             "lo": 616,
-            "n": 604,
+            "n": 607,
             "lo_data": "2024-05-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1175
+        "total_fonte": 1178
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 4518,
+            "hi": 4528,
             "lo": 2877,
-            "n": 1506,
+            "n": 1516,
             "lo_data": "2024-09-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4208
+        "total_fonte": 4218
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 249,
+            "hi": 250,
             "lo": 42,
-            "n": 202,
+            "n": 203,
             "lo_data": "2022-08-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 240
+        "total_fonte": 241
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 6751,
+            "hi": 6756,
             "lo": 6029,
-            "n": 721,
+            "n": 726,
             "lo_data": "2019-11-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 6623
+        "total_fonte": 6628
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 9254,
+            "hi": 9261,
             "lo": 6312,
-            "n": 2875,
+            "n": 2882,
             "lo_data": "2024-10-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8932
+        "total_fonte": 8939
       }
     },
     "tabelas_em": {
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-30T17:22:50.821Z",
       "partidos": "2026-12-02T15:01:32.423Z",
       "filiacoes": "2026-12-04T06:35:06.618Z",
-      "parlamentares": "2026-11-06T10:54:50.111Z",
+      "parlamentares": "2026-12-07T17:49:03.463Z",
       "status_tramitacao": "2026-11-06T10:55:50.529Z",
       "autores": "2026-11-06T10:56:52.707Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.169Z",
+    "ultima_requisicao": "2026-12-07T17:48:59.325Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

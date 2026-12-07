@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:07.895Z",
-  "ultima_execucao": "2026-12-05T23:31:51.715Z",
+  "atualizado_em": "2026-12-07T17:43:51.650Z",
+  "ultima_execucao": "2026-12-07T17:29:35.587Z",
   "uf": "MT",
   "casa": "cm-juara",
   "orgao": "Câmara Municipal de Juara",
   "host": "sapl.juara.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,16 +15,28 @@
       "titulo": "SAPL — Câmara Municipal de Juara (API REST pública)",
       "url": "https://sapl.juara.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Juara",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.juara.mt.leg.br": null
+    "sapl.juara.mt.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.587Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
+    "requisicoes": 14,
     "falhas": [
-      "robots.txt: fetch failed"
+      "tab-autores: HTTP 503 em /api/base/autor/?page=1&page_size=1000",
+      "/api/base/autor/?page=1&page_size=1000: The operation was aborted due to timeout",
+      "/api/base/autor/?page=1&page_size=1000: HTTP 503",
+      "/api/base/autor/?page=1&page_size=1000: HTTP 503"
     ]
   },
   "cobertura": {
@@ -74,10 +86,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1258,
+    "proposicoes": 1266,
     "normas": 10,
-    "sessoes": 202,
-    "itens_pauta": 2059,
+    "sessoes": 203,
+    "itens_pauta": 2111,
     "votacoes": 1498,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 114,
@@ -116,54 +128,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 4093,
+            "hi": 4094,
             "lo": 2835,
-            "n": 1212,
+            "n": 1213,
             "lo_data": "2024-07-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3924
+        "total_fonte": 3925
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 2728,
+            "hi": 2779,
             "lo": 1825,
-            "n": 846,
+            "n": 897,
             "lo_data": "2024-08-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2581
+        "total_fonte": 2632
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 507,
+            "hi": 508,
             "lo": 303,
-            "n": 202,
+            "n": 203,
             "lo_data": "2022-03-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 504
+        "total_fonte": 505
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 4286,
+            "hi": 4294,
             "lo": 3033,
-            "n": 1239,
+            "n": 1247,
             "lo_data": "2024-07-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4227
+        "total_fonte": 4235
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +193,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 10754,
+            "hi": 10833,
             "lo": 6788,
-            "n": 3884,
+            "n": 3963,
             "lo_data": "2024-10-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10466
+        "total_fonte": 10545
       }
     },
     "tabelas_em": {
@@ -205,7 +217,7 @@
       "status_tramitacao": "2026-12-04T06:27:05.353Z",
       "autores": "2026-11-06T13:38:34.415Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.715Z",
+    "ultima_requisicao": "2026-12-07T17:43:51.106Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

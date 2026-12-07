@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-05T23:32:02.755Z",
-  "ultima_execucao": "2026-12-05T23:31:51.413Z",
+  "atualizado_em": "2026-12-07T17:39:56.658Z",
+  "ultima_execucao": "2026-12-07T17:29:35.234Z",
   "uf": "PR",
   "casa": "cm-jacarezinho",
   "orgao": "Câmara Municipal de Jacarezinho",
   "host": "sapl.jacarezinho.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-05"
+    "fim": "2026-12-07"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Jacarezinho (API REST pública)",
       "url": "https://sapl.jacarezinho.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Jacarezinho",
-      "acessado_em": "2026-12-05"
+      "acessado_em": "2026-12-07"
     }
   ],
   "robots": {
-    "sapl.jacarezinho.pr.leg.br": null
+    "sapl.jacarezinho.pr.leg.br": {
+      "lido_em": "2026-12-07T17:29:35.234Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,57 +81,57 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 608,
+    "proposicoes": 612,
     "normas": 0,
-    "sessoes": 65,
-    "itens_pauta": 606,
-    "votacoes": 350,
+    "sessoes": 67,
+    "itens_pauta": 613,
+    "votacoes": 366,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 348,
+      "coletados": 364,
       "inexistentes-na-fonte": 2
     },
-    "votos_individuais": 2924
+    "votos_individuais": 3068
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 371,
+            "hi": 387,
             "lo": 5,
-            "n": 350,
+            "n": 366,
             "lo_data": "2026-03-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 350
+        "total_fonte": 366
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 3088,
+            "hi": 3232,
             "lo": 37,
-            "n": 2924,
+            "n": 3068,
             "lo_data": "2026-03-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2924
+        "total_fonte": 3068
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 477,
+            "hi": 484,
             "lo": 7,
-            "n": 444,
+            "n": 451,
             "lo_data": "2026-03-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 444
+        "total_fonte": 451
       },
       "expedientemateria": {
         "faixas": [
@@ -142,28 +149,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 74,
+            "hi": 76,
             "lo": 1,
-            "n": 65,
+            "n": 67,
             "lo_data": "2026-02-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 65
+        "total_fonte": 67
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 612,
+            "hi": 616,
             "lo": 1,
-            "n": 608,
+            "n": 612,
             "lo_data": "2025-02-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 608
+        "total_fonte": 612
       },
       "normajuridica": {
         "faixas": [],
@@ -186,7 +193,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-17T14:52:37.705Z",
+      "legislaturas": "2026-12-07T17:39:56.657Z",
       "tipos_resultado": "2026-11-19T14:41:19.394Z",
       "tipos_materia": "2026-11-20T23:35:53.196Z",
       "mandatos": "2026-11-22T13:36:37.168Z",
@@ -198,7 +205,7 @@
       "status_tramitacao": "2026-12-02T14:51:29.741Z",
       "autores": "2026-12-04T06:25:01.388Z"
     },
-    "ultima_requisicao": "2026-12-05T23:31:51.413Z",
+    "ultima_requisicao": "2026-12-07T17:39:49.098Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
