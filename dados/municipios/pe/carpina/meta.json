@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-07T00:53:29.190Z",
-  "ultima_execucao": "2026-12-06T23:54:28.222Z",
+  "atualizado_em": "2026-12-08T18:08:27.207Z",
+  "ultima_execucao": "2026-12-08T17:10:01.423Z",
   "uf": "PE",
   "casa": "cm-carpina",
   "orgao": "Câmara Municipal de Carpina",
   "host": "sapl.carpina.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-02",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,12 +15,12 @@
       "titulo": "SAPL — Câmara Municipal de Carpina (API REST pública)",
       "url": "https://sapl.carpina.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Carpina",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
     "sapl.carpina.pe.leg.br": {
-      "lido_em": "2026-12-06T23:54:28.222Z",
+      "lido_em": "2026-12-08T17:10:01.423Z",
       "status": 200,
       "crawl_delay_s": 60,
       "intervalo_usado_s": 61,
@@ -31,24 +31,29 @@
     }
   },
   "execucao": {
-    "requisicoes": 59,
-    "falhas": []
+    "requisicoes": 58,
+    "falhas": [
+      "fluxo-materialegislativa: HTTP 503 em /api/materia/materialegislativa/?o=-id&page=1&page_size=1000",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 502",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 503"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
-      "desde": "2026-05-12",
+      "desde": "2025-12-02",
       "concluida": false
     },
     "votoparlamentar": {
-      "desde": "2026-08-11",
+      "desde": "2026-03-03",
       "concluida": false
     },
     "ordemdia": {
-      "desde": "2026-05-19",
+      "desde": "2026-02-10",
       "concluida": false
     },
     "expedientemateria": {
-      "desde": "2026-05-19",
+      "desde": "2025-11-04",
       "concluida": false
     },
     "sessaoplenaria": {
@@ -81,17 +86,17 @@
   "contagens": {
     "parlamentares": 19,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 208,
+    "proposicoes": 217,
     "normas": 100,
     "sessoes": 78,
-    "itens_pauta": 394,
-    "votacoes": 294,
+    "itens_pauta": 678,
+    "votacoes": 480,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 191,
+      "coletados": 416,
       "inexistentes-na-fonte": 1,
-      "em-coleta": 102
+      "em-coleta": 63
     },
-    "votos_individuais": 2218
+    "votos_individuais": 5003
   },
   "cursor": {
     "fluxos": {
@@ -99,9 +104,9 @@
         "faixas": [
           {
             "hi": 917,
-            "lo": 621,
-            "n": 294,
-            "lo_data": "2026-05-12"
+            "lo": 434,
+            "n": 480,
+            "lo_data": "2025-12-02"
           }
         ],
         "concluido": false,
@@ -112,9 +117,9 @@
         "faixas": [
           {
             "hi": 11198,
-            "lo": 8935,
-            "n": 2231,
-            "lo_data": "2026-08-11"
+            "lo": 6091,
+            "n": 5016,
+            "lo_data": "2026-03-03"
           }
         ],
         "concluido": false,
@@ -125,9 +130,9 @@
         "faixas": [
           {
             "hi": 1227,
-            "lo": 865,
-            "n": 294,
-            "lo_data": "2026-05-19"
+            "lo": 654,
+            "n": 480,
+            "lo_data": "2026-02-10"
           }
         ],
         "concluido": false,
@@ -138,9 +143,9 @@
         "faixas": [
           {
             "hi": 355,
-            "lo": 249,
-            "n": 100,
-            "lo_data": "2026-05-19"
+            "lo": 134,
+            "n": 198,
+            "lo_data": "2025-11-04"
           }
         ],
         "concluido": false,
@@ -189,15 +194,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1959,
+            "hi": 1960,
             "lo": 1853,
-            "n": 100,
+            "n": 101,
             "lo_data": "2026-11-10"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 1908
+        "total_fonte": 1909
       }
     },
     "tabelas_em": {
@@ -213,7 +218,7 @@
       "status_tramitacao": "2026-12-07T00:12:47.386Z",
       "autores": "2026-12-07T00:13:48.583Z"
     },
-    "ultima_requisicao": "2026-12-07T00:53:26.866Z",
+    "ultima_requisicao": "2026-12-08T18:08:25.827Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

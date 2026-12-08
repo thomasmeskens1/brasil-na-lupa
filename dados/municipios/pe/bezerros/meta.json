@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T23:54:46.107Z",
-  "ultima_execucao": "2026-12-06T23:54:32.252Z",
+  "atualizado_em": "2026-12-08T17:21:32.580Z",
+  "ultima_execucao": "2026-12-08T17:10:04.363Z",
   "uf": "PE",
   "casa": "cm-bezerros",
   "orgao": "Câmara Municipal de Bezerros",
   "host": "sapl.bezerros.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Bezerros (API REST pública)",
       "url": "https://sapl.bezerros.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Bezerros",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.bezerros.pe.leg.br": null
+    "sapl.bezerros.pe.leg.br": {
+      "lido_em": "2026-12-08T17:10:04.363Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -203,9 +210,9 @@
       "filiacoes": "2026-12-02T00:14:48.063Z",
       "parlamentares": "2026-12-03T19:19:51.449Z",
       "status_tramitacao": "2026-12-05T14:53:24.587Z",
-      "autores": "2026-11-05T23:35:10.951Z"
+      "autores": "2026-12-08T17:21:32.578Z"
     },
-    "ultima_requisicao": "2026-12-06T23:54:32.252Z",
+    "ultima_requisicao": "2026-12-08T17:21:21.847Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T23:54:45.947Z",
-  "ultima_execucao": "2026-12-06T23:54:32.163Z",
+  "atualizado_em": "2026-12-08T17:29:37.886Z",
+  "ultima_execucao": "2026-12-08T17:10:04.258Z",
   "uf": "SP",
   "casa": "cm-bertioga",
   "orgao": "Câmara Municipal de Bertioga",
   "host": "sapl.bertioga.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Bertioga (API REST pública)",
       "url": "https://sapl.bertioga.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Bertioga",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.bertioga.sp.leg.br": null
+    "sapl.bertioga.sp.leg.br": {
+      "lido_em": "2026-12-08T17:10:04.258Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 999,
+    "proposicoes": 1007,
     "normas": 662,
     "sessoes": 198,
     "itens_pauta": 488,
@@ -203,9 +210,9 @@
       "filiacoes": "2026-12-02T00:19:53.396Z",
       "parlamentares": "2026-12-03T19:27:59.192Z",
       "status_tramitacao": "2026-12-05T15:01:28.550Z",
-      "autores": "2026-11-05T23:33:13.018Z"
+      "autores": "2026-12-08T17:29:37.886Z"
     },
-    "ultima_requisicao": "2026-12-06T23:54:32.164Z",
+    "ultima_requisicao": "2026-12-08T17:29:31.698Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

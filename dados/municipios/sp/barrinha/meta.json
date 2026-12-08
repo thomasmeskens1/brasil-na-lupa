@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T23:54:43.877Z",
-  "ultima_execucao": "2026-12-06T23:54:31.871Z",
+  "atualizado_em": "2026-12-08T17:29:37.218Z",
+  "ultima_execucao": "2026-12-08T17:10:03.997Z",
   "uf": "SP",
   "casa": "cm-barrinha",
   "orgao": "Câmara Municipal de Barrinha",
   "host": "sapl.barrinha.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Barrinha (API REST pública)",
       "url": "https://sapl.barrinha.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Barrinha",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.barrinha.sp.leg.br": null
+    "sapl.barrinha.sp.leg.br": {
+      "lido_em": "2026-12-08T17:10:03.997Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1657,
+    "proposicoes": 1665,
     "normas": 304,
     "sessoes": 201,
     "itens_pauta": 1910,
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-12-02T00:19:51.607Z",
       "partidos": "2026-12-03T19:27:57.812Z",
       "filiacoes": "2026-12-05T15:01:28.013Z",
-      "parlamentares": "2026-11-05T23:31:04.178Z",
+      "parlamentares": "2026-12-08T17:29:37.218Z",
       "status_tramitacao": "2026-11-05T23:32:05.188Z",
       "autores": "2026-11-05T23:33:09.054Z"
     },
-    "ultima_requisicao": "2026-12-06T23:54:31.871Z",
+    "ultima_requisicao": "2026-12-08T17:29:31.697Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

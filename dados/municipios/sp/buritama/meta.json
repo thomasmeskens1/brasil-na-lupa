@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T23:54:47.269Z",
-  "ultima_execucao": "2026-12-06T23:54:32.319Z",
+  "atualizado_em": "2026-12-08T17:21:33.881Z",
+  "ultima_execucao": "2026-12-08T17:10:04.441Z",
   "uf": "SP",
   "casa": "cm-buritama",
   "orgao": "Câmara Municipal de Buritama",
   "host": "sapl.buritama.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Buritama (API REST pública)",
       "url": "https://sapl.buritama.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Buritama",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.buritama.sp.leg.br": null
+    "sapl.buritama.sp.leg.br": {
+      "lido_em": "2026-12-08T17:10:04.441Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -203,9 +210,9 @@
       "filiacoes": "2026-12-02T00:11:45.709Z",
       "parlamentares": "2026-12-03T19:19:51.076Z",
       "status_tramitacao": "2026-12-05T14:54:22.804Z",
-      "autores": "2026-11-05T23:35:11.782Z"
+      "autores": "2026-12-08T17:21:33.880Z"
     },
-    "ultima_requisicao": "2026-12-06T23:54:32.319Z",
+    "ultima_requisicao": "2026-12-08T17:21:21.847Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

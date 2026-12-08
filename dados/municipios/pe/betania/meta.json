@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T23:54:46.032Z",
-  "ultima_execucao": "2026-12-06T23:54:32.171Z",
+  "atualizado_em": "2026-12-08T17:21:32.262Z",
+  "ultima_execucao": "2026-12-08T17:10:04.268Z",
   "uf": "PE",
   "casa": "cm-betania",
   "orgao": "Câmara Municipal de Betânia",
   "host": "sapl.betania.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Betânia (API REST pública)",
       "url": "https://sapl.betania.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Betânia",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.betania.pe.leg.br": null
+    "sapl.betania.pe.leg.br": {
+      "lido_em": "2026-12-08T17:10:04.268Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 277,
+    "proposicoes": 279,
     "normas": 198,
-    "sessoes": 100,
-    "itens_pauta": 280,
+    "sessoes": 102,
+    "itens_pauta": 282,
     "votacoes": 154,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 60,
@@ -129,41 +136,41 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 170,
+            "hi": 172,
             "lo": 1,
-            "n": 148,
+            "n": 150,
             "lo_data": "2023-09-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 144
+        "total_fonte": 146
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 140,
+            "hi": 142,
             "lo": 3,
-            "n": 100,
+            "n": 102,
             "lo_data": "2018-07-12"
           }
         ],
         "concluido": true,
-        "tamanho_pagina": null,
-        "total_fonte": 100
+        "tamanho_pagina": 100,
+        "total_fonte": 102
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 302,
+            "hi": 304,
             "lo": 1,
-            "n": 277,
+            "n": 279,
             "lo_data": "2018-07-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 277
+        "total_fonte": 279
       },
       "normajuridica": {
         "faixas": [
@@ -203,9 +210,9 @@
       "filiacoes": "2026-12-02T00:11:44.241Z",
       "parlamentares": "2026-12-03T19:19:51.311Z",
       "status_tramitacao": "2026-12-05T14:53:25.116Z",
-      "autores": "2026-11-05T23:33:11.716Z"
+      "autores": "2026-12-08T17:21:32.262Z"
     },
-    "ultima_requisicao": "2026-12-06T23:54:32.171Z",
+    "ultima_requisicao": "2026-12-08T17:21:21.846Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

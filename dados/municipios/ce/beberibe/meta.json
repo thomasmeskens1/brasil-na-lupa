@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T23:54:44.834Z",
-  "ultima_execucao": "2026-12-06T23:54:32.074Z",
+  "atualizado_em": "2026-12-08T18:07:10.271Z",
+  "ultima_execucao": "2026-12-08T17:10:04.157Z",
   "uf": "CE",
   "casa": "cm-beberibe",
   "orgao": "Câmara Municipal de Beberibe",
   "host": "sapl.beberibe.ce.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Beberibe (API REST pública)",
       "url": "https://sapl.beberibe.ce.leg.br/api/",
       "orgao": "Câmara Municipal de Beberibe",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.beberibe.ce.leg.br": null
+    "sapl.beberibe.ce.leg.br": {
+      "lido_em": "2026-12-08T17:10:04.157Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 57,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -57,8 +64,8 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2026-02-04",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     }
   },
   "observacoes": [
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 1889,
+    "proposicoes": 1897,
     "normas": 313,
     "sessoes": 200,
     "itens_pauta": 2455,
@@ -182,12 +189,12 @@
         "faixas": [
           {
             "hi": 31846,
-            "lo": 28656,
-            "n": 3045,
-            "lo_data": "2026-02-04"
+            "lo": 25268,
+            "n": 6305,
+            "lo_data": "2024-12-04"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 30891
       }
@@ -202,10 +209,10 @@
       "partidos": "2026-12-02T00:19:51.330Z",
       "filiacoes": "2026-12-03T19:28:56.649Z",
       "parlamentares": "2026-12-05T15:05:31.450Z",
-      "status_tramitacao": "2026-11-05T23:33:09.300Z",
+      "status_tramitacao": "2026-12-08T17:29:36.489Z",
       "autores": "2026-11-05T23:34:07.476Z"
     },
-    "ultima_requisicao": "2026-12-06T23:54:32.074Z",
+    "ultima_requisicao": "2026-12-08T18:07:08.703Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
