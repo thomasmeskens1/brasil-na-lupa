@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:13.376Z",
-  "ultima_execucao": "2026-12-06T14:49:58.539Z",
+  "atualizado_em": "2026-12-08T06:20:23.039Z",
+  "ultima_execucao": "2026-12-08T06:08:55.383Z",
   "uf": "PR",
   "casa": "cm-almirante-tamandare",
   "orgao": "Câmara Municipal de Almirante Tamandaré",
   "host": "sapl.almirantetamandare.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Almirante Tamandaré (API REST pública)",
       "url": "https://sapl.almirantetamandare.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Almirante Tamandaré",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.almirantetamandare.pr.leg.br": null
+    "sapl.almirantetamandare.pr.leg.br": {
+      "lido_em": "2026-12-08T06:08:55.383Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 18,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 917,
-    "normas": 573,
+    "proposicoes": 920,
+    "normas": 574,
     "sessoes": 243,
     "itens_pauta": 695,
     "votacoes": 100,
@@ -155,28 +162,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2998,
+            "hi": 3001,
             "lo": 2124,
-            "n": 857,
+            "n": 860,
             "lo_data": "2024-06-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2906
+        "total_fonte": 2909
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2441,
+            "hi": 2442,
             "lo": 1869,
-            "n": 573,
+            "n": 574,
             "lo_data": "2024-07-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2431
+        "total_fonte": 2432
       },
       "tramitacao": {
         "faixas": [
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T23:16:19.467Z",
+      "legislaturas": "2026-12-08T06:20:23.039Z",
       "tipos_resultado": "2026-11-15T13:09:02.794Z",
       "tipos_materia": "2026-11-17T01:28:18.311Z",
       "mandatos": "2026-11-18T14:30:32.282Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-29T14:42:32.874Z",
       "autores": "2026-12-01T08:18:39.407Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.539Z",
+    "ultima_requisicao": "2026-12-08T06:20:09.174Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

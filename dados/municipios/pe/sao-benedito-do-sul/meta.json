@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:09.596Z",
-  "ultima_execucao": "2026-12-06T14:49:57.798Z",
+  "atualizado_em": "2026-12-08T06:20:16.240Z",
+  "ultima_execucao": "2026-12-08T06:08:54.196Z",
   "uf": "PE",
   "casa": "cm-sao-benedito-do-sul",
   "orgao": "Câmara Municipal de São Benedito do Sul",
   "host": "sapl.saobeneditodosul.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Benedito do Sul (API REST pública)",
       "url": "https://sapl.saobeneditodosul.pe.leg.br/api/",
       "orgao": "Câmara Municipal de São Benedito do Sul",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.saobeneditodosul.pe.leg.br": null
+    "sapl.saobeneditodosul.pe.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.196Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -202,10 +209,10 @@
       "partidos": "2026-12-01T08:10:27.812Z",
       "filiacoes": "2026-12-03T05:22:32.437Z",
       "parlamentares": "2026-12-05T00:29:27.063Z",
-      "status_tramitacao": "2026-11-07T12:24:14.023Z",
+      "status_tramitacao": "2026-12-08T06:20:16.240Z",
       "autores": "2026-11-07T12:25:13.503Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:57.798Z",
+    "ultima_requisicao": "2026-12-08T06:20:09.157Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

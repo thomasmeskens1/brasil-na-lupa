@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:14.699Z",
-  "ultima_execucao": "2026-12-06T14:49:58.786Z",
+  "atualizado_em": "2026-12-08T06:20:23.813Z",
+  "ultima_execucao": "2026-12-08T06:08:55.773Z",
   "uf": "MS",
   "casa": "cm-amambai",
   "orgao": "Câmara Municipal de Amambai",
   "host": "sapl.amambai.ms.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Amambai (API REST pública)",
       "url": "https://sapl.amambai.ms.leg.br/api/",
       "orgao": "Câmara Municipal de Amambai",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.amambai.ms.leg.br": null
+    "sapl.amambai.ms.leg.br": {
+      "lido_em": "2026-12-08T06:08:55.773Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 1022,
+    "proposicoes": 1037,
     "normas": 2,
-    "sessoes": 67,
-    "itens_pauta": 1240,
+    "sessoes": 68,
+    "itens_pauta": 1253,
     "votacoes": 413,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 410,
@@ -130,41 +137,41 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1006,
+            "hi": 1019,
             "lo": 1,
-            "n": 963,
+            "n": 976,
             "lo_data": "2025-06-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 963
+        "total_fonte": 976
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 73,
+            "hi": 74,
             "lo": 1,
-            "n": 67,
+            "n": 68,
             "lo_data": "2017-02-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 67
+        "total_fonte": 68
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1034,
+            "hi": 1049,
             "lo": 3,
-            "n": 1022,
+            "n": 1037,
             "lo_data": "2024-06-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1022
+        "total_fonte": 1037
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 4015,
+            "hi": 4041,
             "lo": 1,
-            "n": 3926,
+            "n": 3952,
             "lo_data": "2025-06-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3926
+        "total_fonte": 3952
       }
     },
     "tabelas_em": {
@@ -203,10 +210,10 @@
       "partidos": "2026-11-23T16:18:47.494Z",
       "filiacoes": "2026-11-28T00:57:08.129Z",
       "parlamentares": "2026-12-01T08:10:35.948Z",
-      "status_tramitacao": "2026-11-05T17:13:04.288Z",
+      "status_tramitacao": "2026-12-08T06:20:23.812Z",
       "autores": "2026-11-05T17:14:05.370Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.786Z",
+    "ultima_requisicao": "2026-12-08T06:20:09.175Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

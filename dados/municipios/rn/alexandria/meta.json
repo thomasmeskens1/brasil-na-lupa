@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:09.570Z",
-  "ultima_execucao": "2026-12-06T14:49:58.468Z",
+  "atualizado_em": "2026-12-08T06:20:20.829Z",
+  "ultima_execucao": "2026-12-08T06:08:55.279Z",
   "uf": "RN",
   "casa": "cm-alexandria",
   "orgao": "Câmara Municipal de Alexandria",
   "host": "sapl.alexandria.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alexandria (API REST pública)",
       "url": "https://sapl.alexandria.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Alexandria",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.alexandria.rn.leg.br": null
+    "sapl.alexandria.rn.leg.br": {
+      "lido_em": "2026-12-08T06:08:55.279Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 497,
-    "normas": 209,
+    "proposicoes": 502,
+    "normas": 211,
     "sessoes": 49,
     "itens_pauta": 89,
     "votacoes": 43,
@@ -154,28 +161,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 516,
+            "hi": 521,
             "lo": 3,
-            "n": 497,
+            "n": 502,
             "lo_data": "2021-02-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 497
+        "total_fonte": 502
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 549,
+            "hi": 551,
             "lo": 344,
-            "n": 205,
+            "n": 207,
             "lo_data": "2015-06-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 546
+        "total_fonte": 548
       },
       "tramitacao": {
         "faixas": [
@@ -192,7 +199,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T23:08:08.409Z",
+      "legislaturas": "2026-12-08T06:20:20.829Z",
       "tipos_resultado": "2026-11-15T13:00:52.390Z",
       "tipos_materia": "2026-11-17T01:20:09.126Z",
       "mandatos": "2026-11-18T14:22:22.704Z",
@@ -204,7 +211,7 @@
       "status_tramitacao": "2026-11-29T14:34:27.973Z",
       "autores": "2026-12-01T08:10:33.882Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.468Z",
+    "ultima_requisicao": "2026-12-08T06:20:09.169Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

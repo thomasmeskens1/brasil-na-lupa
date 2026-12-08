@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:13.301Z",
-  "ultima_execucao": "2026-12-06T14:49:58.463Z",
+  "atualizado_em": "2026-12-08T06:27:25.305Z",
+  "ultima_execucao": "2026-12-08T06:08:55.271Z",
   "uf": "ES",
   "casa": "cm-alegre",
   "orgao": "Câmara Municipal de Alegre",
   "host": "sapl.alegre.es.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alegre (API REST pública)",
       "url": "https://sapl.alegre.es.leg.br/api/",
       "orgao": "Câmara Municipal de Alegre",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.alegre.es.leg.br": null
+    "sapl.alegre.es.leg.br": {
+      "lido_em": "2026-12-08T06:08:55.271Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 19,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 467,
-    "normas": 331,
+    "proposicoes": 475,
+    "normas": 345,
     "sessoes": 209,
     "itens_pauta": 305,
     "votacoes": 298,
@@ -155,28 +162,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1444,
+            "hi": 1445,
             "lo": 1041,
-            "n": 388,
+            "n": 389,
             "lo_data": "2024-01-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1289
+        "total_fonte": 1290
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 4215,
+            "hi": 4219,
             "lo": 3922,
-            "n": 294,
+            "n": 298,
             "lo_data": "2023-05-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4207
+        "total_fonte": 4211
       },
       "tramitacao": {
         "faixas": [
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T23:16:17.401Z",
+      "legislaturas": "2026-12-08T06:27:25.305Z",
       "tipos_resultado": "2026-11-15T13:09:03.001Z",
       "tipos_materia": "2026-11-17T01:28:19.240Z",
       "mandatos": "2026-11-18T14:30:32.643Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-29T14:37:28.011Z",
       "autores": "2026-12-01T08:10:33.293Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.463Z",
+    "ultima_requisicao": "2026-12-08T06:27:16.170Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

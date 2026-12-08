@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:12.508Z",
-  "ultima_execucao": "2026-12-06T14:49:58.319Z",
+  "atualizado_em": "2026-12-08T06:19:20.708Z",
+  "ultima_execucao": "2026-12-08T06:08:55.028Z",
   "uf": "PI",
   "casa": "cm-acaua",
   "orgao": "Câmara Municipal de Acauã",
   "host": "sapl.acaua.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Acauã (API REST pública)",
       "url": "https://sapl.acaua.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Acauã",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.acaua.pi.leg.br": null
+    "sapl.acaua.pi.leg.br": {
+      "lido_em": "2026-12-08T06:08:55.028Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,56 +81,56 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 171,
+    "proposicoes": 173,
     "normas": 71,
-    "sessoes": 126,
-    "itens_pauta": 239,
-    "votacoes": 155,
+    "sessoes": 127,
+    "itens_pauta": 241,
+    "votacoes": 157,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 155
+      "coletados": 157
     },
-    "votos_individuais": 1217
+    "votos_individuais": 1231
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 158,
+            "hi": 160,
             "lo": 2,
-            "n": 155,
+            "n": 157,
             "lo_data": "2025-05-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 155
+        "total_fonte": 157
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 1250,
+            "hi": 1264,
             "lo": 10,
-            "n": 1217,
+            "n": 1231,
             "lo_data": "2025-05-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1217
+        "total_fonte": 1231
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 171,
+            "hi": 173,
             "lo": 5,
-            "n": 163,
+            "n": 165,
             "lo_data": "2024-02-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 163
+        "total_fonte": 165
       },
       "expedientemateria": {
         "faixas": [
@@ -141,28 +148,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 126,
+            "hi": 127,
             "lo": 1,
-            "n": 126,
+            "n": 127,
             "lo_data": "2025-02-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 126
+        "total_fonte": 127
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 173,
+            "hi": 175,
             "lo": 1,
-            "n": 171,
+            "n": 173,
             "lo_data": "2025-02-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 171
+        "total_fonte": 173
       },
       "normajuridica": {
         "faixas": [
@@ -195,9 +202,9 @@
       "filiacoes": "2026-11-28T00:56:04.577Z",
       "parlamentares": "2026-11-29T14:33:27.008Z",
       "status_tramitacao": "2026-12-01T08:09:32.217Z",
-      "autores": "2026-11-04T23:27:42.273Z"
+      "autores": "2026-12-08T06:19:20.707Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.319Z",
+    "ultima_requisicao": "2026-12-08T06:19:08.167Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:12.877Z",
-  "ultima_execucao": "2026-12-06T14:49:57.892Z",
+  "atualizado_em": "2026-12-08T06:28:21.298Z",
+  "ultima_execucao": "2026-12-08T06:08:54.355Z",
   "uf": "RO",
   "casa": "cm-sao-felipe-doeste",
   "orgao": "Câmara Municipal de São Felipe D'oeste",
   "host": "sapl.saofelipedoeste.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Felipe D'oeste (API REST pública)",
       "url": "https://sapl.saofelipedoeste.ro.leg.br/api/",
       "orgao": "Câmara Municipal de São Felipe D'oeste",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.saofelipedoeste.ro.leg.br": null
+    "sapl.saofelipedoeste.ro.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.356Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 687,
+    "proposicoes": 697,
     "normas": 338,
     "sessoes": 302,
-    "itens_pauta": 1022,
+    "itens_pauta": 1024,
     "votacoes": 598,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 178,
@@ -131,15 +138,15 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 674,
+            "hi": 676,
             "lo": 81,
-            "n": 516,
+            "n": 518,
             "lo_data": "2021-03-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 585
+        "total_fonte": 587
       },
       "sessaoplenaria": {
         "faixas": [
@@ -157,15 +164,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1709,
+            "hi": 1711,
             "lo": 1083,
-            "n": 614,
+            "n": 616,
             "lo_data": "2024-06-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1682
+        "total_fonte": 1684
       },
       "normajuridica": {
         "faixas": [
@@ -183,15 +190,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 3097,
+            "hi": 3103,
             "lo": 130,
-            "n": 2862,
+            "n": 2868,
             "lo_data": "2019-09-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2990
+        "total_fonte": 2996
       }
     },
     "tabelas_em": {
@@ -205,9 +212,9 @@
       "filiacoes": "2026-12-01T08:18:36.871Z",
       "parlamentares": "2026-12-03T05:30:40.143Z",
       "status_tramitacao": "2026-12-05T00:37:32.659Z",
-      "autores": "2026-11-07T12:25:14.339Z"
+      "autores": "2026-12-08T06:28:21.298Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:57.892Z",
+    "ultima_requisicao": "2026-12-08T06:28:17.158Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:11.427Z",
-  "ultima_execucao": "2026-12-06T14:49:58.153Z",
+  "atualizado_em": "2026-12-08T06:20:19.182Z",
+  "ultima_execucao": "2026-12-08T06:08:54.782Z",
   "uf": "PR",
   "casa": "cm-sao-joao",
   "orgao": "Câmara Municipal de São João",
   "host": "sapl.saojoao.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São João (API REST pública)",
       "url": "https://sapl.saojoao.pr.leg.br/api/",
       "orgao": "Câmara Municipal de São João",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.saojoao.pr.leg.br": null
+    "sapl.saojoao.pr.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.782Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 626,
+    "proposicoes": 628,
     "normas": 119,
     "sessoes": 194,
     "itens_pauta": 1075,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 805,
+            "hi": 807,
             "lo": 222,
-            "n": 584,
+            "n": 586,
             "lo_data": "2023-08-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 804
+        "total_fonte": 806
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1926,
+            "hi": 1936,
             "lo": 532,
-            "n": 1385,
+            "n": 1395,
             "lo_data": "2024-05-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1914
+        "total_fonte": 1924
       }
     },
     "tabelas_em": {
@@ -203,10 +210,10 @@
       "partidos": "2026-11-28T00:57:02.440Z",
       "filiacoes": "2026-11-29T14:34:26.980Z",
       "parlamentares": "2026-12-01T08:10:30.771Z",
-      "status_tramitacao": "2026-11-07T12:24:15.377Z",
+      "status_tramitacao": "2026-12-08T06:20:19.182Z",
       "autores": "2026-11-07T12:25:16.708Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.153Z",
+    "ultima_requisicao": "2026-12-08T06:20:09.160Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:09.644Z",
-  "ultima_execucao": "2026-12-06T14:49:57.869Z",
+  "atualizado_em": "2026-12-08T06:28:21.637Z",
+  "ultima_execucao": "2026-12-08T06:08:54.318Z",
   "uf": "SC",
   "casa": "cm-sao-bento-do-sul",
   "orgao": "Câmara Municipal de São Bento do Sul",
   "host": "sapl.saobentodosul.sc.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Bento do Sul (API REST pública)",
       "url": "https://sapl.saobentodosul.sc.leg.br/api/",
       "orgao": "Câmara Municipal de São Bento do Sul",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.saobentodosul.sc.leg.br": null
+    "sapl.saobentodosul.sc.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.318Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 10,
-    "proposicoes": 3747,
-    "normas": 203,
+    "proposicoes": 3769,
+    "normas": 204,
     "sessoes": 202,
     "itens_pauta": 5698,
     "votacoes": 1864,
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 13875,
+            "hi": 13889,
             "lo": 10136,
-            "n": 3722,
+            "n": 3736,
             "lo_data": "2024-10-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13781
+        "total_fonte": 13795
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 221,
+            "hi": 222,
             "lo": 22,
-            "n": 200,
+            "n": 201,
             "lo_data": "2007-07-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 221
+        "total_fonte": 222
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 25341,
+            "hi": 25356,
             "lo": 15526,
-            "n": 9713,
+            "n": 9728,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 25069
+        "total_fonte": 25084
       }
     },
     "tabelas_em": {
@@ -203,10 +210,10 @@
       "partidos": "2026-12-01T08:18:37.018Z",
       "filiacoes": "2026-12-03T05:31:39.952Z",
       "parlamentares": "2026-12-05T00:39:34.474Z",
-      "status_tramitacao": "2026-11-07T12:26:15.301Z",
+      "status_tramitacao": "2026-12-08T06:28:21.637Z",
       "autores": "2026-11-07T12:29:18.708Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:57.869Z",
+    "ultima_requisicao": "2026-12-08T06:28:17.160Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

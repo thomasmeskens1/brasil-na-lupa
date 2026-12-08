@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:13.894Z",
-  "ultima_execucao": "2026-12-06T14:49:58.679Z",
+  "atualizado_em": "2026-12-08T06:21:23.128Z",
+  "ultima_execucao": "2026-12-08T06:08:55.600Z",
   "uf": "PA",
   "casa": "cm-altamira",
   "orgao": "Câmara Municipal de Altamira",
   "host": "sapl.altamira.pa.leg.br",
   "periodo": {
     "inicio": "2025-01-02",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Altamira (API REST pública)",
       "url": "https://sapl.altamira.pa.leg.br/api/",
       "orgao": "Câmara Municipal de Altamira",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.altamira.pa.leg.br": null
+    "sapl.altamira.pa.leg.br": {
+      "lido_em": "2026-12-08T06:08:55.600Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 13,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,44 +81,44 @@
   "contagens": {
     "parlamentares": 19,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 1912,
+    "proposicoes": 1913,
     "normas": 1,
     "sessoes": 76,
-    "itens_pauta": 1524,
-    "votacoes": 1093,
+    "itens_pauta": 1526,
+    "votacoes": 1104,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 1049,
+      "coletados": 1060,
       "inexistentes-na-fonte": 44
     },
-    "votos_individuais": 14915
+    "votos_individuais": 15062
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1210,
+            "hi": 1221,
             "lo": 1,
-            "n": 1093,
+            "n": 1104,
             "lo_data": "2025-05-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1093
+        "total_fonte": 1104
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 16581,
+            "hi": 16728,
             "lo": 4,
-            "n": 14923,
+            "n": 15070,
             "lo_data": "2025-05-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 14923
+        "total_fonte": 15070
       },
       "ordemdia": {
         "faixas": [
@@ -129,15 +136,15 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1060,
+            "hi": 1062,
             "lo": 1,
-            "n": 1016,
+            "n": 1018,
             "lo_data": "2021-02-23"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1016
+        "total_fonte": 1017
       },
       "sessaoplenaria": {
         "faixas": [
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 4124,
+            "hi": 4125,
             "lo": 2181,
-            "n": 1912,
+            "n": 1913,
             "lo_data": "2024-08-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4068
+        "total_fonte": 4069
       },
       "normajuridica": {
         "faixas": [
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T23:16:19.067Z",
+      "legislaturas": "2026-12-08T06:21:23.128Z",
       "tipos_resultado": "2026-11-15T13:09:03.398Z",
       "tipos_materia": "2026-11-17T01:28:19.076Z",
       "mandatos": "2026-11-18T14:22:23.120Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-29T14:34:29.715Z",
       "autores": "2026-12-01T08:10:34.077Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.679Z",
+    "ultima_requisicao": "2026-12-08T06:21:10.174Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

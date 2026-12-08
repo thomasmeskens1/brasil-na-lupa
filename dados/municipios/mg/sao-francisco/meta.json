@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:10.166Z",
-  "ultima_execucao": "2026-12-06T14:49:57.921Z",
+  "atualizado_em": "2026-12-08T06:21:18.174Z",
+  "ultima_execucao": "2026-12-08T06:08:54.403Z",
   "uf": "MG",
   "casa": "cm-sao-francisco",
   "orgao": "Câmara Municipal de São Francisco",
   "host": "sapl.saofrancisco.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Francisco (API REST pública)",
       "url": "https://sapl.saofrancisco.mg.leg.br/api/",
       "orgao": "Câmara Municipal de São Francisco",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.saofrancisco.mg.leg.br": null
+    "sapl.saofrancisco.mg.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.403Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 13,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 18,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 1310,
+    "proposicoes": 1320,
     "normas": 594,
-    "sessoes": 92,
-    "itens_pauta": 1604,
+    "sessoes": 94,
+    "itens_pauta": 1619,
     "votacoes": 718,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 268,
@@ -116,54 +123,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 373,
+            "hi": 382,
             "lo": 3,
-            "n": 344,
+            "n": 352,
             "lo_data": "2025-02-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 342
+        "total_fonte": 350
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1422,
+            "hi": 1440,
             "lo": 4,
-            "n": 1260,
+            "n": 1267,
             "lo_data": "2025-02-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1260
+        "total_fonte": 1267
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 94,
+            "hi": 96,
             "lo": 2,
-            "n": 92,
+            "n": 94,
             "lo_data": "2025-02-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 92
+        "total_fonte": 94
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1338,
+            "hi": 1348,
             "lo": 7,
-            "n": 1310,
+            "n": 1320,
             "lo_data": "2025-01-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1310
+        "total_fonte": 1320
       },
       "normajuridica": {
         "faixas": [
@@ -201,11 +208,11 @@
       "tipos_sessao": "2026-11-28T00:57:00.616Z",
       "partidos": "2026-11-29T14:34:24.601Z",
       "filiacoes": "2026-12-01T08:10:29.159Z",
-      "parlamentares": "2026-11-07T12:24:12.621Z",
+      "parlamentares": "2026-12-08T06:21:18.172Z",
       "status_tramitacao": "2026-11-07T12:25:13.836Z",
       "autores": "2026-11-07T12:26:14.817Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:57.921Z",
+    "ultima_requisicao": "2026-12-08T06:21:10.158Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

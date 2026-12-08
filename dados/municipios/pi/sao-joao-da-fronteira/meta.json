@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:12.233Z",
-  "ultima_execucao": "2026-12-06T14:49:58.260Z",
+  "atualizado_em": "2026-12-08T06:19:17.286Z",
+  "ultima_execucao": "2026-12-08T06:08:54.933Z",
   "uf": "PI",
   "casa": "cm-sao-joao-da-fronteira",
   "orgao": "Câmara Municipal de São João da Fronteira",
   "host": "sapl.saojoaodafronteira.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São João da Fronteira (API REST pública)",
       "url": "https://sapl.saojoaodafronteira.pi.leg.br/api/",
       "orgao": "Câmara Municipal de São João da Fronteira",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.saojoaodafronteira.pi.leg.br": null
+    "sapl.saojoaodafronteira.pi.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.933Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,7 +83,7 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 82,
     "normas": 64,
-    "sessoes": 37,
+    "sessoes": 38,
     "itens_pauta": 39,
     "votacoes": 18,
     "votacoes_por_situacao_dos_votos": {
@@ -141,15 +148,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 38,
+            "hi": 39,
             "lo": 2,
-            "n": 37,
+            "n": 38,
             "lo_data": "2025-02-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 37
+        "total_fonte": 38
       },
       "materialegislativa": {
         "faixas": [
@@ -195,9 +202,9 @@
       "filiacoes": "2026-11-28T00:56:02.524Z",
       "parlamentares": "2026-11-29T14:33:27.119Z",
       "status_tramitacao": "2026-12-01T08:09:30.425Z",
-      "autores": "2026-11-07T12:25:14.737Z"
+      "autores": "2026-12-08T06:19:17.286Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:58.260Z",
+    "ultima_requisicao": "2026-12-08T06:19:08.160Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-06T14:50:10.106Z",
-  "ultima_execucao": "2026-12-06T14:49:57.787Z",
+  "atualizado_em": "2026-12-08T06:28:21.149Z",
+  "ultima_execucao": "2026-12-08T06:08:54.184Z",
   "uf": "RS",
   "casa": "cm-santo-augusto",
   "orgao": "Câmara Municipal de Santo Augusto",
   "host": "sapl.santoaugusto.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-06"
+    "fim": "2026-12-08"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santo Augusto (API REST pública)",
       "url": "https://sapl.santoaugusto.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Santo Augusto",
-      "acessado_em": "2026-12-06"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
-    "sapl.santoaugusto.rs.leg.br": null
+    "sapl.santoaugusto.rs.leg.br": {
+      "lido_em": "2026-12-08T06:08:54.184Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 10,
-    "proposicoes": 477,
-    "normas": 488,
+    "proposicoes": 485,
+    "normas": 490,
     "sessoes": 300,
     "itens_pauta": 200,
     "votacoes": 102,
@@ -169,15 +176,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 5280,
+            "hi": 5282,
             "lo": 4789,
-            "n": 488,
+            "n": 490,
             "lo_data": "2023-09-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5242
+        "total_fonte": 5244
       },
       "tramitacao": {
         "faixas": [
@@ -203,10 +210,10 @@
       "partidos": "2026-12-01T08:18:36.811Z",
       "filiacoes": "2026-12-03T05:30:39.696Z",
       "parlamentares": "2026-12-05T00:37:34.632Z",
-      "status_tramitacao": "2026-11-07T12:24:11.025Z",
+      "status_tramitacao": "2026-12-08T06:28:21.149Z",
       "autores": "2026-11-07T12:25:11.971Z"
     },
-    "ultima_requisicao": "2026-12-06T14:49:57.787Z",
+    "ultima_requisicao": "2026-12-08T06:28:17.157Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
