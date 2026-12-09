@@ -1,32 +1,16 @@
 {
-  "atualizado_em": "2026-12-08T22:57:27.519Z",
-  "verificado_em": "2026-12-08T22:57:27.519Z",
+  "atualizado_em": "2026-12-09T07:46:25.523Z",
+  "verificado_em": "2026-12-09T07:46:25.523Z",
   "periodo": {
-    "inicio": "2026-10-09",
-    "fim": "2027-01-07",
-    "referencia": "2026-12-08",
+    "inicio": "2026-10-10",
+    "fim": "2027-01-08",
+    "referencia": "2026-12-09",
     "regra": "últimos 60 dias e próximos 30 dias"
   },
   "tempo_real": false,
   "aviso": "Não é tempo real: a agenda, a pauta e o resultado vêm dos serviços de dados abertos das casas, que se atualizam com atraso de minutos; a coleta é diária.",
   "contagens": {
     "por_casa": {
-      "senado": {
-        "sessoes": 65,
-        "por_situacao": {
-          "não realizada": 6,
-          "encerrada": 38,
-          "cancelada": 6,
-          "em andamento": 1,
-          "agendada": 14
-        },
-        "por_tipo": {
-          "não deliberativa": 43,
-          "deliberativa ordinária": 19,
-          "deliberativa extraordinária": 2,
-          "deliberativa (a fonte não diz se ordinária ou extraordinária)": 1
-        }
-      },
       "congresso": {
         "sessoes": 8,
         "por_situacao": {
@@ -37,28 +21,43 @@
           "sessão do Congresso Nacional": 8
         }
       },
-      "camara": {
-        "sessoes": 46,
+      "senado": {
+        "sessoes": 63,
         "por_situacao": {
-          "encerrada": 36,
-          "em andamento": 1,
-          "agendada": 9
+          "encerrada": 38,
+          "cancelada": 6,
+          "não realizada": 5,
+          "agendada": 14
         },
         "por_tipo": {
-          "deliberativa extraordinária": 20,
+          "deliberativa ordinária": 19,
+          "não deliberativa": 41,
+          "deliberativa extraordinária": 2,
+          "deliberativa (a fonte não diz se ordinária ou extraordinária)": 1
+        }
+      },
+      "camara": {
+        "sessoes": 47,
+        "por_situacao": {
+          "encerrada": 37,
+          "agendada": 10
+        },
+        "por_tipo": {
+          "deliberativa extraordinária": 21,
           "não deliberativa": 26
         }
       }
     },
-    "sessoes": 119,
-    "arquivos_de_pauta": 76,
-    "itens_de_pauta": 552,
+    "sessoes": 118,
+    "arquivos_de_pauta": 75,
+    "itens_de_pauta": 596,
     "itens_por_desfecho": {
-      "não informado": 84,
-      "aprovado": 242,
-      "não votado": 210,
+      "não informado": 82,
+      "aprovado": 254,
+      "não votado": 242,
       "adiado": 2,
-      "retirado": 14
+      "retirado": 15,
+      "rejeitado": 1
     }
   },
   "regras": {
@@ -89,37 +88,37 @@
       "titulo": "Câmara dos Deputados: eventos do Plenário (órgão 180)",
       "url": "https://dadosabertos.camara.leg.br/api/v2/eventos?idOrgao=180",
       "orgao": "Câmara dos Deputados",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     },
     {
       "titulo": "Câmara dos Deputados: pauta do evento",
       "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/{id}/pauta",
       "orgao": "Câmara dos Deputados",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     },
     {
       "titulo": "Câmara dos Deputados: votações do evento",
       "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/{id}/votacoes",
       "orgao": "Câmara dos Deputados",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     },
     {
       "titulo": "Senado Federal: agenda do mês nos Plenários do Senado e do Congresso",
       "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/mes/{AAAAMMDD}",
       "orgao": "Senado Federal",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     },
     {
       "titulo": "Senado Federal: detalhes e pauta do encontro do Plenário",
       "url": "https://legis.senado.leg.br/dadosabertos/plenario/encontro/{codigo}/pauta",
       "orgao": "Senado Federal",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     },
     {
       "titulo": "Senado Federal: resultado do mês das sessões plenárias",
       "url": "https://legis.senado.leg.br/dadosabertos/plenario/resultado/mes/{AAAAMMDD}",
       "orgao": "Senado Federal",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     }
   ],
   "observacoes": [
@@ -132,7 +131,7 @@
   ],
   "falhas": [],
   "execucao": {
-    "requisicoes": 171,
-    "retentativas": 0
+    "requisicoes": 172,
+    "retentativas": 2
   }
 }
