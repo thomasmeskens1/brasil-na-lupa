@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-08T01:32:20.474Z",
-  "ultima_execucao": "2026-12-08T01:32:20.474Z",
+  "atualizado_em": "2026-12-08T23:30:16.138Z",
+  "ultima_execucao": "2026-12-08T23:30:16.138Z",
   "uf": "BA",
   "casa": "alba",
   "nome": "Assembleia Legislativa do Estado da Bahia (ALBA)",
@@ -27,29 +27,41 @@
       "titulo": "Tramitação das proposições — dados abertos do SPL da ALBA",
       "url": "https://albalegis.nopapercloud.com.br/api/publico/proposicao/",
       "orgao": "Assembleia Legislativa do Estado da Bahia (ALBA)",
-      "acessado_em": "2026-12-07"
+      "acessado_em": "2026-12-08"
     }
   ],
   "robots": {
     "albalegis.nopapercloud.com.br": {
       "host": "albalegis.nopapercloud.com.br",
-      "lido_em": "2026-12-08T01:32:09.018Z",
+      "lido_em": "2026-12-08T23:30:13.805Z",
       "status": 403,
       "observacao": "robots.txt inexistente: sem regras declaradas",
       "grupo_aplicado": "nenhum",
       "disallow": [],
       "allow": [],
       "raiz_permitida": true
+    },
+    "www.legislabahia.ba.gov.br": {
+      "host": "www.legislabahia.ba.gov.br",
+      "lido_em": "2026-12-08T23:30:16.047Z",
+      "status": 200,
+      "observacao": null,
+      "grupo_aplicado": "*",
+      "disallow": [
+        "/"
+      ],
+      "allow": [],
+      "raiz_permitida": false
     }
   },
   "requisicoes": {
     "albalegis.nopapercloud.com.br": 2
   },
   "falhas": [
-    "albalegis.nopapercloud.com.br respondeu 403 (captcha); coleta deste host interrompida sem tentativa de contorno",
-    "fetch failed"
+    "albalegis.nopapercloud.com.br respondeu 403 (captcha); coleta deste host interrompida sem tentativa de contorno"
   ],
   "observacoes": [
+    "Legisla Bahia (Casa Civil) não coletado porque o robots.txt, lido segundo a RFC 9309, coloca \"User-agent: *\" no mesmo grupo de \"Disallow: /\". As leis listadas vêm da tramitação oficial da ALBA (\"Promulgada a Lei nº …\", \"Publicada a Lei nº …\"); ementa e texto ficam como lacuna até o acesso ser permitido ou a curadoria conferir.",
     "Voto de cada deputado: a Casa não publica; o site mostra o resultado oficial e \"Informação não disponível em fonte oficial\" para o voto individual, sem deduzir voto de \"unanimidade\" ou de notícia.",
     "Deliberação = trecho da tramitação que diz literalmente \"aprovado(a)\" ou \"rejeitado(a)\"; parecer \"pela aprovação\" é opinião e fica só na tramitação.",
     "Autor que não é deputado nem órgão público aparece como \"[nome de particular omitido]\"; CPF/CNPJ, telefone e endereço do autor nunca são gravados.",
