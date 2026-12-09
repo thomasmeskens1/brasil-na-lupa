@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-08T18:08:27.207Z",
-  "ultima_execucao": "2026-12-08T17:10:01.423Z",
+  "atualizado_em": "2026-12-09T19:15:40.757Z",
+  "ultima_execucao": "2026-12-09T19:15:15.671Z",
   "uf": "PE",
   "casa": "cm-carpina",
   "orgao": "Câmara Municipal de Carpina",
   "host": "sapl.carpina.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-02",
-    "fim": "2026-12-08"
+    "fim": "2026-12-09"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,28 +15,16 @@
       "titulo": "SAPL — Câmara Municipal de Carpina (API REST pública)",
       "url": "https://sapl.carpina.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Carpina",
-      "acessado_em": "2026-12-08"
+      "acessado_em": "2026-12-09"
     }
   ],
   "robots": {
-    "sapl.carpina.pe.leg.br": {
-      "lido_em": "2026-12-08T17:10:01.423Z",
-      "status": 200,
-      "crawl_delay_s": 60,
-      "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
-    }
+    "sapl.carpina.pe.leg.br": null
   },
   "execucao": {
-    "requisicoes": 58,
+    "requisicoes": 1,
     "falhas": [
-      "fluxo-materialegislativa: HTTP 503 em /api/materia/materialegislativa/?o=-id&page=1&page_size=1000",
-      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 502",
-      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 503",
-      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 503"
+      "robots.txt: fetch failed"
     ]
   },
   "cobertura": {
@@ -92,9 +80,9 @@
     "itens_pauta": 678,
     "votacoes": 480,
     "votacoes_por_situacao_dos_votos": {
+      "em-coleta": 63,
       "coletados": 416,
-      "inexistentes-na-fonte": 1,
-      "em-coleta": 63
+      "inexistentes-na-fonte": 1
     },
     "votos_individuais": 5003
   },
@@ -218,7 +206,7 @@
       "status_tramitacao": "2026-12-07T00:12:47.386Z",
       "autores": "2026-12-07T00:13:48.583Z"
     },
-    "ultima_requisicao": "2026-12-08T18:08:25.827Z",
+    "ultima_requisicao": "2026-12-09T19:15:15.671Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
