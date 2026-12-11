@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-10T07:12:12.522Z",
-  "ultima_execucao": "2026-12-10T07:12:01.011Z",
+  "atualizado_em": "2026-12-11T22:17:10.331Z",
+  "ultima_execucao": "2026-12-11T22:05:45.961Z",
   "uf": "PE",
   "casa": "cm-betania",
   "orgao": "Câmara Municipal de Betânia",
   "host": "sapl.betania.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-10"
+    "fim": "2026-12-11"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Betânia (API REST pública)",
       "url": "https://sapl.betania.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Betânia",
-      "acessado_em": "2026-12-10"
+      "acessado_em": "2026-12-11"
     }
   ],
   "robots": {
-    "sapl.betania.pe.leg.br": null
+    "sapl.betania.pe.leg.br": {
+      "lido_em": "2026-12-11T22:05:45.961Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,44 +81,44 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 279,
+    "proposicoes": 280,
     "normas": 198,
     "sessoes": 102,
-    "itens_pauta": 282,
-    "votacoes": 154,
+    "itens_pauta": 283,
+    "votacoes": 156,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 60,
-      "coletados": 94
+      "coletados": 96
     },
-    "votos_individuais": 782
+    "votos_individuais": 796
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 181,
+            "hi": 183,
             "lo": 1,
-            "n": 154,
+            "n": 156,
             "lo_data": "2024-01-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 154
+        "total_fonte": 156
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 1442,
+            "hi": 1456,
             "lo": 590,
-            "n": 782,
+            "n": 796,
             "lo_data": "2024-12-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1227
+        "total_fonte": 1241
       },
       "ordemdia": {
         "faixas": [
@@ -129,9 +136,9 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 172,
+            "hi": 173,
             "lo": 1,
-            "n": 150,
+            "n": 151,
             "lo_data": "2023-09-26"
           }
         ],
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 304,
+            "hi": 305,
             "lo": 1,
-            "n": 279,
+            "n": 280,
             "lo_data": "2018-07-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 279
+        "total_fonte": 280
       },
       "normajuridica": {
         "faixas": [
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-20T14:19:36.208Z",
+      "legislaturas": "2026-12-11T22:17:10.331Z",
       "tipos_resultado": "2026-11-21T22:41:08.766Z",
       "tipos_materia": "2026-11-24T03:43:32.596Z",
       "mandatos": "2026-11-25T15:57:26.534Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-05T14:53:25.116Z",
       "autores": "2026-12-08T17:21:32.262Z"
     },
-    "ultima_requisicao": "2026-12-10T07:12:01.011Z",
+    "ultima_requisicao": "2026-12-11T22:17:02.446Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
