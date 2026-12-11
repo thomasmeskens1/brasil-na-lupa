@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-09T19:15:26.587Z",
-  "ultima_execucao": "2026-12-09T19:15:14.397Z",
+  "atualizado_em": "2026-12-11T08:55:50.588Z",
+  "ultima_execucao": "2026-12-11T08:44:26.799Z",
   "uf": "RS",
   "casa": "cm-sao-joao-do-polesine",
   "orgao": "Câmara Municipal de São João do Polêsine",
   "host": "sapl.saojoaodopolesine.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-09"
+    "fim": "2026-12-11"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São João do Polêsine (API REST pública)",
       "url": "https://sapl.saojoaodopolesine.rs.leg.br/api/",
       "orgao": "Câmara Municipal de São João do Polêsine",
-      "acessado_em": "2026-12-09"
+      "acessado_em": "2026-12-11"
     }
   ],
   "robots": {
-    "sapl.saojoaodopolesine.rs.leg.br": null
+    "sapl.saojoaodopolesine.rs.leg.br": {
+      "lido_em": "2026-12-11T08:44:26.799Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,7 +83,7 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 296,
     "normas": 11,
-    "sessoes": 74,
+    "sessoes": 75,
     "itens_pauta": 94,
     "votacoes": 22,
     "votacoes_por_situacao_dos_votos": {
@@ -141,15 +148,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 75,
+            "hi": 76,
             "lo": 1,
-            "n": 74,
+            "n": 75,
             "lo_data": "2024-10-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 74
+        "total_fonte": 75
       },
       "materialegislativa": {
         "faixas": [
@@ -192,7 +199,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T21:54:45.572Z",
+      "legislaturas": "2026-12-11T08:55:50.588Z",
       "tipos_resultado": "2026-11-17T01:20:06.716Z",
       "tipos_materia": "2026-11-18T14:22:19.876Z",
       "mandatos": "2026-11-20T00:08:06.735Z",
@@ -204,7 +211,7 @@
       "status_tramitacao": "2026-12-01T08:10:30.368Z",
       "autores": "2026-12-08T06:20:18.283Z"
     },
-    "ultima_requisicao": "2026-12-09T19:15:14.397Z",
+    "ultima_requisicao": "2026-12-11T08:55:41.074Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

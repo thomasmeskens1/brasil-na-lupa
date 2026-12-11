@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-09T19:15:27.754Z",
-  "ultima_execucao": "2026-12-09T19:15:14.461Z",
+  "atualizado_em": "2026-12-11T08:54:49.583Z",
+  "ultima_execucao": "2026-12-11T08:44:26.866Z",
   "uf": "PI",
   "casa": "cm-acaua",
   "orgao": "Câmara Municipal de Acauã",
   "host": "sapl.acaua.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-09"
+    "fim": "2026-12-11"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Acauã (API REST pública)",
       "url": "https://sapl.acaua.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Acauã",
-      "acessado_em": "2026-12-09"
+      "acessado_em": "2026-12-11"
     }
   ],
   "robots": {
-    "sapl.acaua.pi.leg.br": null
+    "sapl.acaua.pi.leg.br": {
+      "lido_em": "2026-12-11T08:44:26.866Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,7 +83,7 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 173,
     "normas": 71,
-    "sessoes": 127,
+    "sessoes": 128,
     "itens_pauta": 241,
     "votacoes": 157,
     "votacoes_por_situacao_dos_votos": {
@@ -141,15 +148,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 127,
+            "hi": 128,
             "lo": 1,
-            "n": 127,
+            "n": 128,
             "lo_data": "2025-02-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 127
+        "total_fonte": 128
       },
       "materialegislativa": {
         "faixas": [
@@ -185,7 +192,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T12:59:49.390Z",
+      "legislaturas": "2026-12-11T08:54:49.583Z",
       "tipos_resultado": "2026-11-17T01:19:06.724Z",
       "tipos_materia": "2026-11-18T14:21:20.482Z",
       "mandatos": "2026-11-20T00:07:07.416Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-01T08:09:32.217Z",
       "autores": "2026-12-08T06:19:20.707Z"
     },
-    "ultima_requisicao": "2026-12-09T19:15:14.461Z",
+    "ultima_requisicao": "2026-12-11T08:54:39.150Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

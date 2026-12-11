@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-09T19:15:27.280Z",
-  "ultima_execucao": "2026-12-09T19:15:14.536Z",
+  "atualizado_em": "2026-12-11T09:03:58.512Z",
+  "ultima_execucao": "2026-12-11T08:44:26.938Z",
   "uf": "SP",
   "casa": "cm-adamantina",
   "orgao": "Câmara Municipal de Adamantina",
   "host": "sapl.adamantina.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-09"
+    "fim": "2026-12-11"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Adamantina (API REST pública)",
       "url": "https://sapl.adamantina.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Adamantina",
-      "acessado_em": "2026-12-09"
+      "acessado_em": "2026-12-11"
     }
   ],
   "robots": {
-    "sapl.adamantina.sp.leg.br": null
+    "sapl.adamantina.sp.leg.br": {
+      "lido_em": "2026-12-11T08:44:26.938Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 2087,
+    "proposicoes": 2096,
     "normas": 315,
-    "sessoes": 202,
-    "itens_pauta": 698,
+    "sessoes": 203,
+    "itens_pauta": 702,
     "votacoes": 399,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 5,
@@ -116,15 +123,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 5545,
+            "hi": 5549,
             "lo": 5142,
-            "n": 397,
+            "n": 401,
             "lo_data": "2023-12-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5437
+        "total_fonte": 5441
       },
       "expedientemateria": {
         "faixas": [
@@ -142,28 +149,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 540,
+            "hi": 541,
             "lo": 336,
-            "n": 202,
+            "n": 203,
             "lo_data": "2021-05-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 535
+        "total_fonte": 536
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 18054,
+            "hi": 18055,
             "lo": 16052,
-            "n": 1999,
+            "n": 2000,
             "lo_data": "2024-09-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 17984
+        "total_fonte": 17985
       },
       "normajuridica": {
         "faixas": [
@@ -181,19 +188,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 10834,
+            "hi": 10836,
             "lo": 8490,
-            "n": 2248,
+            "n": 2250,
             "lo_data": "2024-09-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10238
+        "total_fonte": 10240
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T13:09:01.200Z",
+      "legislaturas": "2026-12-11T09:03:58.512Z",
       "tipos_resultado": "2026-11-17T01:28:16.669Z",
       "tipos_materia": "2026-11-18T14:30:32.824Z",
       "mandatos": "2026-11-20T00:16:15.807Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-01T08:18:39.225Z",
       "autores": "2026-12-08T06:28:23.705Z"
     },
-    "ultima_requisicao": "2026-12-09T19:15:14.536Z",
+    "ultima_requisicao": "2026-12-11T09:03:49.890Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

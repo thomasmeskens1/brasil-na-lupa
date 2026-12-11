@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-09T19:15:26.778Z",
-  "ultima_execucao": "2026-12-09T19:15:14.452Z",
+  "atualizado_em": "2026-12-11T09:03:58.304Z",
+  "ultima_execucao": "2026-12-11T08:44:26.857Z",
   "uf": "RN",
   "casa": "cm-acari",
   "orgao": "Câmara Municipal de Acari",
   "host": "sapl.acari.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-09"
+    "fim": "2026-12-11"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Acari (API REST pública)",
       "url": "https://sapl.acari.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Acari",
-      "acessado_em": "2026-12-09"
+      "acessado_em": "2026-12-11"
     }
   ],
   "robots": {
-    "sapl.acari.rn.leg.br": null
+    "sapl.acari.rn.leg.br": {
+      "lido_em": "2026-12-11T08:44:26.857Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 948,
-    "normas": 412,
+    "proposicoes": 957,
+    "normas": 417,
     "sessoes": 204,
     "itens_pauta": 821,
     "votacoes": 412,
@@ -156,45 +163,45 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5997,
+            "hi": 5998,
             "lo": 5124,
-            "n": 867,
+            "n": 868,
             "lo_data": "2024-06-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5852
+        "total_fonte": 5853
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1228,
+            "hi": 1233,
             "lo": 828,
-            "n": 396,
+            "n": 401,
             "lo_data": "1989-10-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1192
+        "total_fonte": 1197
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1216,
+            "hi": 1225,
             "lo": 2,
-            "n": 1130,
+            "n": 1139,
             "lo_data": "2013-07-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1130
+        "total_fonte": 1139
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T13:09:01.417Z",
+      "legislaturas": "2026-12-11T09:03:58.304Z",
       "tipos_resultado": "2026-11-17T01:28:16.905Z",
       "tipos_materia": "2026-11-18T14:30:31.205Z",
       "mandatos": "2026-11-20T00:16:15.157Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-01T08:18:37.911Z",
       "autores": "2026-12-08T06:28:23.104Z"
     },
-    "ultima_requisicao": "2026-12-09T19:15:14.452Z",
+    "ultima_requisicao": "2026-12-11T09:03:49.889Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
