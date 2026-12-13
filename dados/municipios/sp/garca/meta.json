@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-12T09:59:39.063Z",
-  "ultima_execucao": "2026-12-12T09:00:38.261Z",
+  "atualizado_em": "2026-12-13T21:02:02.743Z",
+  "ultima_execucao": "2026-12-13T20:03:17.249Z",
   "uf": "SP",
   "casa": "cm-garca",
   "orgao": "Câmara Municipal de Garça",
   "host": "sapl.garca.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-12"
+    "fim": "2026-12-13"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,12 +15,12 @@
       "titulo": "SAPL — Câmara Municipal de Garça (API REST pública)",
       "url": "https://sapl.garca.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Garça",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-13"
     }
   ],
   "robots": {
     "sapl.garca.sp.leg.br": {
-      "lido_em": "2026-12-12T09:00:38.261Z",
+      "lido_em": "2026-12-13T20:03:17.249Z",
       "status": 200,
       "crawl_delay_s": 60,
       "intervalo_usado_s": 61,
@@ -31,8 +31,11 @@
     }
   },
   "execucao": {
-    "requisicoes": 59,
-    "falhas": []
+    "requisicoes": 57,
+    "falhas": [
+      "/api/materia/tramitacao/?o=-id&page=287&page_size=92: The operation was aborted due to timeout",
+      "/api/materia/tramitacao/?o=-id&page=287&page_size=92: HTTP 502"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -64,7 +67,7 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2025-05-15",
+      "desde": "2025-02-20",
       "concluida": false
     }
   },
@@ -81,7 +84,7 @@
   "contagens": {
     "parlamentares": 14,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 5942,
+    "proposicoes": 5950,
     "normas": 517,
     "sessoes": 302,
     "itens_pauta": 4171,
@@ -189,9 +192,9 @@
         "faixas": [
           {
             "hi": 99649,
-            "lo": 71585,
-            "n": 26226,
-            "lo_data": "2025-05-15"
+            "lo": 68515,
+            "n": 29294,
+            "lo_data": "2025-02-20"
           }
         ],
         "concluido": false,
@@ -201,7 +204,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-12T09:20:00.473Z",
-      "tipos_resultado": "2026-11-24T16:21:19.373Z",
+      "tipos_resultado": "2026-12-13T20:22:44.828Z",
       "tipos_materia": "2026-11-26T01:34:35.293Z",
       "mandatos": "2026-11-27T15:33:46.725Z",
       "tipos_norma": "2026-11-28T23:19:51.685Z",
@@ -212,7 +215,7 @@
       "status_tramitacao": "2026-12-09T03:51:05.124Z",
       "autores": "2026-12-10T21:20:36.444Z"
     },
-    "ultima_requisicao": "2026-12-12T09:59:37.541Z",
+    "ultima_requisicao": "2026-12-13T21:02:01.420Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

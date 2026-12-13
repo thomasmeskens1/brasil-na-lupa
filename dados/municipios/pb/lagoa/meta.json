@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-12T09:00:51.194Z",
-  "ultima_execucao": "2026-12-12T09:00:38.895Z",
+  "atualizado_em": "2026-12-13T20:11:35.873Z",
+  "ultima_execucao": "2026-12-13T20:03:18.229Z",
   "uf": "PB",
   "casa": "cm-lagoa",
   "orgao": "Câmara Municipal de Lagoa",
   "host": "sapl.lagoa.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-12"
+    "fim": "2026-12-13"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lagoa (API REST pública)",
       "url": "https://sapl.lagoa.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Lagoa",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-13"
     }
   ],
   "robots": {
-    "sapl.lagoa.pb.leg.br": null
+    "sapl.lagoa.pb.leg.br": {
+      "lido_em": "2026-12-13T20:03:18.229Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 9,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,54 +83,54 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 46,
     "normas": 0,
-    "sessoes": 21,
-    "itens_pauta": 51,
-    "votacoes": 41,
+    "sessoes": 22,
+    "itens_pauta": 52,
+    "votacoes": 42,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 41
+      "coletados": 42
     },
-    "votos_individuais": 312
+    "votos_individuais": 319
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 47,
+            "hi": 48,
             "lo": 4,
-            "n": 41,
+            "n": 42,
             "lo_data": "2024-11-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 41
+        "total_fonte": 42
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 369,
+            "hi": 377,
             "lo": 24,
-            "n": 312,
+            "n": 319,
             "lo_data": "2024-11-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 312
+        "total_fonte": 319
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 61,
+            "hi": 64,
             "lo": 5,
-            "n": 51,
+            "n": 52,
             "lo_data": "2024-11-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 51
+        "total_fonte": 52
       },
       "expedientemateria": {
         "faixas": [],
@@ -134,15 +141,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 24,
+            "hi": 26,
             "lo": 3,
-            "n": 21,
+            "n": 22,
             "lo_data": "2024-11-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 21
+        "total_fonte": 22
       },
       "materialegislativa": {
         "faixas": [
@@ -178,7 +185,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T21:51:25.912Z",
+      "legislaturas": "2026-12-13T20:11:35.873Z",
       "tipos_resultado": "2026-11-16T13:54:30.351Z",
       "tipos_materia": "2026-11-18T00:10:06.194Z",
       "mandatos": "2026-11-19T14:40:24.370Z",
@@ -190,7 +197,7 @@
       "status_tramitacao": "2026-12-07T17:38:00.578Z",
       "autores": "2026-12-09T03:24:52.314Z"
     },
-    "ultima_requisicao": "2026-12-12T09:00:38.895Z",
+    "ultima_requisicao": "2026-12-13T20:11:28.685Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

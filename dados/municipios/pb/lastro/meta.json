@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-12T09:00:53.519Z",
-  "ultima_execucao": "2026-12-12T09:00:39.089Z",
+  "atualizado_em": "2026-12-13T20:11:38.293Z",
+  "ultima_execucao": "2026-12-13T20:03:18.554Z",
   "uf": "PB",
   "casa": "cm-lastro",
   "orgao": "Câmara Municipal de Lastro",
   "host": "sapl.lastro.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-12"
+    "fim": "2026-12-13"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lastro (API REST pública)",
       "url": "https://sapl.lastro.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Lastro",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-13"
     }
   ],
   "robots": {
-    "sapl.lastro.pb.leg.br": null
+    "sapl.lastro.pb.leg.br": {
+      "lido_em": "2026-12-13T20:03:18.554Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 9,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -178,7 +185,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T13:21:08.058Z",
+      "legislaturas": "2026-12-13T20:11:38.293Z",
       "tipos_resultado": "2026-11-14T21:51:33.704Z",
       "tipos_materia": "2026-11-16T13:54:31.964Z",
       "mandatos": "2026-11-18T00:10:07.596Z",
@@ -190,7 +197,7 @@
       "status_tramitacao": "2026-12-07T17:37:59.980Z",
       "autores": "2026-12-09T03:24:54.719Z"
     },
-    "ultima_requisicao": "2026-12-12T09:00:39.089Z",
+    "ultima_requisicao": "2026-12-13T20:11:33.911Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
