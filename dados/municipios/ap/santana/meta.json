@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-12T20:53:17.473Z",
-  "ultima_execucao": "2026-12-12T20:52:57.499Z",
+  "atualizado_em": "2026-12-14T07:36:44.121Z",
+  "ultima_execucao": "2026-12-14T07:17:21.165Z",
   "uf": "AP",
   "casa": "cm-santana",
   "orgao": "Câmara Municipal de Santana",
   "host": "sapl.santana.ap.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-12"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santana (API REST pública)",
       "url": "https://sapl.santana.ap.leg.br/api/",
       "orgao": "Câmara Municipal de Santana",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.santana.ap.leg.br": null
+    "sapl.santana.ap.leg.br": {
+      "lido_em": "2026-12-14T07:17:21.165Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 18,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 5266,
-    "normas": 318,
+    "proposicoes": 5297,
+    "normas": 322,
     "sessoes": 303,
     "itens_pauta": 9787,
     "votacoes": 4117,
@@ -156,28 +163,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 13258,
+            "hi": 13281,
             "lo": 8045,
-            "n": 5202,
+            "n": 5225,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13135
+        "total_fonte": 13158
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1647,
+            "hi": 1651,
             "lo": 1345,
-            "n": 297,
+            "n": 301,
             "lo_data": "2024-04-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1604
+        "total_fonte": 1608
       },
       "tramitacao": {
         "faixas": [
@@ -195,7 +202,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-11T09:03:53.547Z",
-      "tipos_resultado": "2026-11-25T02:04:26.833Z",
+      "tipos_resultado": "2026-12-14T07:36:44.121Z",
       "tipos_materia": "2026-11-26T15:46:36.820Z",
       "mandatos": "2026-11-28T01:05:02.375Z",
       "tipos_norma": "2026-11-29T14:42:30.448Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-08T06:29:21.485Z",
       "autores": "2026-12-09T19:34:44.064Z"
     },
-    "ultima_requisicao": "2026-12-12T20:52:57.499Z",
+    "ultima_requisicao": "2026-12-14T07:36:42.987Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

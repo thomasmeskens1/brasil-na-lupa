@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-12T20:53:18.587Z",
-  "ultima_execucao": "2026-12-12T20:52:57.351Z",
+  "atualizado_em": "2026-12-14T07:24:31.385Z",
+  "ultima_execucao": "2026-12-14T07:17:20.974Z",
   "uf": "PE",
   "casa": "cm-santa-maria-do-cambuca",
   "orgao": "Câmara Municipal de Santa Maria do Cambucá",
   "host": "sapl.santamariadocambuca.pe.leg.br",
   "periodo": {
     "inicio": null,
-    "fim": "2026-12-12"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Maria do Cambucá (API REST pública)",
       "url": "https://sapl.santamariadocambuca.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Maria do Cambucá",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.santamariadocambuca.pe.leg.br": null
+    "sapl.santamariadocambuca.pe.leg.br": {
+      "lido_em": "2026-12-14T07:17:20.974Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 8,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -171,7 +178,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-09T19:22:28.064Z",
       "tipos_resultado": "2026-12-11T08:51:42.010Z",
-      "tipos_materia": "2026-11-26T15:34:24.754Z",
+      "tipos_materia": "2026-12-14T07:24:31.385Z",
       "tipos_norma": "2026-11-28T00:52:50.745Z",
       "tipos_sessao": "2026-11-29T14:30:16.552Z",
       "partidos": "2026-12-01T08:06:22.810Z",
@@ -180,7 +187,7 @@
       "status_tramitacao": "2026-12-06T14:57:14.829Z",
       "autores": "2026-12-08T06:16:10.618Z"
     },
-    "ultima_requisicao": "2026-12-12T20:52:57.351Z",
+    "ultima_requisicao": "2026-12-14T07:24:28.607Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

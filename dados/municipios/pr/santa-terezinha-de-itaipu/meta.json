@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-12T20:53:18.356Z",
-  "ultima_execucao": "2026-12-12T20:52:57.389Z",
+  "atualizado_em": "2026-12-14T07:28:36.874Z",
+  "ultima_execucao": "2026-12-14T07:17:21.021Z",
   "uf": "PR",
   "casa": "cm-santa-terezinha-de-itaipu",
   "orgao": "Câmara Municipal de Santa Terezinha de Itaipu",
   "host": "sapl.santaterezinhadeitaipu.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-12"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Terezinha de Itaipu (API REST pública)",
       "url": "https://sapl.santaterezinhadeitaipu.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Terezinha de Itaipu",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.santaterezinhadeitaipu.pr.leg.br": null
+    "sapl.santaterezinhadeitaipu.pr.leg.br": {
+      "lido_em": "2026-12-14T07:17:21.021Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,8 +83,8 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 596,
     "normas": 9,
-    "sessoes": 198,
-    "itens_pauta": 951,
+    "sessoes": 200,
+    "itens_pauta": 956,
     "votacoes": 575,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 545,
@@ -116,15 +123,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 693,
+            "hi": 700,
             "lo": 24,
-            "n": 583,
+            "n": 588,
             "lo_data": "2024-01-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 570
+        "total_fonte": 575
       },
       "expedientemateria": {
         "faixas": [
@@ -142,15 +149,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 217,
+            "hi": 219,
             "lo": 11,
-            "n": 198,
+            "n": 200,
             "lo_data": "2024-02-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 197
+        "total_fonte": 199
       },
       "materialegislativa": {
         "faixas": [
@@ -181,20 +188,20 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 2999,
+            "hi": 3004,
             "lo": 612,
-            "n": 2246,
+            "n": 2251,
             "lo_data": "2024-10-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2785
+        "total_fonte": 2790
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-11T08:55:46.388Z",
-      "tipos_resultado": "2026-11-25T01:52:12.809Z",
+      "tipos_resultado": "2026-12-14T07:28:36.874Z",
       "tipos_materia": "2026-11-26T15:38:30.011Z",
       "mandatos": "2026-11-28T00:56:53.519Z",
       "tipos_norma": "2026-11-29T14:34:21.928Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-08T06:20:14.785Z",
       "autores": "2026-12-09T19:26:36.343Z"
     },
-    "ultima_requisicao": "2026-12-12T20:52:57.389Z",
+    "ultima_requisicao": "2026-12-14T07:28:33.783Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
