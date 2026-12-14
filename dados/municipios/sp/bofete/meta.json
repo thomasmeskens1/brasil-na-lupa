@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:30.678Z",
-  "ultima_execucao": "2026-12-13T07:09:16.538Z",
+  "atualizado_em": "2026-12-14T23:13:11.708Z",
+  "ultima_execucao": "2026-12-14T22:52:41.953Z",
   "uf": "SP",
   "casa": "cm-bofete",
   "orgao": "Câmara Municipal de Bofete",
   "host": "sapl.bofete.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Bofete (API REST pública)",
       "url": "https://sapl.bofete.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Bofete",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.bofete.sp.leg.br": null
+    "sapl.bofete.sp.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.953Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1032,
+    "proposicoes": 1043,
     "normas": 336,
     "sessoes": 201,
     "itens_pauta": 1250,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3533,
+            "hi": 3536,
             "lo": 2578,
-            "n": 952,
+            "n": 955,
             "lo_data": "2024-05-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3521
+        "total_fonte": 3524
       },
       "normajuridica": {
         "faixas": [
@@ -182,19 +189,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 20390,
+            "hi": 20513,
             "lo": 15376,
-            "n": 4892,
+            "n": 5015,
             "lo_data": "2024-11-29"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 19484
+        "total_fonte": 19607
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-20T14:27:45.838Z",
+      "legislaturas": "2026-12-14T23:13:11.708Z",
       "tipos_resultado": "2026-11-21T22:49:19.046Z",
       "tipos_materia": "2026-11-24T03:51:41.211Z",
       "mandatos": "2026-11-25T16:06:35.129Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-05T15:01:29.110Z",
       "autores": "2026-12-08T17:29:39.246Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:16.538Z",
+    "ultima_requisicao": "2026-12-14T23:13:09.440Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

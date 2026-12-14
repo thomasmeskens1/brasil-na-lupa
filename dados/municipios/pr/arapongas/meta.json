@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:36.392Z",
-  "ultima_execucao": "2026-12-13T07:09:15.616Z",
+  "atualizado_em": "2026-12-14T23:12:07.224Z",
+  "ultima_execucao": "2026-12-14T22:52:40.760Z",
   "uf": "PR",
   "casa": "cm-arapongas",
   "orgao": "Câmara Municipal de Arapongas",
   "host": "sapl.arapongas.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Arapongas (API REST pública)",
       "url": "https://sapl.arapongas.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Arapongas",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.arapongas.pr.leg.br": null
+    "sapl.arapongas.pr.leg.br": {
+      "lido_em": "2026-12-14T22:52:40.760Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 16,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 2700,
+    "proposicoes": 2715,
     "normas": 788,
     "sessoes": 303,
     "itens_pauta": 2267,
-    "votacoes": 691,
+    "votacoes": 696,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 37,
-      "inexistentes-na-fonte": 654
+      "inexistentes-na-fonte": 659
     },
     "votos_individuais": 15
   },
@@ -90,15 +97,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 2714,
+            "hi": 2719,
             "lo": 1994,
-            "n": 690,
+            "n": 695,
             "lo_data": "2024-02-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2635
+        "total_fonte": 2640
       },
       "votoparlamentar": {
         "faixas": [
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 10514,
+            "hi": 10521,
             "lo": 7913,
-            "n": 2587,
+            "n": 2594,
             "lo_data": "2024-11-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10261
+        "total_fonte": 10268
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 38961,
+            "hi": 38966,
             "lo": 29425,
-            "n": 9363,
+            "n": 9368,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 35147
+        "total_fonte": 35152
       }
     },
     "tabelas_em": {
@@ -202,10 +209,10 @@
       "partidos": "2026-12-08T17:29:35.023Z",
       "filiacoes": "2026-12-10T07:31:30.430Z",
       "parlamentares": "2026-12-11T22:26:13.411Z",
-      "status_tramitacao": "2026-11-05T17:13:06.918Z",
+      "status_tramitacao": "2026-12-14T23:12:07.224Z",
       "autores": "2026-11-05T17:14:08.115Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.616Z",
+    "ultima_requisicao": "2026-12-14T23:12:04.293Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

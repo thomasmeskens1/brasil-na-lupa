@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:33.916Z",
-  "ultima_execucao": "2026-12-13T07:09:15.953Z",
+  "atualizado_em": "2026-12-14T23:03:59.716Z",
+  "ultima_execucao": "2026-12-14T22:52:41.216Z",
   "uf": "PB",
   "casa": "cm-barauna",
   "orgao": "Câmara Municipal de Baraúna",
   "host": "sapl.barauna.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Baraúna (API REST pública)",
       "url": "https://sapl.barauna.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Baraúna",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.barauna.pb.leg.br": null
+    "sapl.barauna.pb.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.216Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 309,
+    "proposicoes": 316,
     "normas": 203,
-    "sessoes": 43,
-    "itens_pauta": 501,
+    "sessoes": 44,
+    "itens_pauta": 509,
     "votacoes": 293,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 280,
@@ -117,54 +124,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 236,
+            "hi": 239,
             "lo": 3,
-            "n": 216,
+            "n": 219,
             "lo_data": "2025-03-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 216
+        "total_fonte": 219
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 322,
+            "hi": 327,
             "lo": 3,
-            "n": 285,
+            "n": 290,
             "lo_data": "2025-02-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 285
+        "total_fonte": 290
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 49,
+            "hi": 50,
             "lo": 1,
-            "n": 43,
+            "n": 44,
             "lo_data": "2025-01-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 43
+        "total_fonte": 44
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 314,
+            "hi": 321,
             "lo": 2,
-            "n": 309,
+            "n": 316,
             "lo_data": "2025-02-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 309
+        "total_fonte": 316
       },
       "normajuridica": {
         "faixas": [
@@ -182,19 +189,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 823,
+            "hi": 830,
             "lo": 1,
-            "n": 810,
+            "n": 817,
             "lo_data": "2025-02-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 810
+        "total_fonte": 817
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-25T15:57:23.918Z",
+      "legislaturas": "2026-12-14T23:03:59.716Z",
       "tipos_resultado": "2026-11-27T01:24:16.707Z",
       "tipos_materia": "2026-11-28T14:30:51.644Z",
       "mandatos": "2026-11-29T23:35:54.069Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:23:25.807Z",
       "autores": "2026-12-11T22:17:08.176Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.953Z",
+    "ultima_requisicao": "2026-12-14T23:03:58.504Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

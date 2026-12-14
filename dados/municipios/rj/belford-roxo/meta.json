@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:31.354Z",
-  "ultima_execucao": "2026-12-13T07:09:16.432Z",
+  "atualizado_em": "2026-12-14T23:12:11.651Z",
+  "ultima_execucao": "2026-12-14T22:52:41.773Z",
   "uf": "RJ",
   "casa": "cm-belford-roxo",
   "orgao": "Câmara Municipal de Belford Roxo",
   "host": "sapl.belfordroxo.rj.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Belford Roxo (API REST pública)",
       "url": "https://sapl.belfordroxo.rj.leg.br/api/",
       "orgao": "Câmara Municipal de Belford Roxo",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.belfordroxo.rj.leg.br": null
+    "sapl.belfordroxo.rj.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.773Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 26,
     "parlamentares_em_exercicio": 25,
-    "proposicoes": 1401,
-    "normas": 1458,
-    "sessoes": 259,
-    "itens_pauta": 2222,
+    "proposicoes": 1416,
+    "normas": 1459,
+    "sessoes": 260,
+    "itens_pauta": 2223,
     "votacoes": 678,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 675,
@@ -129,71 +136,71 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1547,
+            "hi": 1549,
             "lo": 5,
-            "n": 1394,
+            "n": 1395,
             "lo_data": "2025-05-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1394
+        "total_fonte": 1395
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 274,
+            "hi": 275,
             "lo": 8,
-            "n": 259,
+            "n": 260,
             "lo_data": "2021-03-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 259
+        "total_fonte": 260
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 10889,
+            "hi": 10896,
             "lo": 9612,
-            "n": 1278,
+            "n": 1285,
             "lo_data": "2018-06-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10864
+        "total_fonte": 10871
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 3250,
+            "hi": 3251,
             "lo": 1789,
-            "n": 1454,
+            "n": 1455,
             "lo_data": "2017-10-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3233
+        "total_fonte": 3234
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 24648,
+            "hi": 24690,
             "lo": 9894,
-            "n": 14388,
+            "n": 14430,
             "lo_data": "2024-05-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 23937
+        "total_fonte": 23977
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-21T22:50:18.551Z",
+      "legislaturas": "2026-12-14T23:12:11.651Z",
       "tipos_resultado": "2026-11-24T03:51:40.406Z",
       "tipos_materia": "2026-11-25T16:05:36.923Z",
       "mandatos": "2026-11-27T01:32:27.969Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-10T07:31:32.863Z",
       "autores": "2026-12-11T22:27:13.766Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:16.432Z",
+    "ultima_requisicao": "2026-12-14T23:12:08.439Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

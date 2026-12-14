@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:36.104Z",
-  "ultima_execucao": "2026-12-13T07:09:15.650Z",
+  "atualizado_em": "2026-12-14T23:12:07.518Z",
+  "ultima_execucao": "2026-12-14T22:52:40.807Z",
   "uf": "PE",
   "casa": "cm-araripina",
   "orgao": "Câmara Municipal de Araripina",
   "host": "sapl.araripina.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araripina (API REST pública)",
       "url": "https://sapl.araripina.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Araripina",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.araripina.pe.leg.br": null
+    "sapl.araripina.pe.leg.br": {
+      "lido_em": "2026-12-14T22:52:40.807Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,12 +84,12 @@
     "proposicoes": 1552,
     "normas": 435,
     "sessoes": 154,
-    "itens_pauta": 2652,
+    "itens_pauta": 2660,
     "votacoes": 1414,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 4,
-      "inexistentes-na-fonte": 1340,
-      "em-coleta": 70
+      "inexistentes-na-fonte": 1351,
+      "em-coleta": 59
     },
     "votos_individuais": 198
   },
@@ -203,10 +210,10 @@
       "partidos": "2026-12-08T17:29:34.577Z",
       "filiacoes": "2026-12-10T07:31:31.473Z",
       "parlamentares": "2026-12-11T22:25:13.726Z",
-      "status_tramitacao": "2026-11-05T17:13:07.342Z",
+      "status_tramitacao": "2026-12-14T23:12:07.518Z",
       "autores": "2026-11-05T17:14:08.471Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.650Z",
+    "ultima_requisicao": "2026-12-14T23:12:04.295Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

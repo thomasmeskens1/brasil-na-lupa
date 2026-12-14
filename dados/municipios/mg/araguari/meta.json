@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:36.614Z",
-  "ultima_execucao": "2026-12-13T07:09:15.585Z",
+  "atualizado_em": "2026-12-14T23:12:07.929Z",
+  "ultima_execucao": "2026-12-14T22:52:40.715Z",
   "uf": "MG",
   "casa": "cm-araguari",
   "orgao": "Câmara Municipal de Araguari",
   "host": "sapl.araguari.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araguari (API REST pública)",
       "url": "https://sapl.araguari.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Araguari",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.araguari.mg.leg.br": null
+    "sapl.araguari.mg.leg.br": {
+      "lido_em": "2026-12-14T22:52:40.715Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 20,
     "parlamentares_em_exercicio": 16,
-    "proposicoes": 8175,
+    "proposicoes": 8200,
     "normas": 150,
     "sessoes": 299,
     "itens_pauta": 874,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 26135,
+            "hi": 26152,
             "lo": 17998,
-            "n": 8087,
+            "n": 8104,
             "lo_data": "2024-11-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 25773
+        "total_fonte": 25790
       },
       "normajuridica": {
         "faixas": [
@@ -203,10 +210,10 @@
       "partidos": "2026-12-08T17:29:35.325Z",
       "filiacoes": "2026-12-10T07:31:30.763Z",
       "parlamentares": "2026-12-11T22:25:12.703Z",
-      "status_tramitacao": "2026-11-05T17:13:07.905Z",
+      "status_tramitacao": "2026-12-14T23:12:07.929Z",
       "autores": "2026-11-05T17:14:08.972Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.585Z",
+    "ultima_requisicao": "2026-12-14T23:12:04.296Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

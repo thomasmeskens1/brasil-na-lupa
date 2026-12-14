@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:40.300Z",
-  "ultima_execucao": "2026-12-13T07:09:17.185Z",
+  "atualizado_em": "2026-12-14T23:04:08.057Z",
+  "ultima_execucao": "2026-12-14T22:52:42.933Z",
   "uf": "PE",
   "casa": "cm-custodia",
   "orgao": "Câmara Municipal de Custódia",
   "host": "sapl.custodia.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Custódia (API REST pública)",
       "url": "https://sapl.custodia.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Custódia",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.custodia.pe.leg.br": null
+    "sapl.custodia.pe.leg.br": {
+      "lido_em": "2026-12-14T22:52:42.933Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 328,
+    "proposicoes": 331,
     "normas": 203,
-    "sessoes": 100,
-    "itens_pauta": 307,
+    "sessoes": 101,
+    "itens_pauta": 313,
     "votacoes": 80,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 2,
@@ -116,54 +123,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 118,
+            "hi": 121,
             "lo": 6,
-            "n": 82,
+            "n": 85,
             "lo_data": "2018-06-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 82
+        "total_fonte": 85
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 253,
+            "hi": 256,
             "lo": 6,
-            "n": 225,
+            "n": 228,
             "lo_data": "2025-06-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 225
+        "total_fonte": 228
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 107,
+            "hi": 108,
             "lo": 5,
-            "n": 100,
-            "lo_data": "2018-06-13"
-          }
-        ],
-        "concluido": true,
-        "tamanho_pagina": null,
-        "total_fonte": 100
-      },
-      "materialegislativa": {
-        "faixas": [
-          {
-            "hi": 353,
-            "lo": 10,
-            "n": 328,
+            "n": 101,
             "lo_data": "2018-06-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 328
+        "total_fonte": 101
+      },
+      "materialegislativa": {
+        "faixas": [
+          {
+            "hi": 356,
+            "lo": 10,
+            "n": 331,
+            "lo_data": "2018-06-13"
+          }
+        ],
+        "concluido": true,
+        "tamanho_pagina": 100,
+        "total_fonte": 331
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 386,
+            "hi": 391,
             "lo": 9,
-            "n": 368,
+            "n": 373,
             "lo_data": "2025-06-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 368
+        "total_fonte": 373
       }
     },
     "tabelas_em": {
@@ -202,10 +209,10 @@
       "partidos": "2026-12-07T17:40:46.546Z",
       "filiacoes": "2026-12-09T03:27:42.265Z",
       "parlamentares": "2026-12-10T21:11:22.826Z",
-      "status_tramitacao": "2026-11-06T10:55:43.490Z",
+      "status_tramitacao": "2026-12-14T23:04:08.057Z",
       "autores": "2026-11-06T10:56:46.279Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:17.185Z",
+    "ultima_requisicao": "2026-12-14T23:03:58.523Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

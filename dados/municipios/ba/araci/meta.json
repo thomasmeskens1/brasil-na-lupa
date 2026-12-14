@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:37.671Z",
-  "ultima_execucao": "2026-12-13T07:09:15.431Z",
+  "atualizado_em": "2026-12-14T23:12:06.916Z",
+  "ultima_execucao": "2026-12-14T22:52:40.520Z",
   "uf": "BA",
   "casa": "cm-araci",
   "orgao": "Câmara Municipal de Araci",
   "host": "sapl.araci.ba.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araci (API REST pública)",
       "url": "https://sapl.araci.ba.leg.br/api/",
       "orgao": "Câmara Municipal de Araci",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.araci.ba.leg.br": null
+    "sapl.araci.ba.leg.br": {
+      "lido_em": "2026-12-14T22:52:40.520Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,11 @@
     "proposicoes": 398,
     "normas": 214,
     "sessoes": 188,
-    "itens_pauta": 640,
+    "itens_pauta": 648,
     "votacoes": 309,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 91,
-      "em-coleta": 28,
+      "inexistentes-na-fonte": 99,
+      "em-coleta": 20,
       "coletados": 190
     },
     "votos_individuais": 2134
@@ -203,10 +210,10 @@
       "partidos": "2026-12-08T17:29:34.490Z",
       "filiacoes": "2026-12-10T07:31:30.335Z",
       "parlamentares": "2026-12-11T22:26:13.222Z",
-      "status_tramitacao": "2026-11-05T17:14:08.223Z",
+      "status_tramitacao": "2026-12-14T23:12:06.916Z",
       "autores": "2026-11-05T17:15:09.373Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.431Z",
+    "ultima_requisicao": "2026-12-14T23:12:04.294Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

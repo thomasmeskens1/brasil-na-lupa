@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:34.207Z",
-  "ultima_execucao": "2026-12-13T07:09:15.906Z",
+  "atualizado_em": "2026-12-14T23:12:09.565Z",
+  "ultima_execucao": "2026-12-14T22:52:41.150Z",
   "uf": "PB",
   "casa": "cm-bananeiras",
   "orgao": "Câmara Municipal de Bananeiras",
   "host": "sapl.bananeiras.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Bananeiras (API REST pública)",
       "url": "https://sapl.bananeiras.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Bananeiras",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.bananeiras.pb.leg.br": null
+    "sapl.bananeiras.pb.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.150Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 653,
+    "proposicoes": 661,
     "normas": 265,
     "sessoes": 204,
-    "itens_pauta": 1086,
+    "itens_pauta": 1099,
     "votacoes": 527,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 20,
@@ -118,15 +125,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1378,
+            "hi": 1391,
             "lo": 831,
-            "n": 545,
+            "n": 558,
             "lo_data": "2023-11-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1339
+        "total_fonte": 1352
       },
       "expedientemateria": {
         "faixas": [
@@ -183,15 +190,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 5094,
+            "hi": 5110,
             "lo": 2671,
-            "n": 2368,
+            "n": 2384,
             "lo_data": "2024-05-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4949
+        "total_fonte": 4965
       }
     },
     "tabelas_em": {
@@ -205,9 +212,9 @@
       "filiacoes": "2026-12-08T17:29:36.018Z",
       "parlamentares": "2026-12-10T07:31:31.886Z",
       "status_tramitacao": "2026-12-11T22:25:14.302Z",
-      "autores": "2026-11-05T23:33:04.606Z"
+      "autores": "2026-12-14T23:12:09.564Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.906Z",
+    "ultima_requisicao": "2026-12-14T23:12:08.431Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

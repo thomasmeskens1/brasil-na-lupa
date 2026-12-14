@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:32.407Z",
-  "ultima_execucao": "2026-12-13T07:09:16.192Z",
+  "atualizado_em": "2026-12-14T23:12:10.461Z",
+  "ultima_execucao": "2026-12-14T22:52:41.542Z",
   "uf": "RJ",
   "casa": "cm-barra-mansa",
   "orgao": "Câmara Municipal de Barra Mansa",
   "host": "sapl.barramansa.rj.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Barra Mansa (API REST pública)",
       "url": "https://sapl.barramansa.rj.leg.br/api/",
       "orgao": "Câmara Municipal de Barra Mansa",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.barramansa.rj.leg.br": null
+    "sapl.barramansa.rj.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.542Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 19,
     "parlamentares_em_exercicio": 19,
-    "proposicoes": 4770,
-    "normas": 695,
+    "proposicoes": 4780,
+    "normas": 696,
     "sessoes": 304,
     "itens_pauta": 2286,
     "votacoes": 1912,
@@ -156,45 +163,45 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 11698,
+            "hi": 11700,
             "lo": 6912,
-            "n": 4709,
+            "n": 4711,
             "lo_data": "2024-08-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 11389
+        "total_fonte": 11391
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 5574,
+            "hi": 5575,
             "lo": 5077,
-            "n": 491,
+            "n": 492,
             "lo_data": "1998-08-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5530
+        "total_fonte": 5531
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 41148,
+            "hi": 41160,
             "lo": 24588,
-            "n": 16043,
+            "n": 16055,
             "lo_data": "2024-12-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 39381
+        "total_fonte": 39392
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-24T03:54:42.920Z",
+      "legislaturas": "2026-12-14T23:12:10.461Z",
       "tipos_resultado": "2026-11-25T16:05:36.513Z",
       "tipos_materia": "2026-11-27T01:32:26.518Z",
       "mandatos": "2026-11-28T14:39:05.259Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:31:33.175Z",
       "autores": "2026-12-11T22:25:15.304Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:16.192Z",
+    "ultima_requisicao": "2026-12-14T23:12:08.437Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

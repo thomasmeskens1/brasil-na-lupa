@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:33.835Z",
-  "ultima_execucao": "2026-12-13T07:09:15.965Z",
+  "atualizado_em": "2026-12-14T23:12:09.454Z",
+  "ultima_execucao": "2026-12-14T22:52:41.231Z",
   "uf": "SP",
   "casa": "cm-bariri",
   "orgao": "Câmara Municipal de Bariri",
   "host": "sapl.bariri.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Bariri (API REST pública)",
       "url": "https://sapl.bariri.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Bariri",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.bariri.sp.leg.br": null
+    "sapl.bariri.sp.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.231Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 12,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1491,
+    "proposicoes": 1499,
     "normas": 305,
     "sessoes": 206,
     "itens_pauta": 396,
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-25T16:05:34.307Z",
+      "legislaturas": "2026-12-14T23:12:09.454Z",
       "tipos_resultado": "2026-11-27T01:32:25.513Z",
       "tipos_materia": "2026-11-28T14:39:03.882Z",
       "mandatos": "2026-11-29T23:44:02.632Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:31:31.234Z",
       "autores": "2026-12-11T22:25:16.585Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.965Z",
+    "ultima_requisicao": "2026-12-14T23:12:08.434Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

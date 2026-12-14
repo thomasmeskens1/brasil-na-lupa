@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:38.888Z",
-  "ultima_execucao": "2026-12-13T07:09:17.005Z",
+  "atualizado_em": "2026-12-14T23:05:07.400Z",
+  "ultima_execucao": "2026-12-14T22:52:42.616Z",
   "uf": "PB",
   "casa": "cm-cuitegi",
   "orgao": "Câmara Municipal de Cuitegi",
   "host": "sapl.cuitegi.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cuitegi (API REST pública)",
       "url": "https://sapl.cuitegi.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Cuitegi",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.cuitegi.pb.leg.br": null
+    "sapl.cuitegi.pb.leg.br": {
+      "lido_em": "2026-12-14T22:52:42.616Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 13,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 474,
+    "proposicoes": 479,
     "normas": 200,
     "sessoes": 86,
     "itens_pauta": 243,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 501,
+            "hi": 506,
             "lo": 1,
-            "n": 474,
+            "n": 479,
             "lo_data": "2024-02-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 474
+        "total_fonte": 479
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 958,
+            "hi": 1043,
             "lo": 1,
-            "n": 879,
+            "n": 956,
             "lo_data": "2024-04-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 877
+        "total_fonte": 944
       }
     },
     "tabelas_em": {
@@ -200,12 +207,12 @@
       "tipos_norma": "2026-12-05T23:43:07.530Z",
       "tipos_sessao": "2026-12-07T17:40:48.923Z",
       "partidos": "2026-12-09T03:27:40.364Z",
-      "filiacoes": "2026-11-06T10:54:41.717Z",
+      "filiacoes": "2026-12-14T23:05:07.400Z",
       "parlamentares": "2026-11-06T10:55:43.954Z",
       "status_tramitacao": "2026-11-06T10:56:43.383Z",
       "autores": "2026-11-06T10:57:44.608Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:17.005Z",
+    "ultima_requisicao": "2026-12-14T23:05:01.222Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

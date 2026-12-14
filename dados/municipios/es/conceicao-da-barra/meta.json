@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:30.355Z",
-  "ultima_execucao": "2026-12-13T07:09:16.589Z",
+  "atualizado_em": "2026-12-14T23:12:11.064Z",
+  "ultima_execucao": "2026-12-14T22:52:42.051Z",
   "uf": "ES",
   "casa": "cm-conceicao-da-barra",
   "orgao": "Câmara Municipal de Conceição da Barra",
   "host": "sapl.conceicaodabarra.es.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Conceição da Barra (API REST pública)",
       "url": "https://sapl.conceicaodabarra.es.leg.br/api/",
       "orgao": "Câmara Municipal de Conceição da Barra",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.conceicaodabarra.es.leg.br": null
+    "sapl.conceicaodabarra.es.leg.br": {
+      "lido_em": "2026-12-14T22:52:42.051Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,9 +81,9 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1565,
+    "proposicoes": 1583,
     "normas": 308,
-    "sessoes": 210,
+    "sessoes": 214,
     "itens_pauta": 508,
     "votacoes": 100,
     "votacoes_por_situacao_dos_votos": {
@@ -142,28 +149,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 287,
+            "hi": 291,
             "lo": 76,
-            "n": 210,
+            "n": 214,
             "lo_data": "2021-10-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 269
+        "total_fonte": 273
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2808,
+            "hi": 2818,
             "lo": 1325,
-            "n": 1477,
+            "n": 1487,
             "lo_data": "2024-06-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2759
+        "total_fonte": 2769
       },
       "normajuridica": {
         "faixas": [
@@ -199,13 +206,13 @@
       "mandatos": "2026-11-18T23:59:32.356Z",
       "tipos_norma": "2026-11-27T01:32:32.318Z",
       "tipos_sessao": "2026-12-08T17:29:37.134Z",
-      "partidos": "2026-11-06T10:52:37.546Z",
+      "partidos": "2026-12-14T23:12:11.063Z",
       "filiacoes": "2026-11-06T10:53:37.367Z",
       "parlamentares": "2026-11-06T10:54:39.297Z",
       "status_tramitacao": "2026-11-06T10:55:39.951Z",
       "autores": "2026-11-06T10:56:42.873Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:16.589Z",
+    "ultima_requisicao": "2026-12-14T23:12:08.438Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

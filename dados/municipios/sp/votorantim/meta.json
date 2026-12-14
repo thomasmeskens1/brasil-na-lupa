@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:38.406Z",
-  "ultima_execucao": "2026-12-13T07:09:15.306Z",
+  "atualizado_em": "2026-12-14T23:13:06.921Z",
+  "ultima_execucao": "2026-12-14T22:52:40.347Z",
   "uf": "SP",
   "casa": "cm-votorantim",
   "orgao": "Câmara Municipal de Votorantim",
   "host": "sapl.votorantim.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Votorantim (API REST pública)",
       "url": "https://sapl.votorantim.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Votorantim",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.votorantim.sp.leg.br": null
+    "sapl.votorantim.sp.leg.br": {
+      "lido_em": "2026-12-14T22:52:40.347Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 12,
-    "proposicoes": 4349,
-    "normas": 548,
+    "proposicoes": 4375,
+    "normas": 555,
     "sessoes": 203,
     "itens_pauta": 700,
     "votacoes": 498,
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 25053,
+            "hi": 25071,
             "lo": 20746,
-            "n": 4259,
+            "n": 4277,
             "lo_data": "2012-02-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 24859
+        "total_fonte": 24877
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 4747,
+            "hi": 4754,
             "lo": 4252,
-            "n": 491,
+            "n": 498,
             "lo_data": "2023-12-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4709
+        "total_fonte": 4716
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 11839,
+            "hi": 11840,
             "lo": 4560,
-            "n": 7171,
+            "n": 7172,
             "lo_data": "2024-07-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 11620
+        "total_fonte": 11621
       }
     },
     "tabelas_em": {
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-12-08T17:29:33.538Z",
       "partidos": "2026-12-10T07:31:29.156Z",
       "filiacoes": "2026-12-11T22:25:11.727Z",
-      "parlamentares": "2026-11-07T21:34:45.340Z",
+      "parlamentares": "2026-12-14T23:13:06.921Z",
       "status_tramitacao": "2026-11-07T21:35:46.318Z",
       "autores": "2026-11-07T21:37:48.778Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.306Z",
+    "ultima_requisicao": "2026-12-14T23:13:05.291Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

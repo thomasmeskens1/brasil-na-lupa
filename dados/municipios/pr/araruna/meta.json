@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:36.037Z",
-  "ultima_execucao": "2026-12-13T07:09:15.661Z",
+  "atualizado_em": "2026-12-14T23:03:58.565Z",
+  "ultima_execucao": "2026-12-14T22:52:40.821Z",
   "uf": "PR",
   "casa": "cm-araruna",
   "orgao": "Câmara Municipal de Araruna",
   "host": "sapl.araruna.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araruna (API REST pública)",
       "url": "https://sapl.araruna.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Araruna",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.araruna.pr.leg.br": null
+    "sapl.araruna.pr.leg.br": {
+      "lido_em": "2026-12-14T22:52:40.821Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -78,39 +85,39 @@
     "normas": 150,
     "sessoes": 50,
     "itens_pauta": 367,
-    "votacoes": 261,
+    "votacoes": 269,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 261
+      "coletados": 269
     },
-    "votos_individuais": 2333
+    "votos_individuais": 2405
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 275,
+            "hi": 283,
             "lo": 6,
-            "n": 261,
+            "n": 269,
             "lo_data": "2026-02-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 261
+        "total_fonte": 269
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 2466,
+            "hi": 2538,
             "lo": 48,
-            "n": 2333,
+            "n": 2405,
             "lo_data": "2026-02-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2333
+        "total_fonte": 2405
       },
       "ordemdia": {
         "faixas": [
@@ -180,15 +187,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 358,
+            "hi": 362,
             "lo": 1,
-            "n": 351,
+            "n": 355,
             "lo_data": "2026-04-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 351
+        "total_fonte": 355
       }
     },
     "tabelas_em": {
@@ -202,9 +209,9 @@
       "filiacoes": "2026-12-08T17:23:28.594Z",
       "parlamentares": "2026-12-10T07:24:27.125Z",
       "status_tramitacao": "2026-12-11T22:17:05.690Z",
-      "autores": "2026-11-05T23:35:05.530Z"
+      "autores": "2026-12-14T23:03:58.564Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.661Z",
+    "ultima_requisicao": "2026-12-14T23:03:55.018Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

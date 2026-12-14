@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:32.258Z",
-  "ultima_execucao": "2026-12-13T07:09:16.214Z",
+  "atualizado_em": "2026-12-14T23:12:10.252Z",
+  "ultima_execucao": "2026-12-14T22:52:41.569Z",
   "uf": "SP",
   "casa": "cm-barrinha",
   "orgao": "Câmara Municipal de Barrinha",
   "host": "sapl.barrinha.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Barrinha (API REST pública)",
       "url": "https://sapl.barrinha.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Barrinha",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.barrinha.sp.leg.br": null
+    "sapl.barrinha.sp.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.569Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1699,
+    "proposicoes": 1725,
     "normas": 304,
     "sessoes": 204,
-    "itens_pauta": 1937,
+    "itens_pauta": 1962,
     "votacoes": 498,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 383,
@@ -117,28 +124,28 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1314,
+            "hi": 1321,
             "lo": 895,
-            "n": 404,
+            "n": 411,
             "lo_data": "2023-12-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1243
+        "total_fonte": 1250
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 4448,
+            "hi": 4466,
             "lo": 2889,
-            "n": 1533,
+            "n": 1551,
             "lo_data": "2024-05-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4215
+        "total_fonte": 4233
       },
       "sessaoplenaria": {
         "faixas": [
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 4852,
+            "hi": 4870,
             "lo": 3202,
-            "n": 1619,
+            "n": 1637,
             "lo_data": "2024-04-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4695
+        "total_fonte": 4713
       },
       "normajuridica": {
         "faixas": [
@@ -182,19 +189,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 21129,
+            "hi": 21172,
             "lo": 14635,
-            "n": 6363,
+            "n": 6406,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 20523
+        "total_fonte": 20566
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-24T03:52:44.043Z",
+      "legislaturas": "2026-12-14T23:12:10.252Z",
       "tipos_resultado": "2026-11-25T16:05:37.104Z",
       "tipos_materia": "2026-11-27T01:32:24.932Z",
       "mandatos": "2026-11-28T14:39:04.100Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:31:32.665Z",
       "autores": "2026-12-11T22:25:16.689Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:16.214Z",
+    "ultima_requisicao": "2026-12-14T23:12:08.437Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

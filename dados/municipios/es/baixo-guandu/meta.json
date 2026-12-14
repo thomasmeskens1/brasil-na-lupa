@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T07:09:34.334Z",
-  "ultima_execucao": "2026-12-13T07:09:15.886Z",
+  "atualizado_em": "2026-12-14T23:12:08.312Z",
+  "ultima_execucao": "2026-12-14T22:52:41.123Z",
   "uf": "ES",
   "casa": "cm-baixo-guandu",
   "orgao": "Câmara Municipal de Baixo Guandu",
   "host": "sapl.baixoguandu.es.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-14"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Baixo Guandu (API REST pública)",
       "url": "https://sapl.baixoguandu.es.leg.br/api/",
       "orgao": "Câmara Municipal de Baixo Guandu",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-14"
     }
   ],
   "robots": {
-    "sapl.baixoguandu.es.leg.br": null
+    "sapl.baixoguandu.es.leg.br": {
+      "lido_em": "2026-12-14T22:52:41.123Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,11 @@
     "proposicoes": 213,
     "normas": 102,
     "sessoes": 198,
-    "itens_pauta": 200,
+    "itens_pauta": 208,
     "votacoes": 198,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 98,
-      "inexistentes-na-fonte": 83,
+      "inexistentes-na-fonte": 91,
+      "em-coleta": 90,
       "coletados": 17
     },
     "votos_individuais": 198
@@ -204,9 +211,9 @@
       "filiacoes": "2026-12-08T17:29:34.975Z",
       "parlamentares": "2026-12-10T07:31:33.848Z",
       "status_tramitacao": "2026-12-11T22:25:13.197Z",
-      "autores": "2026-11-05T23:33:06.243Z"
+      "autores": "2026-12-14T23:12:08.312Z"
     },
-    "ultima_requisicao": "2026-12-13T07:09:15.886Z",
+    "ultima_requisicao": "2026-12-14T23:12:04.295Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
