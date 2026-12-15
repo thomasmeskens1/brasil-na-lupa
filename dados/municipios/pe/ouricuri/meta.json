@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T20:03:33.996Z",
-  "ultima_execucao": "2026-12-13T20:03:18.871Z",
+  "atualizado_em": "2026-12-15T13:44:30.539Z",
+  "ultima_execucao": "2026-12-15T13:33:09.950Z",
   "uf": "PE",
   "casa": "cm-ouricuri",
   "orgao": "Câmara Municipal de Ouricuri",
   "host": "sapl.ouricuri.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ouricuri (API REST pública)",
       "url": "https://sapl.ouricuri.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Ouricuri",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.ouricuri.pe.leg.br": null
+    "sapl.ouricuri.pe.leg.br": {
+      "lido_em": "2026-12-15T13:33:09.950Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,7 +84,7 @@
     "proposicoes": 472,
     "normas": 240,
     "sessoes": 130,
-    "itens_pauta": 149,
+    "itens_pauta": 162,
     "votacoes": 50,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 50
@@ -115,15 +122,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 73,
+            "hi": 86,
             "lo": 1,
-            "n": 72,
+            "n": 85,
             "lo_data": "2025-05-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 72
+        "total_fonte": 85
       },
       "expedientemateria": {
         "faixas": [
@@ -200,11 +207,11 @@
       "tipos_sessao": "2026-12-04T06:27:09.722Z",
       "partidos": "2026-12-07T17:41:04.248Z",
       "filiacoes": "2026-12-09T03:27:56.673Z",
-      "parlamentares": "2026-11-06T23:02:19.676Z",
+      "parlamentares": "2026-12-15T13:44:30.538Z",
       "status_tramitacao": "2026-11-06T23:03:20.031Z",
       "autores": "2026-11-06T23:04:21.095Z"
     },
-    "ultima_requisicao": "2026-12-13T20:03:18.872Z",
+    "ultima_requisicao": "2026-12-15T13:44:23.814Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

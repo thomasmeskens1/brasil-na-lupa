@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T20:03:33.824Z",
-  "ultima_execucao": "2026-12-13T20:03:18.827Z",
+  "atualizado_em": "2026-12-15T13:52:35.011Z",
+  "ultima_execucao": "2026-12-15T13:33:09.924Z",
   "uf": "PA",
   "casa": "cm-novo-progresso",
   "orgao": "Câmara Municipal de Novo Progresso",
   "host": "sapl.novoprogresso.pa.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Novo Progresso (API REST pública)",
       "url": "https://sapl.novoprogresso.pa.leg.br/api/",
       "orgao": "Câmara Municipal de Novo Progresso",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.novoprogresso.pa.leg.br": null
+    "sapl.novoprogresso.pa.leg.br": {
+      "lido_em": "2026-12-15T13:33:09.924Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,59 +81,59 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 714,
+    "proposicoes": 716,
     "normas": 6,
-    "sessoes": 202,
-    "itens_pauta": 805,
-    "votacoes": 581,
+    "sessoes": 203,
+    "itens_pauta": 817,
+    "votacoes": 584,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 415,
-      "inexistentes-na-fonte": 124,
-      "em-coleta": 41,
+      "coletados": 418,
+      "inexistentes-na-fonte": 132,
+      "em-coleta": 33,
       "nao-se-aplica": 1
     },
-    "votos_individuais": 3895
+    "votos_individuais": 3925
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1334,
+            "hi": 1337,
             "lo": 742,
-            "n": 581,
+            "n": 584,
             "lo_data": "2024-04-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1285
+        "total_fonte": 1288
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 9299,
+            "hi": 9329,
             "lo": 5338,
-            "n": 3895,
+            "n": 3925,
             "lo_data": "2024-11-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8888
+        "total_fonte": 8918
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1583,
+            "hi": 1587,
             "lo": 911,
-            "n": 670,
+            "n": 674,
             "lo_data": "2024-06-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1562
+        "total_fonte": 1566
       },
       "expedientemateria": {
         "faixas": [
@@ -144,28 +151,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 251,
+            "hi": 252,
             "lo": 49,
-            "n": 202,
+            "n": 203,
             "lo_data": "2021-05-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 242
+        "total_fonte": 243
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1501,
+            "hi": 1503,
             "lo": 827,
-            "n": 669,
+            "n": 671,
             "lo_data": "2024-04-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1472
+        "total_fonte": 1474
       },
       "normajuridica": {
         "faixas": [
@@ -203,11 +210,11 @@
       "tipos_sessao": "2026-12-04T06:35:10.282Z",
       "partidos": "2026-12-07T17:49:05.684Z",
       "filiacoes": "2026-12-09T03:35:51.967Z",
-      "parlamentares": "2026-11-06T23:02:18.771Z",
+      "parlamentares": "2026-12-15T13:52:35.011Z",
       "status_tramitacao": "2026-11-06T23:03:20.678Z",
       "autores": "2026-11-06T23:04:21.173Z"
     },
-    "ultima_requisicao": "2026-12-13T20:03:18.827Z",
+    "ultima_requisicao": "2026-12-15T13:52:32.251Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

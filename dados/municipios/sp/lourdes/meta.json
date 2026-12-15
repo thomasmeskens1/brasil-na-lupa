@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-13T20:03:32.903Z",
-  "ultima_execucao": "2026-12-13T20:03:18.722Z",
+  "atualizado_em": "2026-12-15T13:42:31.298Z",
+  "ultima_execucao": "2026-12-15T13:33:09.862Z",
   "uf": "SP",
   "casa": "cm-lourdes",
   "orgao": "Câmara Municipal de Lourdes",
   "host": "sapl.lourdes.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-13"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lourdes (API REST pública)",
       "url": "https://sapl.lourdes.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Lourdes",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.lourdes.sp.leg.br": null
+    "sapl.lourdes.sp.leg.br": {
+      "lido_em": "2026-12-15T13:33:09.862Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -195,10 +202,10 @@
       "partidos": "2026-12-04T06:33:08.716Z",
       "filiacoes": "2026-12-07T17:47:02.312Z",
       "parlamentares": "2026-12-09T03:28:49.869Z",
-      "status_tramitacao": "2026-11-06T13:36:38.431Z",
+      "status_tramitacao": "2026-12-15T13:42:31.298Z",
       "autores": "2026-11-06T13:37:38.773Z"
     },
-    "ultima_requisicao": "2026-12-13T20:03:18.722Z",
+    "ultima_requisicao": "2026-12-15T13:42:21.814Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
