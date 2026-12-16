@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-13T03:45:30.155Z",
-  "ultima_execucao": "2026-12-13T03:45:30.155Z",
+  "atualizado_em": "2026-12-16T21:09:00.841Z",
+  "ultima_execucao": "2026-12-16T21:09:00.841Z",
   "tribunal": "tce-pe",
   "modo": "incremental",
-  "interrompido_por_orcamento": false,
+  "interrompido_por_orcamento": true,
   "periodo": {
     "contas_governador": {
       "inicio": 2014,
@@ -14,13 +14,13 @@
       "fim": 2025
     }
   },
-  "exercicios_municipais_baixados_nesta_execucao": [
+  "exercicios_municipais_baixados_nesta_execucao": [],
+  "exercicios_municipais_pendentes": [
     2022,
     2023,
     2024,
     2025
   ],
-  "exercicios_municipais_pendentes": [],
   "exercicios_municipais_coletados": [
     2014,
     2015,
@@ -41,10 +41,10 @@
     "2025": "2026-12-12"
   },
   "contagens": {
-    "registros_governador": 10,
-    "exercicios_governador_com_parecer": 9,
-    "registros_municipais_nesta_execucao": 516,
-    "registros_municipais_descartados": 1,
+    "registros_governador": null,
+    "exercicios_governador_com_parecer": 0,
+    "registros_municipais_nesta_execucao": 0,
+    "registros_municipais_descartados": 0,
     "municipios": 184,
     "itens_municipais_por_resultado": {
       "Aprovação com ressalvas": 1455,
@@ -53,110 +53,19 @@
       "Aprovação": 6
     }
   },
-  "contas_governador": [
-    {
-      "exercicio": 2014,
-      "processo": "15100188-1",
-      "data_julgamento": "2016-07-27",
-      "conclusao": "Aprovação",
-      "relator": "TERESA DUERE",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2015,
-      "processo": "16100001-0",
-      "data_julgamento": "2017-07-19",
-      "conclusao": "Aprovação",
-      "relator": "RANILSON RAMOS",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2016,
-      "processo": "17100360-3",
-      "data_julgamento": "2018-04-25",
-      "conclusao": "Aprovação",
-      "relator": "VALDECIR PASCOAL",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2017,
-      "processo": "18100002-7",
-      "data_julgamento": "2019-12-16",
-      "conclusao": "Aprovação",
-      "relator": "DIRCEU RODOLFO DE MELO JÚNIOR",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2018,
-      "processo": "19100416-9",
-      "data_julgamento": "2022-02-09",
-      "conclusao": "Aprovação",
-      "relator": "CARLOS NEVES",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2019,
-      "processo": "20100524-4",
-      "data_julgamento": "2023-09-13",
-      "conclusao": "Aprovação",
-      "relator": "EDUARDO LYRA PORTO",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2020,
-      "processo": "21100644-0",
-      "data_julgamento": "2023-11-08",
-      "conclusao": "Aprovação",
-      "relator": "MARCOS LORETO",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2021,
-      "processo": "22100604-7",
-      "data_julgamento": "2024-12-04",
-      "conclusao": "Aprovação com ressalvas",
-      "relator": "DIRCEU RODOLFO DE MELO JÚNIOR",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2022,
-      "processo": "23100164-2",
-      "data_julgamento": "2025-06-04",
-      "conclusao": "Aprovação",
-      "relator": "RANILSON RAMOS",
-      "situacao": "Transitado em julgado"
-    },
-    {
-      "exercicio": 2023,
-      "mantido": true
-    },
-    {
-      "exercicio": 2024,
-      "mantido": true
-    },
-    {
-      "exercicio": 2025,
-      "mantido": true
-    }
-  ],
+  "contas_governador": [],
   "fontes": [
     {
       "titulo": "API de Dados Abertos do TCE-PE — catálogo de entidades",
       "url": "https://sistemas.tcepe.tc.br/DadosAbertos/Exemplo!listar",
       "orgao": "Tribunal de Contas do Estado de Pernambuco (TCE-PE)",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-16"
     },
     {
       "titulo": "API de Dados Abertos do TCE-PE — entidade \"Resultados\" (documentação)",
       "url": "https://sistemas.tcepe.tc.br/DadosAbertos/Exemplo!detalhar?dadosAbertos.id=42",
       "orgao": "Tribunal de Contas do Estado de Pernambuco (TCE-PE)",
-      "acessado_em": "2026-12-13"
-    },
-    {
-      "titulo": "API de Dados Abertos do TCE-PE — contas de governo do Estado (consulta usada)",
-      "url": "https://sistemas.tcepe.tc.br/DadosAbertos/Resultados!json?Tipo=Governo&EsferaUJPrincipalProcesso=E",
-      "orgao": "Tribunal de Contas do Estado de Pernambuco (TCE-PE)",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots_e_restricoes": [
@@ -172,13 +81,17 @@
     "Julgamento político das contas (Alepe e Câmaras Municipais) ainda não coletado."
   ],
   "api_indisponivel": false,
-  "erros": [],
+  "erros": [
+    "Resultados (Governador): The operation was aborted due to timeout"
+  ],
   "estatisticas_http": {
-    "requisicoes": 6,
-    "retentativas": 0,
-    "bytes": 419180,
-    "falhas": []
+    "requisicoes": 5,
+    "retentativas": 3,
+    "bytes": 495,
+    "falhas": [
+      "https://sistemas.tcepe.tc.br/DadosAbertos/Resultados!json?Tipo=Governo&EsferaUJPrincipalProcesso=E: The operation was aborted due to timeout"
+    ]
   },
-  "duracao_s": 11,
+  "duracao_s": 900,
   "ultima_coleta_completa": "2026-11-05"
 }
