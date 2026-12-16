@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-14T07:17:45.582Z",
-  "ultima_execucao": "2026-12-14T07:17:22.174Z",
+  "atualizado_em": "2026-12-16T01:32:36.439Z",
+  "ultima_execucao": "2026-12-16T01:21:13.598Z",
   "uf": "MA",
   "casa": "cm-afonso-cunha",
   "orgao": "Câmara Municipal de Afonso Cunha",
   "host": "sapl.afonsocunha.ma.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-14"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Afonso Cunha (API REST pública)",
       "url": "https://sapl.afonsocunha.ma.leg.br/api/",
       "orgao": "Câmara Municipal de Afonso Cunha",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.afonsocunha.ma.leg.br": null
+    "sapl.afonsocunha.ma.leg.br": {
+      "lido_em": "2026-12-16T01:21:13.598Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -195,7 +202,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-11T08:55:52.392Z",
-      "tipos_resultado": "2026-11-17T01:28:16.434Z",
+      "tipos_resultado": "2026-12-16T01:32:36.439Z",
       "tipos_materia": "2026-11-18T14:30:31.426Z",
       "mandatos": "2026-11-20T00:16:15.572Z",
       "tipos_norma": "2026-11-21T13:53:22.990Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-01T08:10:32.014Z",
       "autores": "2026-12-08T06:20:20.886Z"
     },
-    "ultima_requisicao": "2026-12-14T07:17:22.174Z",
+    "ultima_requisicao": "2026-12-16T01:32:30.524Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

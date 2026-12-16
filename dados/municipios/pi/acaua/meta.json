@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-14T07:17:46.308Z",
-  "ultima_execucao": "2026-12-14T07:17:22.109Z",
+  "atualizado_em": "2026-12-16T01:31:36.049Z",
+  "ultima_execucao": "2026-12-16T01:21:13.548Z",
   "uf": "PI",
   "casa": "cm-acaua",
   "orgao": "Câmara Municipal de Acauã",
   "host": "sapl.acaua.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-14"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Acauã (API REST pública)",
       "url": "https://sapl.acaua.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Acauã",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.acaua.pi.leg.br": null
+    "sapl.acaua.pi.leg.br": {
+      "lido_em": "2026-12-16T01:21:13.548Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -186,7 +193,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-11T08:54:49.583Z",
-      "tipos_resultado": "2026-11-17T01:19:06.724Z",
+      "tipos_resultado": "2026-12-16T01:31:36.049Z",
       "tipos_materia": "2026-11-18T14:21:20.482Z",
       "mandatos": "2026-11-20T00:07:07.416Z",
       "tipos_norma": "2026-11-21T13:44:15.327Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-01T08:09:32.217Z",
       "autores": "2026-12-08T06:19:20.707Z"
     },
-    "ultima_requisicao": "2026-12-14T07:17:22.109Z",
+    "ultima_requisicao": "2026-12-16T01:31:29.523Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

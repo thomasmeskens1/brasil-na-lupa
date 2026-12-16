@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-14T07:17:46.768Z",
-  "ultima_execucao": "2026-12-14T07:17:22.038Z",
+  "atualizado_em": "2026-12-16T01:31:33.873Z",
+  "ultima_execucao": "2026-12-16T01:21:13.492Z",
   "uf": "PI",
   "casa": "cm-sao-joao-da-fronteira",
   "orgao": "Câmara Municipal de São João da Fronteira",
   "host": "sapl.saojoaodafronteira.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-14"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São João da Fronteira (API REST pública)",
       "url": "https://sapl.saojoaodafronteira.pi.leg.br/api/",
       "orgao": "Câmara Municipal de São João da Fronteira",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.saojoaodafronteira.pi.leg.br": null
+    "sapl.saojoaodafronteira.pi.leg.br": {
+      "lido_em": "2026-12-16T01:21:13.492Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -187,7 +194,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-09T19:25:36.279Z",
       "tipos_resultado": "2026-12-11T08:54:47.170Z",
-      "tipos_materia": "2026-11-18T14:21:18.491Z",
+      "tipos_materia": "2026-12-16T01:31:33.872Z",
       "mandatos": "2026-11-20T00:07:06.379Z",
       "tipos_norma": "2026-11-21T13:44:13.532Z",
       "tipos_sessao": "2026-11-23T16:17:40.982Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-01T08:09:30.425Z",
       "autores": "2026-12-08T06:19:17.286Z"
     },
-    "ultima_requisicao": "2026-12-14T07:17:22.038Z",
+    "ultima_requisicao": "2026-12-16T01:31:29.519Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

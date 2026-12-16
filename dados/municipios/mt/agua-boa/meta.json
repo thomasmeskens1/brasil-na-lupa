@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-14T07:17:45.158Z",
-  "ultima_execucao": "2026-12-14T07:17:22.246Z",
+  "atualizado_em": "2026-12-16T01:32:36.844Z",
+  "ultima_execucao": "2026-12-16T01:21:13.653Z",
   "uf": "MT",
   "casa": "cm-agua-boa",
   "orgao": "Câmara Municipal de Água Boa",
   "host": "sapl.aguaboa.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-14"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Água Boa (API REST pública)",
       "url": "https://sapl.aguaboa.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Água Boa",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.aguaboa.mt.leg.br": null
+    "sapl.aguaboa.mt.leg.br": {
+      "lido_em": "2026-12-16T01:21:13.653Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,7 +82,7 @@
     "parlamentares": 17,
     "parlamentares_em_exercicio": 11,
     "proposicoes": 1513,
-    "normas": 512,
+    "normas": 519,
     "sessoes": 205,
     "itens_pauta": 1807,
     "votacoes": 722,
@@ -168,33 +175,33 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 3724,
+            "hi": 3731,
             "lo": 3214,
-            "n": 500,
+            "n": 507,
             "lo_data": "2024-07-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3665
+        "total_fonte": 3672
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 4999,
+            "hi": 5099,
             "lo": 3518,
-            "n": 1459,
+            "n": 1557,
             "lo_data": "2024-09-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4707
+        "total_fonte": 4805
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-08T06:23:19.051Z",
-      "tipos_resultado": "2026-11-15T13:09:01.594Z",
+      "tipos_resultado": "2026-12-16T01:32:36.843Z",
       "tipos_materia": "2026-11-17T01:28:18.591Z",
       "mandatos": "2026-11-18T14:30:31.861Z",
       "tipos_norma": "2026-11-20T00:16:16.540Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-29T14:34:28.555Z",
       "autores": "2026-12-01T08:10:32.866Z"
     },
-    "ultima_requisicao": "2026-12-14T07:17:22.246Z",
+    "ultima_requisicao": "2026-12-16T01:32:30.525Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

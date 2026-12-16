@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-14T07:17:51.814Z",
-  "ultima_execucao": "2026-12-14T07:17:21.426Z",
+  "atualizado_em": "2026-12-16T01:31:31.477Z",
+  "ultima_execucao": "2026-12-16T01:21:13.013Z",
   "uf": "SP",
   "casa": "cm-santo-antonio-da-alegria",
   "orgao": "Câmara Municipal de Santo Antônio da Alegria",
   "host": "sapl.santoantoniodaalegria.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-14"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santo Antônio da Alegria (API REST pública)",
       "url": "https://sapl.santoantoniodaalegria.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Santo Antônio da Alegria",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.santoantoniodaalegria.sp.leg.br": null
+    "sapl.santoantoniodaalegria.sp.leg.br": {
+      "lido_em": "2026-12-16T01:21:13.013Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,7 +83,7 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 388,
     "normas": 1,
-    "sessoes": 170,
+    "sessoes": 172,
     "itens_pauta": 6,
     "votacoes": 3,
     "votacoes_por_situacao_dos_votos": {
@@ -141,15 +148,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 175,
+            "hi": 177,
             "lo": 1,
-            "n": 170,
+            "n": 172,
             "lo_data": "2020-12-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 170
+        "total_fonte": 172
       },
       "materialegislativa": {
         "faixas": [
@@ -188,7 +195,7 @@
       "legislaturas": "2026-12-08T06:19:14.840Z",
       "tipos_resultado": "2026-12-09T19:25:33.257Z",
       "tipos_materia": "2026-12-11T08:54:45.183Z",
-      "mandatos": "2026-11-25T01:51:13.044Z",
+      "mandatos": "2026-12-16T01:31:31.477Z",
       "tipos_norma": "2026-11-26T15:37:30.838Z",
       "tipos_sessao": "2026-11-28T00:55:59.019Z",
       "partidos": "2026-11-29T14:33:22.015Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-05T00:28:25.743Z",
       "autores": "2026-12-06T15:00:16.942Z"
     },
-    "ultima_requisicao": "2026-12-14T07:17:21.426Z",
+    "ultima_requisicao": "2026-12-16T01:31:29.514Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

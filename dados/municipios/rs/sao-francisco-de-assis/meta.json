@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-14T07:17:49.626Z",
-  "ultima_execucao": "2026-12-14T07:17:21.670Z",
+  "atualizado_em": "2026-12-16T01:32:33.033Z",
+  "ultima_execucao": "2026-12-16T01:21:13.201Z",
   "uf": "RS",
   "casa": "cm-sao-francisco-de-assis",
   "orgao": "Câmara Municipal de São Francisco de Assis",
   "host": "sapl.saofranciscodeassis.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-14"
+    "fim": "2026-12-15"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Francisco de Assis (API REST pública)",
       "url": "https://sapl.saofranciscodeassis.rs.leg.br/api/",
       "orgao": "Câmara Municipal de São Francisco de Assis",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-15"
     }
   ],
   "robots": {
-    "sapl.saofranciscodeassis.rs.leg.br": null
+    "sapl.saofranciscodeassis.rs.leg.br": {
+      "lido_em": "2026-12-16T01:21:13.201Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T22:02:48.728Z",
+      "legislaturas": "2026-12-16T01:32:33.033Z",
       "tipos_resultado": "2026-11-20T00:12:11.621Z",
       "tipos_materia": "2026-11-21T13:45:12.126Z",
       "mandatos": "2026-11-23T16:18:39.903Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-09T19:26:38.644Z",
       "autores": "2026-12-11T08:55:51.095Z"
     },
-    "ultima_requisicao": "2026-12-14T07:17:21.670Z",
+    "ultima_requisicao": "2026-12-16T01:32:30.519Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
