@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-15T13:33:29.879Z",
-  "ultima_execucao": "2026-12-15T13:33:10.864Z",
+  "atualizado_em": "2026-12-16T16:17:32.401Z",
+  "ultima_execucao": "2026-12-16T16:06:09.609Z",
   "uf": "RJ",
   "casa": "cm-paty-do-alferes",
   "orgao": "Câmara Municipal de Paty do Alferes",
   "host": "sapl.patydoalferes.rj.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Paty do Alferes (API REST pública)",
       "url": "https://sapl.patydoalferes.rj.leg.br/api/",
       "orgao": "Câmara Municipal de Paty do Alferes",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.patydoalferes.rj.leg.br": null
+    "sapl.patydoalferes.rj.leg.br": {
+      "lido_em": "2026-12-16T16:06:09.609Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -204,10 +211,10 @@
       "partidos": "2026-12-08T06:20:10.440Z",
       "filiacoes": "2026-12-09T19:26:32.575Z",
       "parlamentares": "2026-12-11T08:55:43.121Z",
-      "status_tramitacao": "2026-11-06T23:03:24.843Z",
+      "status_tramitacao": "2026-12-16T16:17:32.401Z",
       "autores": "2026-11-06T23:04:26.516Z"
     },
-    "ultima_requisicao": "2026-12-15T13:33:10.864Z",
+    "ultima_requisicao": "2026-12-16T16:17:24.925Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

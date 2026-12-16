@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-15T13:33:23.658Z",
-  "ultima_execucao": "2026-12-15T13:33:10.240Z",
+  "atualizado_em": "2026-12-16T16:29:36.239Z",
+  "ultima_execucao": "2026-12-16T16:06:08.754Z",
   "uf": "MG",
   "casa": "cm-para-de-minas",
   "orgao": "Câmara Municipal de Pará de Minas",
   "host": "sapl.parademinas.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pará de Minas (API REST pública)",
       "url": "https://sapl.parademinas.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Pará de Minas",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.parademinas.mg.leg.br": null
+    "sapl.parademinas.mg.leg.br": {
+      "lido_em": "2026-12-16T16:06:08.754Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 24,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,45 +81,45 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 4855,
+    "proposicoes": 4869,
     "normas": 208,
     "sessoes": 203,
     "itens_pauta": 1215,
-    "votacoes": 1134,
+    "votacoes": 1162,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 64,
       "inexistentes-na-fonte": 91,
-      "coletados": 979
+      "coletados": 1007
     },
-    "votos_individuais": 14617
+    "votos_individuais": 15063
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 2724,
+            "hi": 2752,
             "lo": 1587,
-            "n": 1134,
+            "n": 1162,
             "lo_data": "2024-09-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2617
+        "total_fonte": 2645
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 41066,
+            "hi": 41512,
             "lo": 26387,
-            "n": 14617,
+            "n": 15063,
             "lo_data": "2024-12-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 39398
+        "total_fonte": 39844
       },
       "ordemdia": {
         "faixas": [
@@ -125,7 +132,7 @@
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3235
+        "total_fonte": 3233
       },
       "expedientemateria": {
         "faixas": [
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 25399,
+            "hi": 25405,
             "lo": 20488,
-            "n": 4806,
+            "n": 4812,
             "lo_data": "2024-11-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 24780
+        "total_fonte": 24786
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 16604,
+            "hi": 16621,
             "lo": 13404,
-            "n": 3189,
+            "n": 3206,
             "lo_data": "2024-11-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 16430
+        "total_fonte": 16447
       }
     },
     "tabelas_em": {
@@ -201,12 +208,12 @@
       "tipos_norma": "2026-12-06T15:11:19.669Z",
       "tipos_sessao": "2026-12-08T06:28:13.725Z",
       "partidos": "2026-12-09T19:34:38.153Z",
-      "filiacoes": "2026-11-06T23:01:19.952Z",
+      "filiacoes": "2026-12-16T16:29:36.239Z",
       "parlamentares": "2026-11-06T23:02:21.705Z",
       "status_tramitacao": "2026-11-06T23:03:21.624Z",
       "autores": "2026-11-06T23:05:24.276Z"
     },
-    "ultima_requisicao": "2026-12-15T13:33:10.240Z",
+    "ultima_requisicao": "2026-12-16T16:29:35.146Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

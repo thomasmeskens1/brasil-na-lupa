@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-15T13:33:24.105Z",
-  "ultima_execucao": "2026-12-15T13:33:10.376Z",
+  "atualizado_em": "2026-12-16T17:05:11.874Z",
+  "ultima_execucao": "2026-12-16T16:06:08.960Z",
   "uf": "PA",
   "casa": "cm-parauapebas",
   "orgao": "Câmara Municipal de Parauapébas",
   "host": "sapl.parauapebas.pa.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Parauapébas (API REST pública)",
       "url": "https://sapl.parauapebas.pa.leg.br/api/",
       "orgao": "Câmara Municipal de Parauapébas",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.parauapebas.pa.leg.br": null
+    "sapl.parauapebas.pa.leg.br": {
+      "lido_em": "2026-12-16T16:06:08.960Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 59,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -57,7 +64,7 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2025-11-10",
+      "desde": "2025-09-10",
       "concluida": false
     }
   },
@@ -74,122 +81,122 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 5047,
-    "normas": 836,
-    "sessoes": 303,
-    "itens_pauta": 3930,
-    "votacoes": 3395,
+    "proposicoes": 5110,
+    "normas": 860,
+    "sessoes": 304,
+    "itens_pauta": 3967,
+    "votacoes": 3430,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 2399,
-      "coletados": 996
+      "inexistentes-na-fonte": 2429,
+      "coletados": 1001
     },
-    "votos_individuais": 14493
+    "votos_individuais": 14568
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 9034,
+            "hi": 9069,
             "lo": 5448,
-            "n": 3394,
+            "n": 3429,
             "lo_data": "2024-10-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8458
+        "total_fonte": 8493
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 41296,
+            "hi": 41371,
             "lo": 25698,
-            "n": 14493,
+            "n": 14568,
             "lo_data": "2024-12-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 37392
+        "total_fonte": 37467
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 3237,
+            "hi": 3244,
             "lo": 2074,
-            "n": 1046,
+            "n": 1053,
             "lo_data": "2024-06-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2807
+        "total_fonte": 2814
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 7800,
+            "hi": 7832,
             "lo": 4734,
-            "n": 2884,
+            "n": 2914,
             "lo_data": "2024-09-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 7131
+        "total_fonte": 7161
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 654,
+            "hi": 655,
             "lo": 322,
-            "n": 303,
+            "n": 304,
             "lo_data": "2021-09-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 603
+        "total_fonte": 604
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 13559,
+            "hi": 13614,
             "lo": 8488,
-            "n": 5007,
+            "n": 5062,
             "lo_data": "2024-12-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13238
+        "total_fonte": 13293
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 5059,
+            "hi": 5060,
             "lo": 4299,
-            "n": 741,
+            "n": 742,
             "lo_data": "1992-08-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4978
+        "total_fonte": 4979
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 86249,
-            "lo": 66743,
-            "n": 18810,
-            "lo_data": "2025-11-10"
+            "hi": 86987,
+            "lo": 63677,
+            "n": 22310,
+            "lo_data": "2025-09-10"
           }
         ],
         "concluido": false,
         "tamanho_pagina": 100,
-        "total_fonte": 79673
+        "total_fonte": 80380
       }
     },
     "tabelas_em": {
@@ -201,11 +208,11 @@
       "tipos_sessao": "2026-12-06T15:09:18.455Z",
       "partidos": "2026-12-08T06:29:14.464Z",
       "filiacoes": "2026-12-09T19:35:38.885Z",
-      "parlamentares": "2026-11-06T23:02:23.296Z",
+      "parlamentares": "2026-12-16T16:32:39.558Z",
       "status_tramitacao": "2026-11-06T23:03:22.862Z",
       "autores": "2026-11-06T23:04:24.067Z"
     },
-    "ultima_requisicao": "2026-12-15T13:33:10.376Z",
+    "ultima_requisicao": "2026-12-16T17:05:10.438Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

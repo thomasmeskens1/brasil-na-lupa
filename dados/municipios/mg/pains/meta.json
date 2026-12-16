@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-15T13:33:25.597Z",
-  "ultima_execucao": "2026-12-15T13:33:10.116Z",
+  "atualizado_em": "2026-12-16T16:15:35.361Z",
+  "ultima_execucao": "2026-12-16T16:06:08.562Z",
   "uf": "MG",
   "casa": "cm-pains",
   "orgao": "Câmara Municipal de Pains",
   "host": "sapl.pains.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pains (API REST pública)",
       "url": "https://sapl.pains.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Pains",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.pains.mg.leg.br": null
+    "sapl.pains.mg.leg.br": {
+      "lido_em": "2026-12-16T16:06:08.562Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 508,
+    "proposicoes": 509,
     "normas": 0,
     "sessoes": 233,
     "itens_pauta": 80,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5046,
+            "hi": 5047,
             "lo": 4565,
-            "n": 481,
+            "n": 482,
             "lo_data": "2023-09-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4982
+        "total_fonte": 4983
       },
       "normajuridica": {
         "faixas": [],
@@ -193,12 +200,12 @@
       "tipos_norma": "2026-12-06T14:59:07.630Z",
       "tipos_sessao": "2026-12-08T06:18:06.248Z",
       "partidos": "2026-12-09T03:26:00.941Z",
-      "filiacoes": "2026-11-06T23:01:19.647Z",
+      "filiacoes": "2026-12-16T16:15:35.361Z",
       "parlamentares": "2026-11-06T23:03:21.463Z",
       "status_tramitacao": "2026-11-06T23:04:23.245Z",
       "autores": "2026-11-06T23:06:25.234Z"
     },
-    "ultima_requisicao": "2026-12-15T13:33:10.116Z",
+    "ultima_requisicao": "2026-12-16T16:15:20.709Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-15T13:33:23.572Z",
-  "ultima_execucao": "2026-12-15T13:33:10.254Z",
+  "atualizado_em": "2026-12-16T16:25:35.913Z",
+  "ultima_execucao": "2026-12-16T16:06:08.772Z",
   "uf": "RS",
   "casa": "cm-paraiso-do-sul",
   "orgao": "Câmara Municipal de Paraíso do Sul",
   "host": "sapl.paraisodosul.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Paraíso do Sul (API REST pública)",
       "url": "https://sapl.paraisodosul.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Paraíso do Sul",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.paraisodosul.rs.leg.br": null
+    "sapl.paraisodosul.rs.leg.br": {
+      "lido_em": "2026-12-16T16:06:08.772Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,13 +81,14 @@
   "contagens": {
     "parlamentares": 14,
     "parlamentares_em_exercicio": 14,
-    "proposicoes": 609,
+    "proposicoes": 613,
     "normas": 198,
-    "sessoes": 203,
-    "itens_pauta": 715,
+    "sessoes": 204,
+    "itens_pauta": 728,
     "votacoes": 102,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 102
+      "em-coleta": 94,
+      "inexistentes-na-fonte": 8
     },
     "votos_individuais": 17
   },
@@ -115,54 +123,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1478,
+            "hi": 1479,
             "lo": 1173,
-            "n": 299,
+            "n": 300,
             "lo_data": "2023-01-23"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1458
+        "total_fonte": 1459
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1518,
+            "hi": 1522,
             "lo": 1078,
-            "n": 416,
+            "n": 420,
             "lo_data": "2019-05-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1469
+        "total_fonte": 1473
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 728,
+            "hi": 729,
             "lo": 513,
-            "n": 203,
+            "n": 204,
             "lo_data": "2022-10-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 696
+        "total_fonte": 697
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2605,
+            "hi": 2609,
             "lo": 2092,
-            "n": 513,
+            "n": 517,
             "lo_data": "2024-01-23"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2596
+        "total_fonte": 2600
       },
       "normajuridica": {
         "faixas": [
@@ -199,12 +207,12 @@
       "tipos_norma": "2026-12-06T15:09:17.245Z",
       "tipos_sessao": "2026-12-08T06:28:13.319Z",
       "partidos": "2026-12-09T19:34:38.611Z",
-      "filiacoes": "2026-11-06T23:01:20.309Z",
+      "filiacoes": "2026-12-16T16:25:35.913Z",
       "parlamentares": "2026-11-06T23:02:21.697Z",
       "status_tramitacao": "2026-11-06T23:03:22.239Z",
       "autores": "2026-11-06T23:04:23.921Z"
     },
-    "ultima_requisicao": "2026-12-15T13:33:10.254Z",
+    "ultima_requisicao": "2026-12-16T16:25:31.111Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
