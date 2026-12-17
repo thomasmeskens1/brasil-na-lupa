@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-16T07:01:39.798Z",
-  "ultima_execucao": "2026-12-16T07:01:39.798Z",
+  "atualizado_em": "2026-12-17T19:11:41.952Z",
+  "ultima_execucao": "2026-12-17T19:11:41.952Z",
   "uf": "MG",
   "casa": "almg",
   "periodo": {
@@ -15,9 +15,9 @@
     "proposicoes": {
       "PL-2026": {
         "total_fonte": 1241,
-        "atualizadas_nesta_execucao": 623,
+        "atualizadas_nesta_execucao": 619,
         "no_indice": 1241,
-        "consultas": 251
+        "consultas": 188
       },
       "PLC-2026": {
         "total_fonte": 30,
@@ -75,7 +75,7 @@
       }
     },
     "plenario_nesta_execucao": {
-      "edicoes_lidas": 0,
+      "edicoes_lidas": 3,
       "votacoes_publicadas": 0,
       "votacoes_recusadas": 0,
       "edicoes_pendentes": 0
@@ -107,9 +107,9 @@
         "com_projeto_origem": 381
       },
       "2026": {
-        "total": 610,
+        "total": 611,
         "por_tipo": {
-          "Decreto": 170,
+          "Decreto": 171,
           "Emenda à Constituição": 1,
           "Lei": 436,
           "Lei Complementar": 3
@@ -117,7 +117,7 @@
         "com_projeto_origem": 266
       }
     },
-    "requisicoes": 2,
+    "requisicoes": 1012,
     "retentativas": 0
   },
   "cursor": {
@@ -6479,6 +6479,33 @@
         "sha256": "91b923844f27c1854c774fd7e8750433f59af0d188da9959b82821ff8d01a670",
         "lido_em": "2026-12-15",
         "versao_parser": 3
+      },
+      "2696653": {
+        "data": "2026-12-02",
+        "atas_plenario": 0,
+        "publicadas": 0,
+        "recusadas": 0,
+        "sha256": "59ff6218e8f05c219ff38791685e6e8bc0cc80fa08e31b69c24c22ffcc007421",
+        "lido_em": "2026-12-17",
+        "versao_parser": 3
+      },
+      "2697662": {
+        "data": "2026-12-16",
+        "atas_plenario": 1,
+        "publicadas": 0,
+        "recusadas": 0,
+        "sha256": "eb7c0c96e213f586dd1fe5e322cfcaa6bf86e4ca77d729e1a8b4fb888d6a837c",
+        "lido_em": "2026-12-17",
+        "versao_parser": 3
+      },
+      "2699155": {
+        "data": "2026-12-17",
+        "atas_plenario": 0,
+        "publicadas": 0,
+        "recusadas": 0,
+        "sha256": "b5becc5728bce0e6995025b8e31690c45bf59cdc50e0cb8e252966ef854c0f73",
+        "lido_em": "2026-12-17",
+        "versao_parser": 3
       }
     },
     "edicoes_pendentes": 0,
@@ -7498,17 +7525,17 @@
   "robots": {
     "https://dadosabertos.almg.gov.br": {
       "url": "https://dadosabertos.almg.gov.br/robots.txt",
-      "status": 0,
-      "situacao": "inacessível (HTTP falha de rede): tratado como bloqueio total (RFC 9309)",
+      "status": 200,
+      "situacao": "lido",
       "crawl_delay": null,
-      "regras": 1
+      "regras": 4
     },
     "https://mediaserver.almg.gov.br": {
       "url": "https://mediaserver.almg.gov.br/robots.txt",
-      "status": 0,
-      "situacao": "inacessível (HTTP falha de rede): tratado como bloqueio total (RFC 9309)",
+      "status": 200,
+      "situacao": "lido",
       "crawl_delay": null,
-      "regras": 1
+      "regras": 2
     }
   },
   "fontes": [
@@ -7516,19 +7543,19 @@
       "titulo": "API de dados abertos da ALMG (especificação OpenAPI)",
       "url": "https://dadosabertos.almg.gov.br/api/ajuda/swagger/endpoints/lastest",
       "orgao": "Assembleia Legislativa do Estado de Minas Gerais (ALMG)",
-      "acessado_em": "2026-12-16"
+      "acessado_em": "2026-12-17"
     },
     {
       "titulo": "Diário do Legislativo — pesquisa de edições",
       "url": "https://dadosabertos.almg.gov.br/api/v2/diario_legislativo/pesquisa",
       "orgao": "Assembleia Legislativa do Estado de Minas Gerais (ALMG)",
-      "acessado_em": "2026-12-16"
+      "acessado_em": "2026-12-17"
     },
     {
       "titulo": "Legislação Mineira",
       "url": "https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada",
       "orgao": "Assembleia Legislativa do Estado de Minas Gerais (ALMG)",
-      "acessado_em": "2026-12-16"
+      "acessado_em": "2026-12-17"
     }
   ],
   "observacoes": [
@@ -7538,7 +7565,6 @@
     "O sentido de \"sim\" e \"não\" é reproduzido como na ata; em vetos, a frase oficial que explica o registro (\"… registrarão “sim” e os que desejarem rejeitá-lo registrarão “não”\") fica em descricao_abertura quando consta da ata.",
     "Votos de comissões: a API prevê votos por deputado (tipoVoto), mas nos testes (PL 4.172/2025, VET 36/2026, PEC 45/2017) as reuniões vieram sem esse campo; só se publica quando a API traz o voto individual.",
     "Normas: ligação norma ↔ proposição apenas pelo registro literal da tramitação (\"Transformado em Lei nº …\").",
-    "Ementas e autores: nomes de particulares substituídos por \"[nome de particular omitido]\" por regra conservadora (diretriz 12). Sem CPF, RG, e-mail ou telefone.",
-    "Falhas nesta execução: parlamentares: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/deputados/em_exercicio?formato=json | proposições PL 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PL&ano=2026&formato=json | proposições PLC 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PLC&ano=2026&formato=json | proposições PEC 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PEC&ano=2026&formato=json | proposições PRE 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PRE&ano=2026&formato=json | proposições VET 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=VET&ano=2026&formato=json | proposições PL 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PL&ano=2025&formato=json | proposições PLC 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PLC&ano=2025&formato=json | proposições PEC 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PEC&ano=2025&formato=json | proposições PRE 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=PRE&ano=2025&formato=json | proposições VET 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada?tipo=VET&ano=2025&formato=json | reuniões de Plenário: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/plenario/reunioes/pesquisa?ini=20250101&fim=20250131&formato=json | edições do Diário: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/diario_legislativo/pesquisa?ini=20250101&fim=20250110&expressao=Registraram&formato=json | normas LEI 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=LEI&ano=2026&resumido=true&formato=json | normas LCP 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=LCP&ano=2026&resumido=true&formato=json | normas EMC 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=EMC&ano=2026&resumido=true&formato=json | normas DEC 2026: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=DEC&ano=2026&resumido=true&formato=json | normas LEI 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=LEI&ano=2025&resumido=true&formato=json | normas LCP 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=LCP&ano=2025&resumido=true&formato=json | normas EMC 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=EMC&ano=2025&resumido=true&formato=json | normas DEC 2025: bloqueado pelo robots.txt (/): https://dadosabertos.almg.gov.br/api/v2/legislacao/mineira/pesquisa/direcionada?tipo=DEC&ano=2025&resumido=true&formato=json"
+    "Ementas e autores: nomes de particulares substituídos por \"[nome de particular omitido]\" por regra conservadora (diretriz 12). Sem CPF, RG, e-mail ou telefone."
   ]
 }
