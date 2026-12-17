@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:35.907Z",
-  "ultima_execucao": "2026-12-16T01:21:14.815Z",
+  "atualizado_em": "2026-12-16T23:50:55.559Z",
+  "ultima_execucao": "2026-12-16T23:39:26.903Z",
   "uf": "PI",
   "casa": "cm-angical-do-piaui",
   "orgao": "Câmara Municipal de Angical do Piauí",
   "host": "sapl.angicaldopiaui.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Angical do Piauí (API REST pública)",
       "url": "https://sapl.angicaldopiaui.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Angical do Piauí",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.angicaldopiaui.pi.leg.br": null
+    "sapl.angicaldopiaui.pi.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.903Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,57 +81,57 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 286,
+    "proposicoes": 288,
     "normas": 78,
     "sessoes": 207,
-    "itens_pauta": 399,
-    "votacoes": 277,
+    "itens_pauta": 400,
+    "votacoes": 278,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 143,
-      "coletados": 134
+      "coletados": 135
     },
-    "votos_individuais": 1050
+    "votos_individuais": 1059
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 286,
+            "hi": 287,
             "lo": 1,
-            "n": 277,
+            "n": 278,
             "lo_data": "2023-04-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 277
+        "total_fonte": 278
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 2251,
+            "hi": 2260,
             "lo": 1193,
-            "n": 1050,
+            "n": 1059,
             "lo_data": "2024-10-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2177
+        "total_fonte": 2186
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 367,
+            "hi": 368,
             "lo": 41,
-            "n": 301,
+            "n": 302,
             "lo_data": "2022-08-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 336
+        "total_fonte": 337
       },
       "expedientemateria": {
         "faixas": [
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 341,
+            "hi": 343,
             "lo": 132,
-            "n": 203,
+            "n": 205,
             "lo_data": "2023-03-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 333
+        "total_fonte": 335
       },
       "normajuridica": {
         "faixas": [
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T13:09:04.805Z",
+      "legislaturas": "2026-12-16T23:50:55.559Z",
       "tipos_resultado": "2026-11-17T01:28:23.228Z",
       "tipos_materia": "2026-11-18T14:30:34.680Z",
       "mandatos": "2026-11-21T13:53:27.782Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-11T22:17:00.268Z",
       "autores": "2026-12-13T07:20:30.372Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.815Z",
+    "ultima_requisicao": "2026-12-16T23:50:42.984Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

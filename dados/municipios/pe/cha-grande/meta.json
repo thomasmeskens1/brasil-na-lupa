@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:32.673Z",
-  "ultima_execucao": "2026-12-16T01:21:14.516Z",
+  "atualizado_em": "2026-12-17T00:38:33.686Z",
+  "ultima_execucao": "2026-12-16T23:39:26.500Z",
   "uf": "PE",
   "casa": "cm-cha-grande",
   "orgao": "Câmara Municipal de Chã Grande",
   "host": "sapl.chagrande.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,49 +15,56 @@
       "titulo": "SAPL — Câmara Municipal de Chã Grande (API REST pública)",
       "url": "https://sapl.chagrande.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Chã Grande",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.chagrande.pe.leg.br": null
+    "sapl.chagrande.pe.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.500Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 59,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
-      "desde": "2025-02-10",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "votoparlamentar": {
-      "desde": "2025-02-17",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "ordemdia": {
-      "desde": "2025-02-17",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "expedientemateria": {
-      "desde": "2025-02-07",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "sessaoplenaria": {
-      "desde": "2024-08-07",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "materialegislativa": {
-      "desde": "2025-01-03",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "normajuridica": {
-      "desde": "2024-06-07",
-      "concluida": false
+      "desde": "0000-00-00",
+      "concluida": true
     },
     "tramitacao": {
-      "desde": "2026-11-19",
+      "desde": "2024-12-06",
       "concluida": false
     }
   },
@@ -74,16 +81,16 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 846,
-    "normas": 103,
-    "sessoes": 101,
-    "itens_pauta": 1378,
-    "votacoes": 800,
+    "proposicoes": 1012,
+    "normas": 198,
+    "sessoes": 106,
+    "itens_pauta": 1672,
+    "votacoes": 962,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 28,
-      "coletados": 772
+      "coletados": 857,
+      "inexistentes-na-fonte": 105
     },
-    "votos_individuais": 7189
+    "votos_individuais": 8051
   },
   "cursor": {
     "fluxos": {
@@ -91,12 +98,12 @@
         "faixas": [
           {
             "hi": 970,
-            "lo": 167,
-            "n": 800,
-            "lo_data": "2025-02-10"
+            "lo": 1,
+            "n": 962,
+            "lo_data": "2024-07-03"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 962
       },
@@ -104,12 +111,12 @@
         "faixas": [
           {
             "hi": 9210,
-            "lo": 1932,
-            "n": 7189,
-            "lo_data": "2025-02-17"
+            "lo": 1067,
+            "n": 8051,
+            "lo_data": "2024-12-02"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 9076
       },
@@ -117,12 +124,12 @@
         "faixas": [
           {
             "hi": 906,
-            "lo": 166,
-            "n": 704,
-            "lo_data": "2025-02-17"
+            "lo": 1,
+            "n": 857,
+            "lo_data": "2024-07-03"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 857
       },
@@ -130,12 +137,12 @@
         "faixas": [
           {
             "hi": 850,
-            "lo": 148,
-            "n": 672,
-            "lo_data": "2025-02-07"
+            "lo": 1,
+            "n": 813,
+            "lo_data": "2024-07-03"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 813
       },
@@ -143,12 +150,12 @@
         "faixas": [
           {
             "hi": 113,
-            "lo": 9,
-            "n": 101,
-            "lo_data": "2024-08-07"
+            "lo": 4,
+            "n": 106,
+            "lo_data": "2024-07-03"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 106
       },
@@ -156,12 +163,12 @@
         "faixas": [
           {
             "hi": 1503,
-            "lo": 607,
-            "n": 846,
-            "lo_data": "2025-01-03"
+            "lo": 435,
+            "n": 1012,
+            "lo_data": "2023-08-08"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 1441
       },
@@ -169,12 +176,12 @@
         "faixas": [
           {
             "hi": 213,
-            "lo": 111,
-            "n": 100,
-            "lo_data": "2024-06-07"
+            "lo": 13,
+            "n": 198,
+            "lo_data": "2023-12-04"
           }
         ],
-        "concluido": false,
+        "concluido": true,
         "tamanho_pagina": 100,
         "total_fonte": 210
       },
@@ -182,9 +189,9 @@
         "faixas": [
           {
             "hi": 2302,
-            "lo": 2115,
-            "n": 175,
-            "lo_data": "2026-11-19"
+            "lo": 337,
+            "n": 1848,
+            "lo_data": "2024-12-06"
           }
         ],
         "concluido": false,
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-12-06T23:55:30.877Z",
+      "legislaturas": "2026-12-16T23:58:59.244Z",
       "tipos_resultado": "2026-12-06T23:56:32.268Z",
       "tipos_materia": "2026-12-06T23:57:33.822Z",
       "mandatos": "2026-12-06T23:58:33.927Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-07T00:12:48.103Z",
       "autores": "2026-12-07T00:13:49.350Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.516Z",
+    "ultima_requisicao": "2026-12-17T00:38:31.883Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

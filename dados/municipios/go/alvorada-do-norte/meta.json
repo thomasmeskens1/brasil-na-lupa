@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:25.555Z",
-  "ultima_execucao": "2026-12-16T01:21:13.966Z",
+  "atualizado_em": "2026-12-16T23:50:49.527Z",
+  "ultima_execucao": "2026-12-16T23:39:25.812Z",
   "uf": "GO",
   "casa": "cm-alvorada-do-norte",
   "orgao": "Câmara Municipal de Alvorada do Norte",
   "host": "sapl.alvoradadonorte.go.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alvorada do Norte (API REST pública)",
       "url": "https://sapl.alvoradadonorte.go.leg.br/api/",
       "orgao": "Câmara Municipal de Alvorada do Norte",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.alvoradadonorte.go.leg.br": null
+    "sapl.alvoradadonorte.go.leg.br": {
+      "lido_em": "2026-12-16T23:39:25.812Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,7 +82,7 @@
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
     "proposicoes": 768,
-    "normas": 232,
+    "normas": 239,
     "sessoes": 205,
     "itens_pauta": 908,
     "votacoes": 512,
@@ -169,15 +176,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1001,
+            "hi": 1007,
             "lo": 798,
-            "n": 200,
+            "n": 206,
             "lo_data": "1982-11-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 995
+        "total_fonte": 1001
       },
       "tramitacao": {
         "faixas": [
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T23:08:11.025Z",
+      "legislaturas": "2026-12-16T23:50:49.527Z",
       "tipos_resultado": "2026-11-15T13:00:54.000Z",
       "tipos_materia": "2026-11-17T01:20:11.333Z",
       "mandatos": "2026-11-18T14:22:24.102Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-01T08:10:35.396Z",
       "autores": "2026-12-08T06:20:24.321Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:13.966Z",
+    "ultima_requisicao": "2026-12-16T23:50:42.971Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

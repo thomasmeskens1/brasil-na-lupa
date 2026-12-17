@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:36.167Z",
-  "ultima_execucao": "2026-12-16T01:21:14.719Z",
+  "atualizado_em": "2026-12-16T23:58:57.492Z",
+  "ultima_execucao": "2026-12-16T23:39:26.745Z",
   "uf": "AM",
   "casa": "cm-coari",
   "orgao": "Câmara Municipal de Coari",
   "host": "sapl.coari.am.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Coari (API REST pública)",
       "url": "https://sapl.coari.am.leg.br/api/",
       "orgao": "Câmara Municipal de Coari",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.coari.am.leg.br": null
+    "sapl.coari.am.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.745Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 320,
+    "proposicoes": 328,
     "normas": 101,
     "sessoes": 204,
     "itens_pauta": 592,
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-12-06T23:55:32.869Z",
+      "legislaturas": "2026-12-16T23:58:57.492Z",
       "tipos_resultado": "2026-12-06T23:56:33.877Z",
       "tipos_materia": "2026-12-06T23:57:35.361Z",
       "mandatos": "2026-12-06T23:58:35.725Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-07T00:12:49.967Z",
       "autores": "2026-12-07T00:13:51.516Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.719Z",
+    "ultima_requisicao": "2026-12-16T23:58:52.824Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

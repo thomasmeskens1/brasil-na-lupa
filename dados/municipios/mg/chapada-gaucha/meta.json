@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:32.852Z",
-  "ultima_execucao": "2026-12-16T01:21:14.532Z",
+  "atualizado_em": "2026-12-16T23:58:56.702Z",
+  "ultima_execucao": "2026-12-16T23:39:26.520Z",
   "uf": "MG",
   "casa": "cm-chapada-gaucha",
   "orgao": "Câmara Municipal de Chapada Gaúcha",
   "host": "sapl.chapadagaucha.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Chapada Gaúcha (API REST pública)",
       "url": "https://sapl.chapadagaucha.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Chapada Gaúcha",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.chapadagaucha.mg.leg.br": null
+    "sapl.chapadagaucha.mg.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.520Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,45 +81,45 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 589,
+    "proposicoes": 599,
     "normas": 347,
     "sessoes": 147,
     "itens_pauta": 437,
-    "votacoes": 394,
+    "votacoes": 395,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 7,
-      "coletados": 382,
+      "coletados": 383,
       "nao-se-aplica": 5
     },
-    "votos_individuais": 3312
+    "votos_individuais": 3321
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 424,
+            "hi": 425,
             "lo": 1,
-            "n": 394,
+            "n": 395,
             "lo_data": "2023-06-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 394
+        "total_fonte": 395
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 3616,
+            "hi": 3625,
             "lo": 58,
-            "n": 3312,
+            "n": 3321,
             "lo_data": "2023-06-29"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3369
+        "total_fonte": 3378
       },
       "ordemdia": {
         "faixas": [
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 851,
+            "hi": 853,
             "lo": 267,
-            "n": 576,
+            "n": 578,
             "lo_data": "2023-11-28"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 830
+        "total_fonte": 832
       },
       "normajuridica": {
         "faixas": [
@@ -182,19 +189,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 2572,
+            "hi": 2575,
             "lo": 1064,
-            "n": 1350,
+            "n": 1353,
             "lo_data": "2024-12-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2357
+        "total_fonte": 2360
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-12-06T23:55:31.296Z",
+      "legislaturas": "2026-12-16T23:58:56.701Z",
       "tipos_resultado": "2026-12-06T23:56:32.688Z",
       "tipos_materia": "2026-12-06T23:57:34.264Z",
       "mandatos": "2026-12-06T23:58:34.542Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-07T00:12:49.322Z",
       "autores": "2026-12-07T00:13:50.750Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.532Z",
+    "ultima_requisicao": "2026-12-16T23:58:52.823Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

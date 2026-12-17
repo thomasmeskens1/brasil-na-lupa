@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:28.791Z",
-  "ultima_execucao": "2026-12-16T01:21:14.101Z",
+  "atualizado_em": "2026-12-16T23:47:46.720Z",
+  "ultima_execucao": "2026-12-16T23:39:26.017Z",
   "uf": "PR",
   "casa": "cm-ampere",
   "orgao": "Câmara Municipal de Ampére",
   "host": "sapl.ampere.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ampére (API REST pública)",
       "url": "https://sapl.ampere.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Ampére",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.ampere.pr.leg.br": null
+    "sapl.ampere.pr.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.017Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 9,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,54 +83,54 @@
     "parlamentares_em_exercicio": 11,
     "proposicoes": 75,
     "normas": 0,
-    "sessoes": 37,
-    "itens_pauta": 229,
-    "votacoes": 118,
+    "sessoes": 38,
+    "itens_pauta": 230,
+    "votacoes": 119,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 118
+      "coletados": 119
     },
-    "votos_individuais": 1178
+    "votos_individuais": 1189
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 131,
+            "hi": 132,
             "lo": 4,
-            "n": 118,
+            "n": 119,
             "lo_data": "2026-03-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 118
+        "total_fonte": 119
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 1345,
+            "hi": 1356,
             "lo": 41,
-            "n": 1199,
+            "n": 1210,
             "lo_data": "2026-03-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1199
+        "total_fonte": 1210
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 213,
+            "hi": 214,
             "lo": 22,
-            "n": 188,
+            "n": 189,
             "lo_data": "2026-03-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 188
+        "total_fonte": 189
       },
       "expedientemateria": {
         "faixas": [
@@ -141,15 +148,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 48,
+            "hi": 49,
             "lo": 10,
-            "n": 37,
+            "n": 38,
             "lo_data": "2026-03-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 37
+        "total_fonte": 38
       },
       "materialegislativa": {
         "faixas": [
@@ -185,12 +192,12 @@
       "tipos_norma": "2026-11-23T16:15:46.379Z",
       "tipos_sessao": "2026-11-28T00:54:03.672Z",
       "partidos": "2026-12-08T17:18:13.613Z",
-      "filiacoes": "2026-11-05T17:11:00.847Z",
+      "filiacoes": "2026-12-16T23:47:46.720Z",
       "parlamentares": "2026-11-05T17:12:03.243Z",
       "status_tramitacao": "2026-11-05T17:13:02.732Z",
       "autores": "2026-11-05T17:14:03.883Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.101Z",
+    "ultima_requisicao": "2026-12-16T23:47:38.674Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

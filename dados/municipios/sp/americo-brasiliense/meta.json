@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:27.683Z",
-  "ultima_execucao": "2026-12-16T01:21:14.033Z",
+  "atualizado_em": "2026-12-16T23:57:55.669Z",
+  "ultima_execucao": "2026-12-16T23:39:25.918Z",
   "uf": "SP",
   "casa": "cm-americo-brasiliense",
   "orgao": "Câmara Municipal de Américo Brasiliense",
   "host": "sapl.americobrasiliense.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Américo Brasiliense (API REST pública)",
       "url": "https://sapl.americobrasiliense.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Américo Brasiliense",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.americobrasiliense.sp.leg.br": null
+    "sapl.americobrasiliense.sp.leg.br": {
+      "lido_em": "2026-12-16T23:39:25.918Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 19,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 2155,
+    "proposicoes": 2216,
     "normas": 399,
-    "sessoes": 142,
-    "itens_pauta": 505,
+    "sessoes": 145,
+    "itens_pauta": 511,
     "votacoes": 499,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 23,
@@ -117,15 +124,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 817,
+            "hi": 823,
             "lo": 291,
-            "n": 505,
+            "n": 511,
             "lo_data": "2023-11-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 774
+        "total_fonte": 780
       },
       "expedientemateria": {
         "faixas": [],
@@ -136,28 +143,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 155,
+            "hi": 158,
             "lo": 7,
-            "n": 142,
+            "n": 145,
             "lo_data": "2022-02-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 142
+        "total_fonte": 145
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3585,
+            "hi": 3638,
             "lo": 1502,
-            "n": 2067,
+            "n": 2120,
             "lo_data": "2024-08-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3549
+        "total_fonte": 3602
       },
       "normajuridica": {
         "faixas": [
@@ -175,15 +182,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 8807,
+            "hi": 8819,
             "lo": 4850,
-            "n": 3708,
+            "n": 3720,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8193
+        "total_fonte": 8205
       }
     },
     "tabelas_em": {
@@ -195,11 +202,11 @@
       "tipos_sessao": "2026-11-23T16:25:55.183Z",
       "partidos": "2026-11-28T01:04:13.118Z",
       "filiacoes": "2026-12-08T17:29:27.753Z",
-      "parlamentares": "2026-11-05T17:12:03.780Z",
+      "parlamentares": "2026-12-16T23:57:55.669Z",
       "status_tramitacao": "2026-11-05T17:13:03.512Z",
       "autores": "2026-11-05T17:14:04.269Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.033Z",
+    "ultima_requisicao": "2026-12-16T23:57:51.771Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

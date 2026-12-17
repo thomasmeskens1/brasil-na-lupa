@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:27.541Z",
-  "ultima_execucao": "2026-12-16T01:21:14.012Z",
+  "atualizado_em": "2026-12-16T23:59:00.244Z",
+  "ultima_execucao": "2026-12-16T23:39:25.883Z",
   "uf": "PA",
   "casa": "cm-peixe-boi",
   "orgao": "Câmara Municipal de Peixe-Boi",
   "host": "sapl.peixeboi.pa.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Peixe-Boi (API REST pública)",
       "url": "https://sapl.peixeboi.pa.leg.br/api/",
       "orgao": "Câmara Municipal de Peixe-Boi",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.peixeboi.pa.leg.br": null
+    "sapl.peixeboi.pa.leg.br": {
+      "lido_em": "2026-12-16T23:39:25.883Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 294,
+    "proposicoes": 302,
     "normas": 201,
     "sessoes": 198,
     "itens_pauta": 588,
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-12-08T17:11:00.712Z",
+      "legislaturas": "2026-12-16T23:59:00.244Z",
       "tipos_resultado": "2026-12-08T17:12:01.802Z",
       "tipos_materia": "2026-12-08T17:13:02.555Z",
       "mandatos": "2026-12-08T17:14:03.594Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-08T17:28:17.808Z",
       "autores": "2026-12-08T17:29:18.843Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.012Z",
+    "ultima_requisicao": "2026-12-16T23:58:52.819Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

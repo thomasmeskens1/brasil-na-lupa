@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:36.508Z",
-  "ultima_execucao": "2026-12-16T01:21:14.851Z",
+  "atualizado_em": "2026-12-16T23:48:57.677Z",
+  "ultima_execucao": "2026-12-16T23:39:26.961Z",
   "uf": "PB",
   "casa": "cm-aparecida",
   "orgao": "Câmara Municipal de Aparecida",
   "host": "sapl.aparecida.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Aparecida (API REST pública)",
       "url": "https://sapl.aparecida.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Aparecida",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.aparecida.pb.leg.br": null
+    "sapl.aparecida.pb.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.961Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -186,7 +193,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T12:58:59.880Z",
+      "legislaturas": "2026-12-16T23:48:57.677Z",
       "tipos_resultado": "2026-11-17T01:18:16.862Z",
       "tipos_materia": "2026-11-18T14:20:28.367Z",
       "mandatos": "2026-11-21T13:43:24.662Z",
@@ -198,7 +205,7 @@
       "status_tramitacao": "2026-12-11T22:15:01.227Z",
       "autores": "2026-12-13T07:18:30.396Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.851Z",
+    "ultima_requisicao": "2026-12-16T23:48:39.704Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

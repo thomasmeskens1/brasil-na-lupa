@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:37.654Z",
-  "ultima_execucao": "2026-12-16T01:21:14.972Z",
+  "atualizado_em": "2026-12-16T23:50:56.537Z",
+  "ultima_execucao": "2026-12-16T23:39:27.133Z",
   "uf": "MG",
   "casa": "cm-vargem-bonita",
   "orgao": "Câmara Municipal de Vargem Bonita",
   "host": "sapl.vargembonita.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Vargem Bonita (API REST pública)",
       "url": "https://sapl.vargembonita.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Vargem Bonita",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.vargembonita.mg.leg.br": null
+    "sapl.vargembonita.mg.leg.br": {
+      "lido_em": "2026-12-16T23:39:27.133Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,12 +82,12 @@
     "parlamentares": 11,
     "parlamentares_em_exercicio": 9,
     "proposicoes": 334,
-    "normas": 206,
+    "normas": 207,
     "sessoes": 197,
     "itens_pauta": 225,
-    "votacoes": 204,
+    "votacoes": 205,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 197,
+      "inexistentes-na-fonte": 198,
       "coletados": 5,
       "em-coleta": 2
     },
@@ -91,15 +98,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 279,
+            "hi": 280,
             "lo": 74,
-            "n": 202,
+            "n": 203,
             "lo_data": "2021-06-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 273
+        "total_fonte": 274
       },
       "votoparlamentar": {
         "faixas": [
@@ -169,34 +176,34 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 604,
+            "hi": 605,
             "lo": 399,
-            "n": 206,
+            "n": 207,
             "lo_data": "2021-11-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 604
+        "total_fonte": 605
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1219,
+            "hi": 1222,
             "lo": 448,
-            "n": 759,
+            "n": 762,
             "lo_data": "2023-09-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1203
+        "total_fonte": 1206
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-13T07:20:31.333Z",
       "tipos_resultado": "2026-12-14T23:03:52.898Z",
-      "tipos_materia": "2026-11-18T14:22:26.472Z",
+      "tipos_materia": "2026-12-16T23:50:56.537Z",
       "mandatos": "2026-11-21T13:45:21.556Z",
       "tipos_norma": "2026-11-23T16:18:49.669Z",
       "tipos_sessao": "2026-11-28T00:57:09.614Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:23:16.045Z",
       "autores": "2026-12-11T22:17:02.967Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.972Z",
+    "ultima_requisicao": "2026-12-16T23:50:42.986Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

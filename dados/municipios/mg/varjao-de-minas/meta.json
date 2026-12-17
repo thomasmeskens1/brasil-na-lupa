@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:39.097Z",
-  "ultima_execucao": "2026-12-16T01:21:15.060Z",
+  "atualizado_em": "2026-12-16T23:50:56.260Z",
+  "ultima_execucao": "2026-12-16T23:39:27.265Z",
   "uf": "MG",
   "casa": "cm-varjao-de-minas",
   "orgao": "Câmara Municipal de Varjão de Minas",
   "host": "sapl.varjaodeminas.mg.leg.br",
   "periodo": {
     "inicio": null,
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Varjão de Minas (API REST pública)",
       "url": "https://sapl.varjaodeminas.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Varjão de Minas",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.varjaodeminas.mg.leg.br": null
+    "sapl.varjaodeminas.mg.leg.br": {
+      "lido_em": "2026-12-16T23:39:27.265Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -192,7 +199,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-14T23:03:53.304Z",
-      "tipos_resultado": "2026-11-17T01:20:15.327Z",
+      "tipos_resultado": "2026-12-16T23:50:56.259Z",
       "tipos_materia": "2026-11-21T13:45:21.920Z",
       "tipos_norma": "2026-11-23T16:18:49.263Z",
       "tipos_sessao": "2026-12-05T14:53:15.362Z",
@@ -202,7 +209,7 @@
       "status_tramitacao": "2026-12-11T22:17:02.487Z",
       "autores": "2026-12-13T07:20:30.993Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:15.060Z",
+    "ultima_requisicao": "2026-12-16T23:50:42.985Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

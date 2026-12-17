@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:27.906Z",
-  "ultima_execucao": "2026-12-16T01:21:14.095Z",
+  "atualizado_em": "2026-12-16T23:58:57.654Z",
+  "ultima_execucao": "2026-12-16T23:39:26.011Z",
   "uf": "CE",
   "casa": "cm-amontada",
   "orgao": "Câmara Municipal de Amontada",
   "host": "sapl.amontada.ce.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Amontada (API REST pública)",
       "url": "https://sapl.amontada.ce.leg.br/api/",
       "orgao": "Câmara Municipal de Amontada",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.amontada.ce.leg.br": null
+    "sapl.amontada.ce.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.011Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 18,
     "parlamentares_em_exercicio": 12,
-    "proposicoes": 2512,
-    "normas": 1155,
+    "proposicoes": 2520,
+    "normas": 1161,
     "sessoes": 310,
     "itens_pauta": 4491,
     "votacoes": 2130,
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-11-23T16:26:55.713Z",
       "partidos": "2026-11-28T01:05:11.274Z",
       "filiacoes": "2026-12-08T17:32:30.591Z",
-      "parlamentares": "2026-11-05T17:12:04.540Z",
+      "parlamentares": "2026-12-16T23:58:57.654Z",
       "status_tramitacao": "2026-11-05T17:13:04.135Z",
       "autores": "2026-11-05T17:14:05.131Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.095Z",
+    "ultima_requisicao": "2026-12-16T23:58:52.821Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

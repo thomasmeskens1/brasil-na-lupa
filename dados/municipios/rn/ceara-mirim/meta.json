@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:32.617Z",
-  "ultima_execucao": "2026-12-16T01:21:14.493Z",
+  "atualizado_em": "2026-12-16T23:50:50.806Z",
+  "ultima_execucao": "2026-12-16T23:39:26.462Z",
   "uf": "RN",
   "casa": "cm-ceara-mirim",
   "orgao": "Câmara Municipal de Ceará-Mirim",
   "host": "sapl.cearamirim.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ceará-Mirim (API REST pública)",
       "url": "https://sapl.cearamirim.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Ceará-Mirim",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.cearamirim.rn.leg.br": null
+    "sapl.cearamirim.rn.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.462Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-12-06T23:55:30.681Z",
+      "legislaturas": "2026-12-16T23:50:50.806Z",
       "tipos_resultado": "2026-12-06T23:56:31.470Z",
       "tipos_materia": "2026-12-06T23:57:33.225Z",
       "mandatos": "2026-12-06T23:58:33.528Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-07T00:12:48.571Z",
       "autores": "2026-12-07T00:13:49.738Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.493Z",
+    "ultima_requisicao": "2026-12-16T23:50:42.974Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

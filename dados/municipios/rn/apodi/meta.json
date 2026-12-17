@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:36.576Z",
-  "ultima_execucao": "2026-12-16T01:21:14.866Z",
+  "atualizado_em": "2026-12-16T23:50:02.033Z",
+  "ultima_execucao": "2026-12-16T23:39:26.985Z",
   "uf": "RN",
   "casa": "cm-apodi",
   "orgao": "Câmara Municipal de Apodi",
   "host": "sapl.apodi.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Apodi (API REST pública)",
       "url": "https://sapl.apodi.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Apodi",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.apodi.rn.leg.br": null
+    "sapl.apodi.rn.leg.br": {
+      "lido_em": "2026-12-16T23:39:26.985Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 1374,
-    "normas": 395,
-    "sessoes": 169,
-    "itens_pauta": 627,
+    "proposicoes": 1390,
+    "normas": 397,
+    "sessoes": 170,
+    "itens_pauta": 631,
     "votacoes": 141,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 141
@@ -115,67 +122,67 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 286,
+            "hi": 287,
             "lo": 1,
-            "n": 271,
+            "n": 272,
             "lo_data": "2023-10-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 271
+        "total_fonte": 272
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 361,
+            "hi": 364,
             "lo": 2,
-            "n": 356,
+            "n": 359,
             "lo_data": "2023-08-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 356
+        "total_fonte": 359
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 173,
+            "hi": 174,
             "lo": 1,
-            "n": 169,
+            "n": 170,
             "lo_data": "2023-08-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 169
+        "total_fonte": 170
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3533,
+            "hi": 3549,
             "lo": 2153,
-            "n": 1374,
+            "n": 1390,
             "lo_data": "2024-08-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3525
+        "total_fonte": 3541
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 742,
+            "hi": 744,
             "lo": 348,
-            "n": 394,
+            "n": 396,
             "lo_data": "2023-12-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 741
+        "total_fonte": 743
       },
       "tramitacao": {
         "faixas": [],
@@ -185,7 +192,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T12:59:56.801Z",
+      "legislaturas": "2026-12-16T23:50:02.032Z",
       "tipos_resultado": "2026-11-17T01:19:15.519Z",
       "tipos_materia": "2026-11-18T14:21:26.284Z",
       "mandatos": "2026-11-21T13:44:21.768Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-11T22:16:03.280Z",
       "autores": "2026-12-13T07:19:27.921Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:14.866Z",
+    "ultima_requisicao": "2026-12-16T23:49:41.838Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T01:21:38.219Z",
-  "ultima_execucao": "2026-12-16T01:21:15.051Z",
+  "atualizado_em": "2026-12-16T23:51:52.194Z",
+  "ultima_execucao": "2026-12-16T23:39:27.249Z",
   "uf": "MG",
   "casa": "cm-varginha",
   "orgao": "Câmara Municipal de Varginha",
   "host": "sapl.varginha.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-15"
+    "fim": "2026-12-16"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Varginha (API REST pública)",
       "url": "https://sapl.varginha.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Varginha",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-16"
     }
   ],
   "robots": {
-    "sapl.varginha.mg.leg.br": null
+    "sapl.varginha.mg.leg.br": {
+      "lido_em": "2026-12-16T23:39:27.249Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 13,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,96 +81,96 @@
   "contagens": {
     "parlamentares": 19,
     "parlamentares_em_exercicio": 14,
-    "proposicoes": 3444,
+    "proposicoes": 3483,
     "normas": 687,
-    "sessoes": 411,
-    "itens_pauta": 4593,
-    "votacoes": 2474,
+    "sessoes": 416,
+    "itens_pauta": 4638,
+    "votacoes": 2497,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 1437,
-      "coletados": 1037
+      "inexistentes-na-fonte": 1447,
+      "coletados": 1050
     },
-    "votos_individuais": 15174
+    "votos_individuais": 15369
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 3673,
+            "hi": 3696,
             "lo": 1106,
-            "n": 2474,
+            "n": 2497,
             "lo_data": "2024-10-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3543
+        "total_fonte": 3566
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 25661,
+            "hi": 25856,
             "lo": 10265,
-            "n": 15214,
+            "n": 15409,
             "lo_data": "2024-12-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 25122
+        "total_fonte": 25317
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 3036,
+            "hi": 3051,
             "lo": 650,
-            "n": 1897,
+            "n": 1910,
             "lo_data": "2024-08-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2485
+        "total_fonte": 2498
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 4480,
+            "hi": 4512,
             "lo": 1701,
-            "n": 2696,
+            "n": 2728,
             "lo_data": "2024-09-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4322
+        "total_fonte": 4354
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 5195,
+            "hi": 5200,
             "lo": 4780,
-            "n": 410,
+            "n": 415,
             "lo_data": "1951-11-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5180
+        "total_fonte": 5185
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 7074,
+            "hi": 7114,
             "lo": 3565,
-            "n": 3423,
+            "n": 3462,
             "lo_data": "2024-09-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 6840
+        "total_fonte": 6879
       },
       "normajuridica": {
         "faixas": [
@@ -181,19 +188,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 26250,
+            "hi": 26324,
             "lo": 8927,
-            "n": 16679,
+            "n": 16752,
             "lo_data": "2024-12-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 24622
+        "total_fonte": 24689
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T13:09:06.009Z",
+      "legislaturas": "2026-12-16T23:51:52.194Z",
       "tipos_resultado": "2026-11-17T01:28:21.817Z",
       "tipos_materia": "2026-11-21T13:54:24.807Z",
       "mandatos": "2026-11-23T16:26:56.360Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-13T07:20:32.732Z",
       "autores": "2026-12-14T23:10:00.183Z"
     },
-    "ultima_requisicao": "2026-12-16T01:21:15.051Z",
+    "ultima_requisicao": "2026-12-16T23:51:44.787Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
