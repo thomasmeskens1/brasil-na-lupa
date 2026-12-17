@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T08:13:45.623Z",
-  "ultima_execucao": "2026-12-16T08:13:28.749Z",
+  "atualizado_em": "2026-12-17T12:08:32.095Z",
+  "ultima_execucao": "2026-12-17T11:48:03.131Z",
   "uf": "SP",
   "casa": "cm-cunha",
   "orgao": "Câmara Municipal de Cunha",
   "host": "sapl.cunha.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-16"
+    "fim": "2026-12-17"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cunha (API REST pública)",
       "url": "https://sapl.cunha.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Cunha",
-      "acessado_em": "2026-12-16"
+      "acessado_em": "2026-12-17"
     }
   ],
   "robots": {
-    "sapl.cunha.sp.leg.br": null
+    "sapl.cunha.sp.leg.br": {
+      "lido_em": "2026-12-17T11:48:03.131Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 10,
-    "proposicoes": 2351,
-    "normas": 503,
+    "proposicoes": 2359,
+    "normas": 508,
     "sessoes": 172,
     "itens_pauta": 2213,
     "votacoes": 800,
@@ -168,28 +175,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2618,
+            "hi": 2622,
             "lo": 2126,
-            "n": 491,
+            "n": 495,
             "lo_data": "2023-05-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2611
+        "total_fonte": 2615
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 10717,
+            "hi": 10722,
             "lo": 3680,
-            "n": 7028,
+            "n": 7033,
             "lo_data": "2024-10-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10676
+        "total_fonte": 10681
       }
     },
     "tabelas_em": {
@@ -201,11 +208,11 @@
       "tipos_sessao": "2026-12-07T17:48:55.536Z",
       "partidos": "2026-12-09T03:35:48.171Z",
       "filiacoes": "2026-12-14T23:12:12.957Z",
-      "parlamentares": "2026-11-06T10:55:44.556Z",
+      "parlamentares": "2026-12-17T12:08:32.094Z",
       "status_tramitacao": "2026-11-06T10:56:46.448Z",
       "autores": "2026-11-06T10:57:46.059Z"
     },
-    "ultima_requisicao": "2026-12-16T08:13:28.749Z",
+    "ultima_requisicao": "2026-12-17T12:08:29.450Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

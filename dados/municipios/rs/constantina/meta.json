@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T08:13:41.102Z",
-  "ultima_execucao": "2026-12-16T08:13:28.510Z",
+  "atualizado_em": "2026-12-17T11:59:23.357Z",
+  "ultima_execucao": "2026-12-17T11:48:02.687Z",
   "uf": "RS",
   "casa": "cm-constantina",
   "orgao": "Câmara Municipal de Constantina",
   "host": "sapl.constantina.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-16"
+    "fim": "2026-12-17"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Constantina (API REST pública)",
       "url": "https://sapl.constantina.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Constantina",
-      "acessado_em": "2026-12-16"
+      "acessado_em": "2026-12-17"
     }
   ],
   "robots": {
-    "sapl.constantina.rs.leg.br": null
+    "sapl.constantina.rs.leg.br": {
+      "lido_em": "2026-12-17T11:48:02.687Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -78,40 +85,40 @@
     "normas": 107,
     "sessoes": 202,
     "itens_pauta": 1002,
-    "votacoes": 501,
+    "votacoes": 502,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 166,
-      "coletados": 335
+      "coletados": 336
     },
-    "votos_individuais": 2933
+    "votos_individuais": 2938
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1388,
+            "hi": 1389,
             "lo": 884,
-            "n": 501,
+            "n": 502,
             "lo_data": "2023-11-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1352
+        "total_fonte": 1353
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 8570,
+            "hi": 8575,
             "lo": 5620,
-            "n": 2933,
+            "n": 2938,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8535
+        "total_fonte": 8540
       },
       "ordemdia": {
         "faixas": [
@@ -202,10 +209,10 @@
       "partidos": "2026-12-07T17:40:46.364Z",
       "filiacoes": "2026-12-08T17:23:32.576Z",
       "parlamentares": "2026-12-14T23:05:08.831Z",
-      "status_tramitacao": "2026-11-06T10:57:42.774Z",
+      "status_tramitacao": "2026-12-17T11:59:23.357Z",
       "autores": "2026-11-06T10:58:41.966Z"
     },
-    "ultima_requisicao": "2026-12-16T08:13:28.510Z",
+    "ultima_requisicao": "2026-12-17T11:59:19.681Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

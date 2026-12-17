@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-16T08:13:49.582Z",
-  "ultima_execucao": "2026-12-16T08:13:28.617Z",
+  "atualizado_em": "2026-12-17T11:59:26.769Z",
+  "ultima_execucao": "2026-12-17T11:48:02.844Z",
   "uf": "RO",
   "casa": "cm-corumbiara",
   "orgao": "Câmara Municipal de Corumbiara",
   "host": "sapl.corumbiara.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-16"
+    "fim": "2026-12-17"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Corumbiara (API REST pública)",
       "url": "https://sapl.corumbiara.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Corumbiara",
-      "acessado_em": "2026-12-16"
+      "acessado_em": "2026-12-17"
     }
   ],
   "robots": {
-    "sapl.corumbiara.ro.leg.br": null
+    "sapl.corumbiara.ro.leg.br": {
+      "lido_em": "2026-12-17T11:48:02.844Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,13 +82,13 @@
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
     "proposicoes": 626,
-    "normas": 727,
+    "normas": 734,
     "sessoes": 207,
     "itens_pauta": 820,
-    "votacoes": 322,
+    "votacoes": 326,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 11,
-      "inexistentes-na-fonte": 273,
+      "inexistentes-na-fonte": 277,
       "coletados": 37,
       "nao-se-aplica": 1
     },
@@ -92,15 +99,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 705,
+            "hi": 709,
             "lo": 378,
-            "n": 311,
+            "n": 315,
             "lo_data": "2023-01-31"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 636
+        "total_fonte": 640
       },
       "votoparlamentar": {
         "faixas": [
@@ -170,28 +177,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2150,
+            "hi": 2157,
             "lo": 1839,
-            "n": 307,
+            "n": 314,
             "lo_data": "2024-03-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2130
+        "total_fonte": 2137
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 6291,
+            "hi": 6300,
             "lo": 2993,
-            "n": 3137,
+            "n": 3146,
             "lo_data": "2023-05-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5973
+        "total_fonte": 5982
       }
     },
     "tabelas_em": {
@@ -203,11 +210,11 @@
       "tipos_sessao": "2026-12-07T17:48:56.339Z",
       "partidos": "2026-12-09T03:35:48.037Z",
       "filiacoes": "2026-12-14T23:05:08.249Z",
-      "parlamentares": "2026-11-06T10:54:50.846Z",
+      "parlamentares": "2026-12-17T11:59:26.769Z",
       "status_tramitacao": "2026-11-06T10:55:42.293Z",
       "autores": "2026-11-06T10:56:44.692Z"
     },
-    "ultima_requisicao": "2026-12-16T08:13:28.617Z",
+    "ultima_requisicao": "2026-12-17T11:59:19.683Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
