@@ -33,14 +33,19 @@
     "recebimento_congresso": "2026-04-06",
     "sobrestamento_pauta": "2026-05-06"
   },
-  "sobrestando_pauta": true,
-  "em_tramitacao": true,
-  "situacao_oficial": "INCLUÍDA EM ORDEM DO DIA",
+  "sobrestando_pauta": false,
+  "em_tramitacao": false,
+  "situacao_oficial": "VETO DELIBERADO PELO PLENÁRIO",
   "quantidade_dispositivos_fonte": 2,
   "situacao_dispositivos": {
-    "Não Apreciado": 2
+    "Rejeitado": 2
   },
-  "resultado_pdfs": [],
+  "resultado_pdfs": [
+    {
+      "descricao": "Resultado da cédula apurada na Sessão Conjunta em 17/12/2026",
+      "url": "https://legis.senado.leg.br/siscon/api/portalcn/pdfResultadoNominal/466/18129"
+    }
+  ],
   "dispositivos": [
     {
       "codigo": "48133",
@@ -50,11 +55,44 @@
       "assunto_congresso": "Reajuste dos servidores do Ministério Público da União",
       "origem": "PRLP Nº 1 (substitutivo), de autoria do Dep. Isnaldo Bulhões Jr. -pág. 1",
       "razao_veto": "\"A proposição legislativa contraria o interesse público ao estabelecer aumento da despesa com pessoal com parcelas a serem implementadas em \nperíodos posteriores ao término do mandato do Presidente da República, em violação ao disposto no art. 21, caput, inciso IV, alínea ‘b’, da Lei \nComplementar nº 101, de 4 de maio de 2000.” \nOuvidos o Ministério da Gestão e da Inovação em Serviços Públicos, o Ministério da Justiça e Segurança Pública e o Ministério do Planejamento e \nOrçamento.",
-      "situacao": "não apreciado",
-      "situacao_oficial": "Não Apreciado",
-      "tipo_votacao": null,
-      "data_sessao": null,
-      "votacao": null
+      "situacao": "derrubado",
+      "situacao_oficial": "Rejeitado",
+      "tipo_votacao": "Cédula",
+      "data_sessao": "2026-12-17",
+      "votacao": {
+        "sessao": "Sessão Conjunta nº 29 de 17/12/2026 às 12:00h",
+        "tipo": "nominal",
+        "tipo_votacao_fonte": "Cédula",
+        "placar": {
+          "camara": {
+            "sim": 22,
+            "nao": 444,
+            "abstencao": 0,
+            "obstrucao": 0,
+            "outros": 3,
+            "detalhe": {
+              "Não": 444,
+              "Sim": 22,
+              "Branco": 3
+            }
+          },
+          "senado": {
+            "sim": 5,
+            "nao": 64,
+            "abstencao": 0,
+            "obstrucao": 0,
+            "outros": 2,
+            "detalhe": {
+              "Não": 64,
+              "Sim": 5,
+              "Branco": 2
+            }
+          }
+        },
+        "placar_origem": "contagem-dos-votos",
+        "votos_ref": "vetos/votos/48133.json",
+        "url": "https://legis.senado.leg.br/dadosabertos/plenario/resultado/veto/dispositivo/48133.json"
+      }
     },
     {
       "codigo": "48134",
@@ -64,11 +102,44 @@
       "assunto_congresso": "Reajuste dos servidores do Ministério Público da União (idem ao item 17.26.001)",
       "origem": "PRLP Nº 1 (substitutivo), de autoria do Dep. Isnaldo Bulhões Jr. -página 1 (idem ao item 17.26.001)",
       "razao_veto": "“A proposição legislativa contraria o interesse público ao estabelecer aumento da despesa com pessoal com parcelas a serem implementadas em \nperíodos posteriores ao término do mandato do Presidente da República, em violação ao disposto no art. 21, caput, inciso IV, alínea ‘b’, da Lei \nComplementar nº 101, de 4 de maio de 2000.” \nOuvidos o Ministério da Gestão e da Inovação em Serviços Públicos, o Ministério da Justiça e Segurança Pública e o Ministério do Planejamento e \nOrçamento. (idem ao item 17.26.001)",
-      "situacao": "não apreciado",
-      "situacao_oficial": "Não Apreciado",
-      "tipo_votacao": null,
-      "data_sessao": null,
-      "votacao": null
+      "situacao": "derrubado",
+      "situacao_oficial": "Rejeitado",
+      "tipo_votacao": "Cédula",
+      "data_sessao": "2026-12-17",
+      "votacao": {
+        "sessao": "Sessão Conjunta nº 29 de 17/12/2026 às 12:00h",
+        "tipo": "nominal",
+        "tipo_votacao_fonte": "Cédula",
+        "placar": {
+          "camara": {
+            "sim": 22,
+            "nao": 444,
+            "abstencao": 0,
+            "obstrucao": 0,
+            "outros": 3,
+            "detalhe": {
+              "Não": 444,
+              "Sim": 22,
+              "Branco": 3
+            }
+          },
+          "senado": {
+            "sim": 5,
+            "nao": 64,
+            "abstencao": 0,
+            "obstrucao": 0,
+            "outros": 2,
+            "detalhe": {
+              "Não": 64,
+              "Sim": 5,
+              "Branco": 2
+            }
+          }
+        },
+        "placar_origem": "contagem-dos-votos",
+        "votos_ref": "vetos/votos/48134.json",
+        "url": "https://legis.senado.leg.br/dadosabertos/plenario/resultado/veto/dispositivo/48134.json"
+      }
     }
   ],
   "ids_oficiais": {
@@ -86,21 +157,27 @@
       "titulo": "Vetos de 2026 — Congresso Nacional",
       "url": "https://legis.senado.leg.br/dadosabertos/materia/vetos/2026.json",
       "orgao": "Congresso Nacional",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-18"
     },
     {
       "titulo": "Resultado do Veto 17/2026 — Congresso Nacional",
       "url": "https://legis.senado.leg.br/dadosabertos/plenario/resultado/veto/18129.json",
       "orgao": "Congresso Nacional",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-18"
     },
     {
       "titulo": "Mensagem de veto nº 241/2026",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/Msg/Vep/VEP-241-26.htm",
       "orgao": "Presidência da República",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-18"
+    },
+    {
+      "titulo": "Resultado da cédula apurada na Sessão Conjunta em 17/12/2026",
+      "url": "https://legis.senado.leg.br/siscon/api/portalcn/pdfResultadoNominal/466/18129",
+      "orgao": "Congresso Nacional",
+      "acessado_em": "2026-12-18"
     }
   ],
   "lacunas": [],
-  "atualizado_em": "2026-12-11"
+  "atualizado_em": "2026-12-18"
 }

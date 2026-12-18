@@ -6,42 +6,52 @@
   "processo": {
     "classe": "Prestação de Contas — tipo Governo",
     "numero": "25100439-9",
-    "url": "https://etce.tcepe.tc.br/epp/ConsultaExternaTCE/listView.seam?cprc=25100439&digito=9"
+    "url": "http://etce.tcepe.tc.br/epp/ConsultaExternaTCE/listView.seam?cprc=25100439&digito=9"
   },
-  "orgao": null,
-  "relator": null,
-  "data_julgamento": null,
+  "orgao": "Tribunal Pleno",
+  "relator": "VALDECIR PASCOAL",
+  "data_julgamento": "2026-12-09",
   "data_transito_em_julgado": null,
-  "situacao_processo_literal": "Julgado",
-  "responsaveis_literal": [],
+  "situacao_processo_literal": "Julgado (publicado)",
+  "responsaveis_literal": [
+    "RAQUEL TEIXEIRA LYRA LUCENA"
+  ],
   "parecer": {
-    "conclusao": null,
+    "conclusao": "Aprovação",
     "ressalvas": [],
     "alertas": [],
     "contas_de": "Governador de Pernambuco",
-    "exercicio": "2024"
+    "exercicio": "2024",
+    "documento": {
+      "titulo": "Parecer Prévio (2026) — e-TCE",
+      "url": "http://etce.tcepe.tc.br/epp/validaDoc.seam?cod=871C9257-F811-4C30-AAF7-B409E2DD52FF"
+    }
   },
   "julgamento_politico": null,
-  "documentos": [],
+  "documentos": [
+    {
+      "titulo": "Parecer Prévio (2026)",
+      "url": "http://etce.tcepe.tc.br/epp/validaDoc.seam?cod=871C9257-F811-4C30-AAF7-B409E2DD52FF"
+    },
+    {
+      "titulo": "Processo 25100439-9 na consulta externa do e-TCE",
+      "url": "http://etce.tcepe.tc.br/epp/ConsultaExternaTCE/listView.seam?cprc=25100439&digito=9"
+    }
+  ],
   "situacao_conferencia": "automatico-estruturado",
-  "coletado_em": "2026-12-12",
+  "coletado_em": "2026-12-18",
   "fontes": [
     {
       "titulo": "API de Dados Abertos do TCE-PE — entidade \"Resultados\" (processos eletrônicos julgados)",
       "url": "https://sistemas.tcepe.tc.br/DadosAbertos/Resultados!json?Tipo=Governo&EsferaUJPrincipalProcesso=E",
       "orgao": "Tribunal de Contas do Estado de Pernambuco (TCE-PE)",
-      "acessado_em": "2026-12-12"
-    },
-    {
-      "titulo": "API de Dados Abertos do TCE-PE — entidade \"Processos\"",
-      "url": "https://sistemas.tcepe.tc.br/DadosAbertos/Processos!json?Exercicio=2024&Tipo=Governo&Esfera=E&Modalidade=Presta%E7%E3o%20de%20Contas",
-      "orgao": "Tribunal de Contas do Estado de Pernambuco (TCE-PE)",
-      "acessado_em": "2026-12-12"
+      "acessado_em": "2026-12-18"
     }
   ],
   "lacunas": [
-    "Processo 25100439-9 de prestação de contas do Governo do Estado registrado na entidade \"Processos\" com situação \"Julgado\"",
-    "Parecer prévio não encontrado na API de Dados Abertos do TCE-PE (entidade \"Resultados\", que lista processos eletrônicos julgados) até a coleta",
+    "Ressalvas, determinações e recomendações não constam na API; estão no documento do parecer (link do e-TCE, não aberto pelo coletor)",
+    "Resultado da votação (unanimidade ou maioria) e votos de cada conselheiro não constam na API",
+    "Data do trânsito em julgado não consta na API; a situação literal do processo é \"Julgado (publicado)\"",
     "Julgamento das contas pela Assembleia Legislativa do Estado de Pernambuco (Alepe) não localizado nos dados coletados"
   ]
 }
