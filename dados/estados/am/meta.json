@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T19:23:25.824Z",
-  "ultima_execucao": "2026-12-18T19:00:01.540Z",
+  "atualizado_em": "2026-12-19T18:54:29.448Z",
+  "ultima_execucao": "2026-12-19T18:31:01.957Z",
   "uf": "AM",
   "casa": "aleam",
   "orgao": "Assembleia Legislativa do Estado do Amazonas (ALEAM)",
   "host": "sapl.al.am.leg.br",
   "periodo": {
     "inicio": "2023-02-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,29 +15,28 @@
       "titulo": "SAPL — Assembleia Legislativa do Estado do Amazonas (ALEAM) (API REST pública)",
       "url": "https://sapl.al.am.leg.br/api/",
       "orgao": "Assembleia Legislativa do Estado do Amazonas (ALEAM)",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
     "sapl.al.am.leg.br": {
-      "lido_em": "2026-12-18T19:00:01.540Z",
-      "status": 503,
-      "crawl_delay_s": null,
+      "lido_em": "2026-12-19T18:31:01.958Z",
+      "status": 200,
+      "crawl_delay_s": 60,
       "intervalo_usado_s": 61,
-      "disallow": []
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
     }
   },
   "execucao": {
     "requisicoes": 24,
-    "falhas": [
-      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
-      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
-      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 503"
-    ]
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
-      "desde": "2026-04-09",
+      "desde": "2026-02-25",
       "concluida": false
     },
     "votoparlamentar": {
@@ -45,7 +44,7 @@
       "concluida": true
     },
     "ordemdia": {
-      "desde": "2026-04-14",
+      "desde": "2025-12-11",
       "concluida": false
     },
     "expedientemateria": {
@@ -53,7 +52,7 @@
       "concluida": false
     },
     "sessaoplenaria": {
-      "desde": "2026-04-08",
+      "desde": "2025-11-18",
       "concluida": false
     },
     "materialegislativa": {
@@ -82,13 +81,13 @@
   "contagens": {
     "parlamentares": 26,
     "parlamentares_em_exercicio": 24,
-    "proposicoes": 3721,
+    "proposicoes": 3730,
     "normas": 311,
-    "sessoes": 224,
-    "itens_pauta": 854,
-    "votacoes": 724,
+    "sessoes": 300,
+    "itens_pauta": 1030,
+    "votacoes": 810,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 144,
+      "em-coleta": 230,
       "coletados": 580
     },
     "votos_individuais": 10794
@@ -99,9 +98,9 @@
         "faixas": [
           {
             "hi": 7132,
-            "lo": 6368,
-            "n": 724,
-            "lo_data": "2026-04-09"
+            "lo": 6282,
+            "n": 810,
+            "lo_data": "2026-02-25"
           }
         ],
         "concluido": false,
@@ -131,9 +130,9 @@
         "faixas": [
           {
             "hi": 7437,
-            "lo": 6677,
-            "n": 754,
-            "lo_data": "2026-04-14"
+            "lo": 6501,
+            "n": 930,
+            "lo_data": "2025-12-11"
           }
         ],
         "concluido": false,
@@ -157,9 +156,9 @@
         "faixas": [
           {
             "hi": 2692,
-            "lo": 2468,
-            "n": 224,
-            "lo_data": "2026-04-08"
+            "lo": 2392,
+            "n": 300,
+            "lo_data": "2025-11-18"
           }
         ],
         "concluido": false,
@@ -207,7 +206,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-12-05T22:16:20.628Z",
+      "legislaturas": "2026-12-19T18:50:23.526Z",
       "tipos_resultado": "2026-12-06T22:15:30.616Z",
       "tipos_materia": "2026-12-08T03:55:10.753Z",
       "mandatos": "2026-12-09T01:06:18.198Z",
@@ -219,7 +218,7 @@
       "status_tramitacao": "2026-12-15T11:51:22.790Z",
       "autores": "2026-12-16T22:38:39.060Z"
     },
-    "ultima_requisicao": "2026-12-18T19:23:24.884Z",
+    "ultima_requisicao": "2026-12-19T18:54:27.310Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
