@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:35.021Z",
-  "ultima_execucao": "2026-12-17T21:36:14.149Z",
+  "atualizado_em": "2026-12-19T20:58:14.359Z",
+  "ultima_execucao": "2026-12-19T20:38:48.713Z",
   "uf": "RO",
   "casa": "cm-ouro-preto-do-oeste",
   "orgao": "Câmara Municipal de Ouro Preto do Oeste",
   "host": "sapl.ouropretodooeste.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ouro Preto do Oeste (API REST pública)",
       "url": "https://sapl.ouropretodooeste.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Ouro Preto do Oeste",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.ouropretodooeste.ro.leg.br": null
+    "sapl.ouropretodooeste.ro.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.713Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,11 @@
     "proposicoes": 1006,
     "normas": 405,
     "sessoes": 304,
-    "itens_pauta": 2008,
+    "itens_pauta": 2016,
     "votacoes": 1253,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 540,
-      "em-coleta": 27,
+      "inexistentes-na-fonte": 548,
+      "em-coleta": 19,
       "coletados": 686
     },
     "votos_individuais": 6978
@@ -203,10 +210,10 @@
       "partidos": "2026-12-09T03:35:55.032Z",
       "filiacoes": "2026-12-15T13:52:35.097Z",
       "parlamentares": "2026-12-16T16:25:34.989Z",
-      "status_tramitacao": "2026-11-06T23:03:21.234Z",
+      "status_tramitacao": "2026-12-19T20:58:14.359Z",
       "autores": "2026-11-06T23:04:22.715Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.149Z",
+    "ultima_requisicao": "2026-12-19T20:58:11.493Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

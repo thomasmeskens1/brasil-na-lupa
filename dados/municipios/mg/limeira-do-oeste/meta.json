@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:36.190Z",
-  "ultima_execucao": "2026-12-17T21:36:13.954Z",
+  "atualizado_em": "2026-12-19T20:53:08.646Z",
+  "ultima_execucao": "2026-12-19T20:38:48.376Z",
   "uf": "MG",
   "casa": "cm-limeira-do-oeste",
   "orgao": "Câmara Municipal de Limeira do Oeste",
   "host": "sapl.limeiradooeste.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Limeira do Oeste (API REST pública)",
       "url": "https://sapl.limeiradooeste.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Limeira do Oeste",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.limeiradooeste.mg.leg.br": null
+    "sapl.limeiradooeste.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.376Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 15,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,9 +81,9 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1185,
-    "normas": 513,
-    "sessoes": 213,
+    "proposicoes": 1186,
+    "normas": 515,
+    "sessoes": 216,
     "itens_pauta": 587,
     "votacoes": 435,
     "votacoes_por_situacao_dos_votos": {
@@ -155,47 +162,47 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5283,
+            "hi": 5284,
             "lo": 4172,
-            "n": 1079,
+            "n": 1080,
             "lo_data": "2024-05-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5197
+        "total_fonte": 5198
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2958,
+            "hi": 2959,
             "lo": 2435,
-            "n": 505,
+            "n": 506,
             "lo_data": "2024-01-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2879
+        "total_fonte": 2839
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1054,
+            "hi": 1057,
             "lo": 457,
-            "n": 584,
+            "n": 587,
             "lo_data": "2024-04-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1027
+        "total_fonte": 1030
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-15T13:52:34.277Z",
       "tipos_resultado": "2026-12-16T16:25:33.162Z",
-      "tipos_materia": "2026-11-16T14:05:42.531Z",
+      "tipos_materia": "2026-12-19T20:53:08.645Z",
       "mandatos": "2026-11-18T00:21:18.042Z",
       "tipos_norma": "2026-11-19T14:51:34.577Z",
       "tipos_sessao": "2026-11-20T23:46:05.324Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-09T03:35:56.996Z",
       "autores": "2026-12-13T20:22:47.264Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:13.954Z",
+    "ultima_requisicao": "2026-12-19T20:53:06.433Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

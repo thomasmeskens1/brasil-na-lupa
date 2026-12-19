@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:35.753Z",
-  "ultima_execucao": "2026-12-17T21:36:14.034Z",
+  "atualizado_em": "2026-12-19T20:58:15.111Z",
+  "ultima_execucao": "2026-12-19T20:38:48.525Z",
   "uf": "PA",
   "casa": "cm-novo-progresso",
   "orgao": "Câmara Municipal de Novo Progresso",
   "host": "sapl.novoprogresso.pa.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Novo Progresso (API REST pública)",
       "url": "https://sapl.novoprogresso.pa.leg.br/api/",
       "orgao": "Câmara Municipal de Novo Progresso",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.novoprogresso.pa.leg.br": null
+    "sapl.novoprogresso.pa.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.525Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,12 +84,12 @@
     "proposicoes": 716,
     "normas": 6,
     "sessoes": 203,
-    "itens_pauta": 825,
+    "itens_pauta": 833,
     "votacoes": 584,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 418,
-      "inexistentes-na-fonte": 140,
-      "em-coleta": 25,
+      "inexistentes-na-fonte": 148,
+      "em-coleta": 17,
       "nao-se-aplica": 1
     },
     "votos_individuais": 3925
@@ -205,9 +212,9 @@
       "filiacoes": "2026-12-09T03:35:51.967Z",
       "parlamentares": "2026-12-15T13:52:35.011Z",
       "status_tramitacao": "2026-12-16T16:25:33.861Z",
-      "autores": "2026-11-06T23:04:21.173Z"
+      "autores": "2026-12-19T20:58:15.111Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.034Z",
+    "ultima_requisicao": "2026-12-19T20:58:11.494Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

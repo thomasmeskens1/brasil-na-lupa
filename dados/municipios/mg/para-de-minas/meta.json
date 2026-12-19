@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:33.865Z",
-  "ultima_execucao": "2026-12-17T21:36:14.345Z",
+  "atualizado_em": "2026-12-19T20:58:19.204Z",
+  "ultima_execucao": "2026-12-19T20:38:49.038Z",
   "uf": "MG",
   "casa": "cm-para-de-minas",
   "orgao": "Câmara Municipal de Pará de Minas",
   "host": "sapl.parademinas.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pará de Minas (API REST pública)",
       "url": "https://sapl.parademinas.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Pará de Minas",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.parademinas.mg.leg.br": null
+    "sapl.parademinas.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:49.038Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 4869,
+    "proposicoes": 4878,
     "normas": 208,
     "sessoes": 203,
     "itens_pauta": 1215,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 25405,
+            "hi": 25406,
             "lo": 20488,
-            "n": 4812,
+            "n": 4813,
             "lo_data": "2024-11-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 24786
+        "total_fonte": 24787
       },
       "normajuridica": {
         "faixas": [
@@ -202,11 +209,11 @@
       "tipos_sessao": "2026-12-08T06:28:13.725Z",
       "partidos": "2026-12-09T19:34:38.153Z",
       "filiacoes": "2026-12-16T16:29:36.239Z",
-      "parlamentares": "2026-11-06T23:02:21.705Z",
+      "parlamentares": "2026-12-19T20:58:19.204Z",
       "status_tramitacao": "2026-11-06T23:03:21.624Z",
       "autores": "2026-11-06T23:05:24.276Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.345Z",
+    "ultima_requisicao": "2026-12-19T20:58:16.335Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

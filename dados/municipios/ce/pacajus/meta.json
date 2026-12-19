@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:34.693Z",
-  "ultima_execucao": "2026-12-17T21:36:14.211Z",
+  "atualizado_em": "2026-12-19T20:50:12.058Z",
+  "ultima_execucao": "2026-12-19T20:38:48.821Z",
   "uf": "CE",
   "casa": "cm-pacajus",
   "orgao": "Câmara Municipal de Pacajus",
   "host": "sapl.pacajus.ce.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pacajus (API REST pública)",
       "url": "https://sapl.pacajus.ce.leg.br/api/",
       "orgao": "Câmara Municipal de Pacajus",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.pacajus.ce.leg.br": null
+    "sapl.pacajus.ce.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.821Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -201,12 +208,12 @@
       "tipos_norma": "2026-12-08T06:21:06.535Z",
       "tipos_sessao": "2026-12-09T03:27:57.428Z",
       "partidos": "2026-12-16T16:17:31.404Z",
-      "filiacoes": "2026-11-06T23:01:18.723Z",
+      "filiacoes": "2026-12-19T20:50:12.057Z",
       "parlamentares": "2026-11-06T23:02:20.697Z",
       "status_tramitacao": "2026-11-06T23:03:20.646Z",
       "autores": "2026-11-06T23:04:22.373Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.211Z",
+    "ultima_requisicao": "2026-12-19T20:50:08.328Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

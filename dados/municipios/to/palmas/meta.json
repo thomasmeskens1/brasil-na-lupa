@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T21:31:26.042Z",
-  "ultima_execucao": "2026-12-18T21:23:16.884Z",
+  "atualizado_em": "2026-12-19T20:56:54.210Z",
+  "ultima_execucao": "2026-12-19T20:38:47.836Z",
   "uf": "TO",
   "casa": "cm-palmas",
   "orgao": "Câmara Municipal de Palmas",
   "host": "sapl.palmas.to.leg.br",
   "periodo": {
     "inicio": null,
-    "fim": "2026-12-18"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,24 +15,35 @@
       "titulo": "SAPL — Câmara Municipal de Palmas (API REST pública)",
       "url": "https://sapl.palmas.to.leg.br/api/",
       "orgao": "Câmara Municipal de Palmas",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
     "sapl.palmas.to.leg.br": {
-      "lido_em": "2026-12-18T21:23:16.884Z",
-      "status": 200,
-      "crawl_delay_s": 60,
+      "lido_em": "2026-12-19T20:38:47.836Z",
+      "status": 404,
+      "crawl_delay_s": null,
       "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
+      "disallow": []
     }
   },
   "execucao": {
-    "requisicoes": 9,
-    "falhas": []
+    "requisicoes": 17,
+    "falhas": [
+      "fluxo-registrovotacao: HTTP 503 em /api/sessao/registrovotacao/?o=-id&page=1&page_size=1000",
+      "fluxo-sessaoplenaria: HTTP 503 em /api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000",
+      "rev-normajuridica: HTTP 503 em /api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 502",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 502",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503",
+      "/api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503",
+      "/api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503",
+      "/api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -185,7 +196,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-17T21:45:23.426Z",
       "tipos_resultado": "2026-12-18T11:37:49.661Z",
-      "tipos_materia": "2026-12-12T09:09:49.691Z",
+      "tipos_materia": "2026-12-19T20:56:54.210Z",
       "tipos_norma": "2026-12-12T21:02:10.101Z",
       "tipos_sessao": "2026-12-13T07:18:27.018Z",
       "partidos": "2026-12-13T20:12:32.523Z",
@@ -194,7 +205,7 @@
       "status_tramitacao": "2026-12-16T01:30:27.345Z",
       "autores": "2026-12-16T08:22:37.795Z"
     },
-    "ultima_requisicao": "2026-12-18T21:31:24.884Z",
+    "ultima_requisicao": "2026-12-19T20:56:52.201Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:36.186Z",
-  "ultima_execucao": "2026-12-17T21:36:13.956Z",
+  "atualizado_em": "2026-12-19T20:48:04.437Z",
+  "ultima_execucao": "2026-12-19T20:38:48.379Z",
   "uf": "PE",
   "casa": "cm-limoeiro",
   "orgao": "Câmara Municipal de Limoeiro",
   "host": "sapl.limoeiro.pe.leg.br",
   "periodo": {
-    "inicio": "2025-01-02",
-    "fim": "2026-12-17"
+    "inicio": null,
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Limoeiro (API REST pública)",
       "url": "https://sapl.limoeiro.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Limoeiro",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.limoeiro.pe.leg.br": null
+    "sapl.limoeiro.pe.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.379Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -72,7 +79,7 @@
     "Datas impossíveis ou posteriores à coleta (ex.: erros de digitação) ficam null, com o valor bruto anotado em lacunas; nada é corrigido."
   ],
   "contagens": {
-    "parlamentares": 16,
+    "parlamentares": 0,
     "parlamentares_em_exercicio": 0,
     "proposicoes": 95,
     "normas": 0,
@@ -185,7 +192,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T13:22:11.859Z",
+      "legislaturas": "2026-12-19T20:48:04.436Z",
       "tipos_resultado": "2026-11-14T21:52:33.840Z",
       "tipos_materia": "2026-11-18T00:11:15.349Z",
       "mandatos": "2026-11-19T14:41:27.075Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-15T13:42:30.672Z",
       "autores": "2026-12-16T16:15:33.001Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:13.956Z",
+    "ultima_requisicao": "2026-12-19T20:47:58.107Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

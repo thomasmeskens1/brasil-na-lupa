@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:33.673Z",
-  "ultima_execucao": "2026-12-17T21:36:14.380Z",
+  "atualizado_em": "2026-12-19T20:58:17.952Z",
+  "ultima_execucao": "2026-12-19T20:38:49.096Z",
   "uf": "MT",
   "casa": "cm-paranatinga",
   "orgao": "Câmara Municipal de Paranatinga",
   "host": "sapl.paranatinga.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Paranatinga (API REST pública)",
       "url": "https://sapl.paranatinga.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Paranatinga",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.paranatinga.mt.leg.br": null
+    "sapl.paranatinga.mt.leg.br": {
+      "lido_em": "2026-12-19T20:38:49.096Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 2148,
+    "proposicoes": 2156,
     "normas": 814,
     "sessoes": 204,
-    "itens_pauta": 1519,
+    "itens_pauta": 1520,
     "votacoes": 109,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 109
@@ -128,9 +135,9 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 2112,
+            "hi": 2113,
             "lo": 435,
-            "n": 1321,
+            "n": 1322,
             "lo_data": "2024-07-01"
           }
         ],
@@ -180,15 +187,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 10405,
+            "hi": 10417,
             "lo": 5229,
-            "n": 5060,
+            "n": 5072,
             "lo_data": "2024-12-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 9918
+        "total_fonte": 9930
       }
     },
     "tabelas_em": {
@@ -200,11 +207,11 @@
       "tipos_sessao": "2026-12-08T06:28:13.131Z",
       "partidos": "2026-12-09T19:34:38.756Z",
       "filiacoes": "2026-12-16T16:25:35.699Z",
-      "parlamentares": "2026-11-06T23:02:22.477Z",
+      "parlamentares": "2026-12-19T20:58:17.952Z",
       "status_tramitacao": "2026-11-06T23:03:23.026Z",
       "autores": "2026-11-06T23:04:24.754Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.380Z",
+    "ultima_requisicao": "2026-12-19T20:58:16.334Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

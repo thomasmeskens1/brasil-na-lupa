@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:37.355Z",
-  "ultima_execucao": "2026-12-17T21:36:13.812Z",
+  "atualizado_em": "2026-12-19T20:54:08.850Z",
+  "ultima_execucao": "2026-12-19T20:38:48.136Z",
   "uf": "MG",
   "casa": "cm-lajinha",
   "orgao": "Câmara Municipal de Lajinha",
   "host": "sapl.lajinha.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lajinha (API REST pública)",
       "url": "https://sapl.lajinha.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Lajinha",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.lajinha.mg.leg.br": null
+    "sapl.lajinha.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.137Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 16,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,57 +82,56 @@
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
     "proposicoes": 1067,
-    "normas": 304,
-    "sessoes": 83,
-    "itens_pauta": 1290,
-    "votacoes": 962,
+    "normas": 308,
+    "sessoes": 84,
+    "itens_pauta": 1296,
+    "votacoes": 972,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 824,
-      "inexistentes-na-fonte": 134,
-      "em-coleta": 4
+      "coletados": 834,
+      "inexistentes-na-fonte": 138
     },
-    "votos_individuais": 8240
+    "votos_individuais": 8320
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1450,
+            "hi": 1460,
             "lo": 479,
-            "n": 962,
+            "n": 972,
             "lo_data": "2024-12-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1429
+        "total_fonte": 1439
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 13529,
+            "hi": 13609,
             "lo": 5142,
-            "n": 8240,
+            "n": 8320,
             "lo_data": "2024-12-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13206
+        "total_fonte": 13286
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1770,
+            "hi": 1772,
             "lo": 662,
-            "n": 970,
+            "n": 972,
             "lo_data": "2024-12-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1507
+        "total_fonte": 1509
       },
       "expedientemateria": {
         "faixas": [
@@ -143,15 +149,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 111,
+            "hi": 112,
             "lo": 4,
-            "n": 83,
+            "n": 84,
             "lo_data": "2023-06-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 83
+        "total_fonte": 84
       },
       "materialegislativa": {
         "faixas": [
@@ -169,28 +175,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 648,
+            "hi": 652,
             "lo": 340,
-            "n": 304,
+            "n": 308,
             "lo_data": "2021-11-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 643
+        "total_fonte": 647
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1027,
+            "hi": 1062,
             "lo": 1,
-            "n": 920,
+            "n": 947,
             "lo_data": "2023-05-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 920
+        "total_fonte": 947
       }
     },
     "tabelas_em": {
@@ -198,7 +204,7 @@
       "tipos_resultado": "2026-12-13T20:22:46.481Z",
       "tipos_materia": "2026-12-15T13:52:34.566Z",
       "mandatos": "2026-12-16T16:25:32.293Z",
-      "tipos_norma": "2026-11-19T14:52:31.960Z",
+      "tipos_norma": "2026-12-19T20:54:08.850Z",
       "tipos_sessao": "2026-11-20T23:46:02.862Z",
       "partidos": "2026-11-22T13:46:50.586Z",
       "filiacoes": "2026-11-26T01:34:37.816Z",
@@ -206,7 +212,7 @@
       "status_tramitacao": "2026-12-04T06:38:08.879Z",
       "autores": "2026-12-07T17:49:04.963Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:13.812Z",
+    "ultima_requisicao": "2026-12-19T20:54:07.429Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

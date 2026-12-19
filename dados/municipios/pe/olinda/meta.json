@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:35.620Z",
-  "ultima_execucao": "2026-12-17T21:36:14.053Z",
+  "atualizado_em": "2026-12-19T20:57:12.684Z",
+  "ultima_execucao": "2026-12-19T20:38:48.556Z",
   "uf": "PE",
   "casa": "cm-olinda",
   "orgao": "Câmara Municipal de Olinda",
   "host": "sapl.olinda.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Olinda (API REST pública)",
       "url": "https://sapl.olinda.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Olinda",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.olinda.pe.leg.br": null
+    "sapl.olinda.pe.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.556Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 19,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,58 +81,58 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 1943,
+    "proposicoes": 1951,
     "normas": 296,
-    "sessoes": 301,
-    "itens_pauta": 615,
-    "votacoes": 511,
+    "sessoes": 302,
+    "itens_pauta": 616,
+    "votacoes": 512,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 117,
+      "coletados": 118,
       "inexistentes-na-fonte": 364,
       "em-coleta": 30
     },
-    "votos_individuais": 1732
+    "votos_individuais": 1744
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1074,
+            "hi": 1075,
             "lo": 551,
-            "n": 511,
+            "n": 512,
             "lo_data": "2023-03-31"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1038
+        "total_fonte": 1039
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 4059,
+            "hi": 4071,
             "lo": 2266,
-            "n": 1732,
+            "n": 1744,
             "lo_data": "2024-06-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3901
+        "total_fonte": 3913
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1450,
+            "hi": 1451,
             "lo": 800,
-            "n": 609,
+            "n": 610,
             "lo_data": "2023-08-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1354
+        "total_fonte": 1355
       },
       "expedientemateria": {
         "faixas": [
@@ -143,15 +150,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 473,
+            "hi": 474,
             "lo": 157,
-            "n": 301,
+            "n": 302,
             "lo_data": "2021-10-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 449
+        "total_fonte": 450
       },
       "materialegislativa": {
         "faixas": [
@@ -197,9 +204,9 @@
       "filiacoes": "2026-12-09T03:34:56.161Z",
       "parlamentares": "2026-12-15T13:51:33.281Z",
       "status_tramitacao": "2026-12-16T16:24:31.262Z",
-      "autores": "2026-11-06T23:04:22.164Z"
+      "autores": "2026-12-19T20:57:12.684Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.053Z",
+    "ultima_requisicao": "2026-12-19T20:57:10.460Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:29.415Z",
-  "ultima_execucao": "2026-12-17T21:36:15.037Z",
+  "atualizado_em": "2026-12-19T20:50:18.599Z",
+  "ultima_execucao": "2026-12-19T20:38:50.177Z",
   "uf": "PB",
   "casa": "cm-pedra-lavrada",
   "orgao": "Câmara Municipal de Pedra Lavrada",
   "host": "sapl.pedralavrada.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pedra Lavrada (API REST pública)",
       "url": "https://sapl.pedralavrada.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Pedra Lavrada",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.pedralavrada.pb.leg.br": null
+    "sapl.pedralavrada.pb.leg.br": {
+      "lido_em": "2026-12-19T20:38:50.177Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,43 +82,43 @@
     "parlamentares": 10,
     "parlamentares_em_exercicio": 8,
     "proposicoes": 447,
-    "normas": 200,
-    "sessoes": 133,
-    "itens_pauta": 540,
-    "votacoes": 419,
+    "normas": 201,
+    "sessoes": 134,
+    "itens_pauta": 542,
+    "votacoes": 421,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 130,
-      "coletados": 289
+      "coletados": 291
     },
-    "votos_individuais": 2212
+    "votos_individuais": 2224
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 585,
+            "hi": 587,
             "lo": 159,
-            "n": 419,
+            "n": 421,
             "lo_data": "2023-08-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 573
+        "total_fonte": 575
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 4661,
+            "hi": 4673,
             "lo": 2422,
-            "n": 2212,
+            "n": 2224,
             "lo_data": "2024-10-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4514
+        "total_fonte": 4526
       },
       "ordemdia": {
         "faixas": [
@@ -137,20 +144,20 @@
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 742
+        "total_fonte": 744
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 150,
+            "hi": 151,
             "lo": 1,
-            "n": 133,
+            "n": 134,
             "lo_data": "2020-01-23"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 133
+        "total_fonte": 134
       },
       "materialegislativa": {
         "faixas": [
@@ -168,15 +175,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 615,
+            "hi": 616,
             "lo": 417,
-            "n": 199,
+            "n": 200,
             "lo_data": "2005-03-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 610
+        "total_fonte": 611
       },
       "tramitacao": {
         "faixas": [
@@ -202,10 +209,10 @@
       "partidos": "2026-12-09T19:26:32.432Z",
       "filiacoes": "2026-12-11T08:55:44.225Z",
       "parlamentares": "2026-12-12T21:04:11.920Z",
-      "status_tramitacao": "2026-11-06T23:03:26.048Z",
+      "status_tramitacao": "2026-12-19T20:50:18.598Z",
       "autores": "2026-11-06T23:04:27.126Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:15.037Z",
+    "ultima_requisicao": "2026-12-19T20:50:08.342Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

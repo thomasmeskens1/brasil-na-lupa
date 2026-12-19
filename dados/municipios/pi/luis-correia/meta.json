@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:36.020Z",
-  "ultima_execucao": "2026-12-17T21:36:13.985Z",
+  "atualizado_em": "2026-12-19T20:58:12.664Z",
+  "ultima_execucao": "2026-12-19T20:38:48.444Z",
   "uf": "PI",
   "casa": "cm-luis-correia",
   "orgao": "Câmara Municipal de Luís Correia",
   "host": "sapl.luiscorreia.pi.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Luís Correia (API REST pública)",
       "url": "https://sapl.luiscorreia.pi.leg.br/api/",
       "orgao": "Câmara Municipal de Luís Correia",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.luiscorreia.pi.leg.br": null
+    "sapl.luiscorreia.pi.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.444Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 16,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 675,
+    "proposicoes": 683,
     "normas": 205,
     "sessoes": 198,
     "itens_pauta": 396,
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T13:32:21.073Z",
+      "legislaturas": "2026-12-19T20:58:12.664Z",
       "tipos_resultado": "2026-11-14T22:02:42.370Z",
       "tipos_materia": "2026-11-18T00:21:19.207Z",
       "mandatos": "2026-11-19T14:51:34.159Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-15T13:52:35.631Z",
       "autores": "2026-12-16T16:25:34.179Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:13.985Z",
+    "ultima_requisicao": "2026-12-19T20:58:11.490Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

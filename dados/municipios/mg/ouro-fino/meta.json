@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:35.266Z",
-  "ultima_execucao": "2026-12-17T21:36:14.113Z",
+  "atualizado_em": "2026-12-19T20:58:14.086Z",
+  "ultima_execucao": "2026-12-19T20:38:48.654Z",
   "uf": "MG",
   "casa": "cm-ouro-fino",
   "orgao": "Câmara Municipal de Ouro Fino",
   "host": "sapl.ourofino.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ouro Fino (API REST pública)",
       "url": "https://sapl.ourofino.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Ouro Fino",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.ourofino.mg.leg.br": null
+    "sapl.ourofino.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.654Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 6718,
-    "normas": 798,
+    "proposicoes": 6750,
+    "normas": 800,
     "sessoes": 180,
     "itens_pauta": 298,
     "votacoes": 107,
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 13577,
+            "hi": 13603,
             "lo": 6859,
-            "n": 6605,
+            "n": 6629,
             "lo_data": "2024-11-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13229
+        "total_fonte": 13253
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 4848,
+            "hi": 4850,
             "lo": 4044,
-            "n": 797,
+            "n": 799,
             "lo_data": "2023-09-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4812
+        "total_fonte": 4814
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 20062,
+            "hi": 20085,
             "lo": 13683,
-            "n": 6172,
+            "n": 6193,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 19173
+        "total_fonte": 19194
       }
     },
     "tabelas_em": {
@@ -203,10 +210,10 @@
       "partidos": "2026-12-09T03:35:56.500Z",
       "filiacoes": "2026-12-15T13:52:34.404Z",
       "parlamentares": "2026-12-16T16:25:33.330Z",
-      "status_tramitacao": "2026-11-06T23:03:20.447Z",
+      "status_tramitacao": "2026-12-19T20:58:14.086Z",
       "autores": "2026-11-06T23:04:20.946Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.113Z",
+    "ultima_requisicao": "2026-12-19T20:58:11.493Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:32.736Z",
-  "ultima_execucao": "2026-12-17T21:36:14.514Z",
+  "atualizado_em": "2026-12-19T20:54:15.700Z",
+  "ultima_execucao": "2026-12-19T20:38:49.321Z",
   "uf": "RN",
   "casa": "cm-parelhas",
   "orgao": "Câmara Municipal de Parelhas",
   "host": "sapl.parelhas.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Parelhas (API REST pública)",
       "url": "https://sapl.parelhas.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Parelhas",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.parelhas.rn.leg.br": null
+    "sapl.parelhas.rn.leg.br": {
+      "lido_em": "2026-12-19T20:38:49.322Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 16,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,51 +81,51 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1227,
+    "proposicoes": 1229,
     "normas": 159,
-    "sessoes": 142,
-    "itens_pauta": 2464,
-    "votacoes": 1083,
+    "sessoes": 144,
+    "itens_pauta": 2473,
+    "votacoes": 1125,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 143,
-      "coletados": 940
+      "coletados": 982
     },
-    "votos_individuais": 9277
+    "votos_individuais": 9727
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1215,
+            "hi": 1259,
             "lo": 48,
-            "n": 1083,
+            "n": 1125,
             "lo_data": "2024-10-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1130
+        "total_fonte": 1172
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 11872,
+            "hi": 12344,
             "lo": 1826,
-            "n": 9277,
+            "n": 9727,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 11085
+        "total_fonte": 11535
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1630,
+            "hi": 1639,
             "lo": 73,
-            "n": 1303,
+            "n": 1312,
             "lo_data": "2024-10-10"
           }
         ],
@@ -142,28 +149,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 166,
+            "hi": 168,
             "lo": 2,
-            "n": 142,
+            "n": 144,
             "lo_data": "2024-08-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 142
+        "total_fonte": 144
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1770,
+            "hi": 1772,
             "lo": 537,
-            "n": 1199,
+            "n": 1201,
             "lo_data": "2024-10-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1716
+        "total_fonte": 1718
       },
       "normajuridica": {
         "faixas": [
@@ -200,12 +207,12 @@
       "tipos_norma": "2026-12-08T06:20:07.104Z",
       "tipos_sessao": "2026-12-09T19:26:30.840Z",
       "partidos": "2026-12-16T16:17:29.918Z",
-      "filiacoes": "2026-11-06T23:01:23.048Z",
+      "filiacoes": "2026-12-19T20:54:15.699Z",
       "parlamentares": "2026-11-06T23:02:22.095Z",
       "status_tramitacao": "2026-11-06T23:03:35.837Z",
       "autores": "2026-11-06T23:04:24.512Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.515Z",
+    "ultima_requisicao": "2026-12-19T20:54:12.333Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

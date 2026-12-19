@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:34.264Z",
-  "ultima_execucao": "2026-12-17T21:36:14.267Z",
+  "atualizado_em": "2026-12-19T20:48:09.976Z",
+  "ultima_execucao": "2026-12-19T20:38:48.912Z",
   "uf": "PR",
   "casa": "cm-palmeira",
   "orgao": "Câmara Municipal de Palmeira",
   "host": "sapl.palmeira.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Palmeira (API REST pública)",
       "url": "https://sapl.palmeira.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Palmeira",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.palmeira.pr.leg.br": null
+    "sapl.palmeira.pr.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.912Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -73,8 +80,8 @@
   ],
   "contagens": {
     "parlamentares": 12,
-    "parlamentares_em_exercicio": 8,
-    "proposicoes": 1833,
+    "parlamentares_em_exercicio": 6,
+    "proposicoes": 1838,
     "normas": 0,
     "sessoes": 136,
     "itens_pauta": 4029,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 7162,
+            "hi": 7168,
             "lo": 5312,
-            "n": 1833,
+            "n": 1838,
             "lo_data": "2024-08-29"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 7072
+        "total_fonte": 7077
       },
       "normajuridica": {
         "faixas": [],
@@ -174,15 +181,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 23256,
+            "hi": 23261,
             "lo": 16788,
-            "n": 6397,
+            "n": 6402,
             "lo_data": "2024-11-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 22741
+        "total_fonte": 22746
       }
     },
     "tabelas_em": {
@@ -194,11 +201,11 @@
       "tipos_sessao": "2026-12-08T06:18:06.304Z",
       "partidos": "2026-12-09T03:26:02.155Z",
       "filiacoes": "2026-12-16T16:16:29.099Z",
-      "parlamentares": "2026-11-06T23:02:20.906Z",
+      "parlamentares": "2026-12-19T20:48:09.976Z",
       "status_tramitacao": "2026-11-06T23:03:21.820Z",
       "autores": "2026-11-06T23:04:22.944Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.267Z",
+    "ultima_requisicao": "2026-12-19T20:48:06.329Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

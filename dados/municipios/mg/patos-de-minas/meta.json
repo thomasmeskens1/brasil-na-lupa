@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:30.289Z",
-  "ultima_execucao": "2026-12-17T21:36:14.874Z",
+  "atualizado_em": "2026-12-19T20:59:18.576Z",
+  "ultima_execucao": "2026-12-19T20:38:49.911Z",
   "uf": "MG",
   "casa": "cm-patos-de-minas",
   "orgao": "Câmara Municipal de Patos de Minas",
   "host": "sapl.patosdeminas.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Patos de Minas (API REST pública)",
       "url": "https://sapl.patosdeminas.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Patos de Minas",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.patosdeminas.mg.leg.br": null
+    "sapl.patosdeminas.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:49.911Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 21,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 20,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 2837,
+    "proposicoes": 2852,
     "normas": 1357,
     "sessoes": 205,
     "itens_pauta": 1563,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 32512,
+            "hi": 32522,
             "lo": 29768,
-            "n": 2741,
+            "n": 2748,
             "lo_data": "2024-10-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 31604
+        "total_fonte": 31608
       },
       "normajuridica": {
         "faixas": [
@@ -181,15 +188,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 53205,
+            "hi": 53301,
             "lo": 42800,
-            "n": 10304,
+            "n": 10393,
             "lo_data": "2024-12-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 51591
+        "total_fonte": 51680
       }
     },
     "tabelas_em": {
@@ -202,10 +209,10 @@
       "partidos": "2026-12-09T19:34:39.229Z",
       "filiacoes": "2026-12-11T09:03:48.248Z",
       "parlamentares": "2026-12-16T16:26:35.815Z",
-      "status_tramitacao": "2026-11-06T23:05:29.416Z",
+      "status_tramitacao": "2026-12-19T20:59:18.576Z",
       "autores": "2026-11-06T23:08:29.592Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:14.874Z",
+    "ultima_requisicao": "2026-12-19T20:59:17.350Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

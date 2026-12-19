@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:28.586Z",
-  "ultima_execucao": "2026-12-17T21:36:15.177Z",
+  "atualizado_em": "2026-12-19T20:53:14.879Z",
+  "ultima_execucao": "2026-12-19T20:38:50.339Z",
   "uf": "MG",
   "casa": "cm-pedralva",
   "orgao": "Câmara Municipal de Pedralva",
   "host": "sapl.pedralva.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pedralva (API REST pública)",
       "url": "https://sapl.pedralva.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Pedralva",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.pedralva.mg.leg.br": null
+    "sapl.pedralva.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:50.339Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 15,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,9 +81,9 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 2220,
+    "proposicoes": 2242,
     "normas": 306,
-    "sessoes": 202,
+    "sessoes": 204,
     "itens_pauta": 1718,
     "votacoes": 1460,
     "votacoes_por_situacao_dos_votos": {
@@ -143,28 +150,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 393,
+            "hi": 395,
             "lo": 190,
-            "n": 202,
+            "n": 204,
             "lo_data": "2022-04-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 385
+        "total_fonte": 387
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5684,
+            "hi": 5706,
             "lo": 3531,
-            "n": 2125,
+            "n": 2147,
             "lo_data": "2024-09-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5581
+        "total_fonte": 5603
       },
       "normajuridica": {
         "faixas": [
@@ -182,15 +189,15 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 36174,
+            "hi": 36481,
             "lo": 22328,
-            "n": 13089,
+            "n": 13374,
             "lo_data": "2024-12-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 34010
+        "total_fonte": 34245
       }
     },
     "tabelas_em": {
@@ -204,9 +211,9 @@
       "filiacoes": "2026-12-09T19:34:39.954Z",
       "parlamentares": "2026-12-11T09:04:51.370Z",
       "status_tramitacao": "2026-12-12T21:12:19.037Z",
-      "autores": "2026-11-06T23:07:29.409Z"
+      "autores": "2026-12-19T20:53:14.878Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:15.177Z",
+    "ultima_requisicao": "2026-12-19T20:53:11.340Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-17T21:36:36.605Z",
-  "ultima_execucao": "2026-12-17T21:36:13.901Z",
+  "atualizado_em": "2026-12-19T20:50:10.775Z",
+  "ultima_execucao": "2026-12-19T20:38:48.287Z",
   "uf": "MG",
   "casa": "cm-lavras",
   "orgao": "Câmara Municipal de Lavras",
   "host": "sapl.lavras.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-17"
+    "fim": "2026-12-19"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lavras (API REST pública)",
       "url": "https://sapl.lavras.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Lavras",
-      "acessado_em": "2026-12-17"
+      "acessado_em": "2026-12-19"
     }
   ],
   "robots": {
-    "sapl.lavras.mg.leg.br": null
+    "sapl.lavras.mg.leg.br": {
+      "lido_em": "2026-12-19T20:38:48.287Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -181,21 +188,21 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 12287,
+            "hi": 12289,
             "lo": 2103,
-            "n": 9614,
+            "n": 9615,
             "lo_data": "2024-12-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 11507
+        "total_fonte": 11508
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-15T13:44:29.373Z",
       "tipos_resultado": "2026-12-16T16:17:26.386Z",
-      "tipos_materia": "2026-11-16T13:57:34.585Z",
+      "tipos_materia": "2026-12-19T20:50:10.774Z",
       "mandatos": "2026-11-18T00:13:10.143Z",
       "tipos_norma": "2026-11-19T14:43:27.388Z",
       "tipos_sessao": "2026-11-20T23:37:55.783Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-09T03:27:56.404Z",
       "autores": "2026-12-13T20:14:44.076Z"
     },
-    "ultima_requisicao": "2026-12-17T21:36:13.901Z",
+    "ultima_requisicao": "2026-12-19T20:50:03.430Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
