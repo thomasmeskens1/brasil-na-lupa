@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T11:29:04.844Z",
-  "ultima_execucao": "2026-12-18T11:28:34.592Z",
+  "atualizado_em": "2026-12-20T11:08:34.051Z",
+  "ultima_execucao": "2026-12-20T10:57:15.606Z",
   "uf": "MG",
   "casa": "cm-alpinopolis",
   "orgao": "Câmara Municipal de Alpinópolis",
   "host": "sapl.alpinopolis.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-20"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alpinópolis (API REST pública)",
       "url": "https://sapl.alpinopolis.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Alpinópolis",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-20"
     }
   ],
   "robots": {
-    "sapl.alpinopolis.mg.leg.br": null
+    "sapl.alpinopolis.mg.leg.br": {
+      "lido_em": "2026-12-20T10:57:15.606Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -195,7 +202,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-08T06:20:21.831Z",
       "tipos_resultado": "2026-12-16T23:51:45.772Z",
-      "tipos_materia": "2026-11-17T01:20:10.352Z",
+      "tipos_materia": "2026-12-20T11:08:34.051Z",
       "mandatos": "2026-11-18T14:22:21.896Z",
       "tipos_norma": "2026-11-20T00:08:09.904Z",
       "tipos_sessao": "2026-11-21T13:45:17.520Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-29T14:34:29.991Z",
       "autores": "2026-12-01T08:10:33.519Z"
     },
-    "ultima_requisicao": "2026-12-18T11:28:34.592Z",
+    "ultima_requisicao": "2026-12-20T11:08:26.608Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

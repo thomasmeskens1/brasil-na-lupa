@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T11:29:05.470Z",
-  "ultima_execucao": "2026-12-18T11:28:34.482Z",
+  "atualizado_em": "2026-12-20T11:08:32.850Z",
+  "ultima_execucao": "2026-12-20T10:57:15.532Z",
   "uf": "RN",
   "casa": "cm-alexandria",
   "orgao": "Câmara Municipal de Alexandria",
   "host": "sapl.alexandria.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-20"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alexandria (API REST pública)",
       "url": "https://sapl.alexandria.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Alexandria",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-20"
     }
   ],
   "robots": {
-    "sapl.alexandria.rn.leg.br": null
+    "sapl.alexandria.rn.leg.br": {
+      "lido_em": "2026-12-20T10:57:15.532Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 505,
+    "proposicoes": 506,
     "normas": 211,
     "sessoes": 49,
     "itens_pauta": 89,
@@ -154,15 +161,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 524,
+            "hi": 525,
             "lo": 3,
-            "n": 505,
+            "n": 506,
             "lo_data": "2021-02-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 505
+        "total_fonte": 506
       },
       "normajuridica": {
         "faixas": [
@@ -195,7 +202,7 @@
       "legislaturas": "2026-12-08T06:20:20.829Z",
       "tipos_resultado": "2026-12-16T01:32:37.231Z",
       "tipos_materia": "2026-12-16T23:50:47.937Z",
-      "mandatos": "2026-11-18T14:22:22.704Z",
+      "mandatos": "2026-12-20T11:08:32.849Z",
       "tipos_norma": "2026-11-20T00:08:09.095Z",
       "tipos_sessao": "2026-11-21T13:45:16.878Z",
       "partidos": "2026-11-23T16:18:44.291Z",
@@ -204,7 +211,7 @@
       "status_tramitacao": "2026-11-29T14:34:27.973Z",
       "autores": "2026-12-01T08:10:33.882Z"
     },
-    "ultima_requisicao": "2026-12-18T11:28:34.482Z",
+    "ultima_requisicao": "2026-12-20T11:08:26.540Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T11:29:05.507Z",
-  "ultima_execucao": "2026-12-18T11:28:34.475Z",
+  "atualizado_em": "2026-12-20T11:08:33.057Z",
+  "ultima_execucao": "2026-12-20T10:57:15.526Z",
   "uf": "ES",
   "casa": "cm-alegre",
   "orgao": "Câmara Municipal de Alegre",
   "host": "sapl.alegre.es.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-20"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alegre (API REST pública)",
       "url": "https://sapl.alegre.es.leg.br/api/",
       "orgao": "Câmara Municipal de Alegre",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-20"
     }
   ],
   "robots": {
-    "sapl.alegre.es.leg.br": null
+    "sapl.alegre.es.leg.br": {
+      "lido_em": "2026-12-20T10:57:15.526Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 477,
+    "proposicoes": 479,
     "normas": 350,
     "sessoes": 212,
     "itens_pauta": 318,
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1447,
+            "hi": 1449,
             "lo": 1041,
-            "n": 391,
+            "n": 393,
             "lo_data": "2024-01-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1292
+        "total_fonte": 1294
       },
       "normajuridica": {
         "faixas": [
@@ -196,7 +203,7 @@
       "legislaturas": "2026-12-08T06:27:25.305Z",
       "tipos_resultado": "2026-12-16T01:32:37.042Z",
       "tipos_materia": "2026-12-16T23:50:46.463Z",
-      "mandatos": "2026-11-18T14:30:32.643Z",
+      "mandatos": "2026-12-20T11:08:33.057Z",
       "tipos_norma": "2026-11-20T00:16:16.726Z",
       "tipos_sessao": "2026-11-21T13:53:24.398Z",
       "partidos": "2026-11-23T16:26:53.474Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-11-29T14:37:28.011Z",
       "autores": "2026-12-01T08:10:33.293Z"
     },
-    "ultima_requisicao": "2026-12-18T11:28:34.475Z",
+    "ultima_requisicao": "2026-12-20T11:08:26.527Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
