@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T21:23:48.076Z",
-  "ultima_execucao": "2026-12-18T21:23:20.256Z",
+  "atualizado_em": "2026-12-21T13:21:35.541Z",
+  "ultima_execucao": "2026-12-21T13:10:06.779Z",
   "uf": "SP",
   "casa": "cm-iguape",
   "orgao": "Câmara Municipal de Iguape",
   "host": "sapl.iguape.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Iguape (API REST pública)",
       "url": "https://sapl.iguape.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Iguape",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.iguape.sp.leg.br": null
+    "sapl.iguape.sp.leg.br": {
+      "lido_em": "2026-12-21T13:10:06.779Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 12,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 1187,
-    "normas": 311,
+    "proposicoes": 1202,
+    "normas": 312,
     "sessoes": 209,
-    "itens_pauta": 777,
+    "itens_pauta": 792,
     "votacoes": 20,
     "votacoes_por_situacao_dos_votos": {
       "coletados": 3,
@@ -129,15 +136,15 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 810,
+            "hi": 825,
             "lo": 30,
-            "n": 735,
+            "n": 750,
             "lo_data": "2020-05-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 751
+        "total_fonte": 766
       },
       "sessaoplenaria": {
         "faixas": [
@@ -155,28 +162,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5500,
+            "hi": 5515,
             "lo": 4324,
-            "n": 1167,
+            "n": 1182,
             "lo_data": "2024-05-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5465
+        "total_fonte": 5480
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2547,
+            "hi": 2548,
             "lo": 2234,
-            "n": 309,
+            "n": 310,
             "lo_data": "2016-11-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2502
+        "total_fonte": 2503
       },
       "tramitacao": {
         "faixas": [
@@ -197,7 +204,7 @@
       "tipos_resultado": "2026-12-12T09:11:57.717Z",
       "tipos_materia": "2026-12-13T20:14:37.809Z",
       "mandatos": "2026-12-15T13:44:22.783Z",
-      "tipos_norma": "2026-11-27T15:25:39.064Z",
+      "tipos_norma": "2026-12-21T13:21:35.541Z",
       "tipos_sessao": "2026-11-28T23:11:44.911Z",
       "partidos": "2026-11-30T17:14:38.942Z",
       "filiacoes": "2026-12-02T14:53:25.011Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-07T17:40:55.081Z",
       "autores": "2026-12-09T03:27:47.909Z"
     },
-    "ultima_requisicao": "2026-12-18T21:23:20.256Z",
+    "ultima_requisicao": "2026-12-21T13:21:21.901Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

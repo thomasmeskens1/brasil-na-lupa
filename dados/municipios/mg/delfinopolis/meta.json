@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T21:23:31.710Z",
-  "ultima_execucao": "2026-12-18T21:23:18.991Z",
+  "atualizado_em": "2026-12-21T13:19:29.077Z",
+  "ultima_execucao": "2026-12-21T13:10:05.221Z",
   "uf": "MG",
   "casa": "cm-delfinopolis",
   "orgao": "Câmara Municipal de Delfinópolis",
   "host": "sapl.delfinopolis.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Delfinópolis (API REST pública)",
       "url": "https://sapl.delfinopolis.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Delfinópolis",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.delfinopolis.mg.leg.br": null
+    "sapl.delfinopolis.mg.leg.br": {
+      "lido_em": "2026-12-21T13:10:05.221Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -78,40 +85,40 @@
     "normas": 0,
     "sessoes": 205,
     "itens_pauta": 632,
-    "votacoes": 428,
+    "votacoes": 432,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 227,
+      "coletados": 231,
       "inexistentes-na-fonte": 201
     },
-    "votos_individuais": 1871
+    "votos_individuais": 1903
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1063,
+            "hi": 1067,
             "lo": 620,
-            "n": 428,
+            "n": 432,
             "lo_data": "2023-12-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 994
+        "total_fonte": 998
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 5435,
+            "hi": 5467,
             "lo": 3406,
-            "n": 1871,
+            "n": 1903,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5069
+        "total_fonte": 5101
       },
       "ordemdia": {
         "faixas": [
@@ -196,9 +203,9 @@
       "filiacoes": "2026-12-09T03:25:43.588Z",
       "parlamentares": "2026-12-10T21:10:21.530Z",
       "status_tramitacao": "2026-12-14T23:02:11.398Z",
-      "autores": "2026-11-06T10:56:46.929Z"
+      "autores": "2026-12-21T13:19:29.076Z"
     },
-    "ultima_requisicao": "2026-12-18T21:23:18.991Z",
+    "ultima_requisicao": "2026-12-21T13:19:18.429Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-18T21:23:38.981Z",
-  "ultima_execucao": "2026-12-18T21:23:19.288Z",
+  "atualizado_em": "2026-12-21T13:29:33.965Z",
+  "ultima_execucao": "2026-12-21T13:10:05.633Z",
   "uf": "MG",
   "casa": "cm-dom-bosco",
   "orgao": "Câmara Municipal de Dom Bosco",
   "host": "sapl.dombosco.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-18"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Dom Bosco (API REST pública)",
       "url": "https://sapl.dombosco.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Dom Bosco",
-      "acessado_em": "2026-12-18"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.dombosco.mg.leg.br": null
+    "sapl.dombosco.mg.leg.br": {
+      "lido_em": "2026-12-21T13:10:05.633Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,16 +81,16 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 402,
+    "proposicoes": 405,
     "normas": 204,
     "sessoes": 197,
-    "itens_pauta": 493,
+    "itens_pauta": 498,
     "votacoes": 296,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 43,
-      "inexistentes-na-fonte": 249,
-      "nao-se-aplica": 1,
-      "coletados": 3
+      "em-coleta": 38,
+      "inexistentes-na-fonte": 252,
+      "coletados": 5,
+      "nao-se-aplica": 1
     },
     "votos_individuais": 79
   },
@@ -205,9 +212,9 @@
       "filiacoes": "2026-12-09T03:35:52.094Z",
       "parlamentares": "2026-12-10T21:19:34.860Z",
       "status_tramitacao": "2026-12-12T09:19:59.872Z",
-      "autores": "2026-11-06T10:56:47.942Z"
+      "autores": "2026-12-21T13:29:33.965Z"
     },
-    "ultima_requisicao": "2026-12-18T21:23:19.288Z",
+    "ultima_requisicao": "2026-12-21T13:29:29.904Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
