@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-20T10:57:32.914Z",
-  "ultima_execucao": "2026-12-20T10:57:16.464Z",
+  "atualizado_em": "2026-12-22T12:59:35.504Z",
+  "ultima_execucao": "2026-12-22T12:49:14.350Z",
   "uf": "MT",
   "casa": "cm-comodoro",
   "orgao": "Câmara Municipal de Comodoro",
   "host": "sapl.comodoro.mt.leg.br",
   "periodo": {
     "inicio": "2025-02-01",
-    "fim": "2026-12-20"
+    "fim": "2026-12-22"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Comodoro (API REST pública)",
       "url": "https://sapl.comodoro.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Comodoro",
-      "acessado_em": "2026-12-20"
+      "acessado_em": "2026-12-22"
     }
   ],
   "robots": {
-    "sapl.comodoro.mt.leg.br": null
+    "sapl.comodoro.mt.leg.br": {
+      "lido_em": "2026-12-22T12:49:14.350Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -186,7 +193,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-16T23:49:56.426Z",
-      "tipos_resultado": "2026-12-06T23:56:38.075Z",
+      "tipos_resultado": "2026-12-22T12:59:35.504Z",
       "tipos_materia": "2026-12-06T23:57:36.444Z",
       "mandatos": "2026-12-06T23:58:35.916Z",
       "tipos_norma": "2026-12-07T00:07:46.937Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-07T00:12:50.586Z",
       "autores": "2026-12-07T00:13:52.532Z"
     },
-    "ultima_requisicao": "2026-12-20T10:57:16.464Z",
+    "ultima_requisicao": "2026-12-22T12:59:26.235Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

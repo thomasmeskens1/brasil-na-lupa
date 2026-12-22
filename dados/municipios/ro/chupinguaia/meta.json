@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-20T10:57:34.035Z",
-  "ultima_execucao": "2026-12-20T10:57:16.376Z",
+  "atualizado_em": "2026-12-22T13:08:38.828Z",
+  "ultima_execucao": "2026-12-22T12:49:14.223Z",
   "uf": "RO",
   "casa": "cm-chupinguaia",
   "orgao": "Câmara Municipal de Chupinguaia",
   "host": "sapl.chupinguaia.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-20"
+    "fim": "2026-12-22"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Chupinguaia (API REST pública)",
       "url": "https://sapl.chupinguaia.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Chupinguaia",
-      "acessado_em": "2026-12-20"
+      "acessado_em": "2026-12-22"
     }
   ],
   "robots": {
-    "sapl.chupinguaia.ro.leg.br": null
+    "sapl.chupinguaia.ro.leg.br": {
+      "lido_em": "2026-12-22T12:49:14.223Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 510,
-    "normas": 398,
-    "sessoes": 200,
-    "itens_pauta": 788,
+    "proposicoes": 521,
+    "normas": 401,
+    "sessoes": 202,
+    "itens_pauta": 792,
     "votacoes": 351,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 10,
@@ -130,72 +137,72 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 438,
+            "hi": 442,
             "lo": 1,
-            "n": 400,
+            "n": 404,
             "lo_data": "2019-10-21"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 399
+        "total_fonte": 403
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 321,
+            "hi": 324,
             "lo": 114,
-            "n": 200,
+            "n": 202,
             "lo_data": "2022-01-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 312
+        "total_fonte": 314
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1087,
+            "hi": 1090,
             "lo": 590,
-            "n": 486,
+            "n": 489,
             "lo_data": "2024-03-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1065
+        "total_fonte": 1068
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 2738,
+            "hi": 2741,
             "lo": 2344,
-            "n": 393,
+            "n": 396,
             "lo_data": "2011-03-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2668
+        "total_fonte": 2671
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 991,
+            "hi": 1003,
             "lo": 2,
-            "n": 920,
+            "n": 932,
             "lo_data": "2019-10-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 920
+        "total_fonte": 932
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-16T23:59:00.367Z",
-      "tipos_resultado": "2026-12-06T23:56:33.476Z",
+      "tipos_resultado": "2026-12-22T13:08:38.828Z",
       "tipos_materia": "2026-12-06T23:57:34.417Z",
       "mandatos": "2026-12-06T23:58:34.905Z",
       "tipos_norma": "2026-12-07T00:07:43.533Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-07T00:12:49.118Z",
       "autores": "2026-12-07T00:13:50.571Z"
     },
-    "ultima_requisicao": "2026-12-20T10:57:16.376Z",
+    "ultima_requisicao": "2026-12-22T13:08:36.252Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T00:07:52.576Z",
-  "ultima_execucao": "2026-12-21T23:53:37.853Z",
+  "atualizado_em": "2026-12-22T13:14:44.058Z",
+  "ultima_execucao": "2026-12-22T12:49:11.926Z",
   "uf": "PB",
   "casa": "cm-joao-pessoa",
   "orgao": "Câmara Municipal de João Pessoa",
   "host": "sapl.joaopessoa.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-21"
+    "fim": "2026-12-22"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,24 +15,39 @@
       "titulo": "SAPL — Câmara Municipal de João Pessoa (API REST pública)",
       "url": "https://sapl.joaopessoa.pb.leg.br/api/",
       "orgao": "Câmara Municipal de João Pessoa",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-22"
     }
   ],
   "robots": {
     "sapl.joaopessoa.pb.leg.br": {
-      "lido_em": "2026-12-21T23:53:37.853Z",
-      "status": 200,
-      "crawl_delay_s": 60,
+      "lido_em": "2026-12-22T12:49:11.927Z",
+      "status": 404,
+      "crawl_delay_s": null,
       "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
+      "disallow": []
     }
   },
   "execucao": {
-    "requisicoes": 15,
-    "falhas": []
+    "requisicoes": 24,
+    "falhas": [
+      "fluxo-ordemdia: HTTP 503 em /api/sessao/ordemdia/?o=-id&page=1&page_size=1000",
+      "rev-materialegislativa: HTTP 503 em /api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "tab-filiacoes: HTTP 503 em /api/parlamentares/filiacao/?page=2&page_size=1000",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 502",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: The operation was aborted due to timeout",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 502",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 503",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 503",
+      "/api/parlamentares/filiacao/?page=2&page_size=1000: HTTP 503",
+      "/api/parlamentares/filiacao/?page=2&page_size=1000: HTTP 503",
+      "/api/parlamentares/filiacao/?page=2&page_size=1000: HTTP 503"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -82,7 +97,7 @@
     "parlamentares": 39,
     "parlamentares_em_exercicio": 32,
     "proposicoes": 26260,
-    "normas": 1232,
+    "normas": 1234,
     "sessoes": 626,
     "itens_pauta": 37443,
     "votacoes": 6070,
@@ -213,7 +228,7 @@
       "status_tramitacao": "2026-12-15T13:45:20.890Z",
       "autores": "2026-12-16T01:39:30.784Z"
     },
-    "ultima_requisicao": "2026-12-22T00:07:51.909Z",
+    "ultima_requisicao": "2026-12-22T13:14:42.748Z",
     "pendencias_inexistentes": [
       "materia-22566",
       "materia-179997"

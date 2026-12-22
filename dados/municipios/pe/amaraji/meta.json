@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-20T10:57:40.079Z",
-  "ultima_execucao": "2026-12-20T10:57:15.834Z",
+  "atualizado_em": "2026-12-22T13:00:32.327Z",
+  "ultima_execucao": "2026-12-22T12:49:13.490Z",
   "uf": "PE",
   "casa": "cm-amaraji",
   "orgao": "Câmara Municipal de Amaraji",
   "host": "sapl.amaraji.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-20"
+    "fim": "2026-12-22"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Amaraji (API REST pública)",
       "url": "https://sapl.amaraji.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Amaraji",
-      "acessado_em": "2026-12-20"
+      "acessado_em": "2026-12-22"
     }
   ],
   "robots": {
-    "sapl.amaraji.pe.leg.br": null
+    "sapl.amaraji.pe.leg.br": {
+      "lido_em": "2026-12-22T12:49:13.490Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 520,
+    "proposicoes": 529,
     "normas": 47,
-    "sessoes": 68,
-    "itens_pauta": 547,
+    "sessoes": 70,
+    "itens_pauta": 555,
     "votacoes": 380,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 24,
@@ -116,54 +123,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 333,
+            "hi": 335,
             "lo": 1,
-            "n": 311,
+            "n": 313,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 311
+        "total_fonte": 313
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 263,
+            "hi": 270,
             "lo": 1,
-            "n": 236,
+            "n": 242,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 236
+        "total_fonte": 242
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 72,
+            "hi": 74,
             "lo": 1,
-            "n": 68,
+            "n": 70,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 68
+        "total_fonte": 70
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 622,
+            "hi": 632,
             "lo": 92,
-            "n": 519,
+            "n": 528,
             "lo_data": "2021-05-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 608
+        "total_fonte": 617
       },
       "normajuridica": {
         "faixas": [
@@ -181,19 +188,19 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 860,
+            "hi": 882,
             "lo": 1,
-            "n": 830,
+            "n": 848,
             "lo_data": "2024-11-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 830
+        "total_fonte": 848
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-13T23:08:10.815Z",
+      "legislaturas": "2026-12-22T13:00:32.326Z",
       "tipos_resultado": "2026-11-15T13:00:54.191Z",
       "tipos_materia": "2026-11-17T01:20:10.930Z",
       "mandatos": "2026-11-18T14:22:24.691Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-08T06:21:24.325Z",
       "autores": "2026-12-16T23:50:50.203Z"
     },
-    "ultima_requisicao": "2026-12-20T10:57:15.834Z",
+    "ultima_requisicao": "2026-12-22T13:00:26.414Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-20T10:57:34.198Z",
-  "ultima_execucao": "2026-12-20T10:57:16.348Z",
+  "atualizado_em": "2026-12-22T13:08:39.676Z",
+  "ultima_execucao": "2026-12-22T12:49:14.189Z",
   "uf": "PR",
   "casa": "cm-chopinzinho",
   "orgao": "Câmara Municipal de Chopinzinho",
   "host": "sapl.chopinzinho.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-20"
+    "fim": "2026-12-22"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Chopinzinho (API REST pública)",
       "url": "https://sapl.chopinzinho.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Chopinzinho",
-      "acessado_em": "2026-12-20"
+      "acessado_em": "2026-12-22"
     }
   ],
   "robots": {
-    "sapl.chopinzinho.pr.leg.br": null
+    "sapl.chopinzinho.pr.leg.br": {
+      "lido_em": "2026-12-22T12:49:14.189Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,13 +81,13 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1476,
+    "proposicoes": 1497,
     "normas": 391,
     "sessoes": 298,
-    "itens_pauta": 1959,
-    "votacoes": 653,
+    "itens_pauta": 1973,
+    "votacoes": 662,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 640,
+      "inexistentes-na-fonte": 649,
       "coletados": 5,
       "em-coleta": 8
     },
@@ -91,15 +98,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1840,
+            "hi": 1850,
             "lo": 1068,
-            "n": 645,
+            "n": 654,
             "lo_data": "2024-06-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1546
+        "total_fonte": 1555
       },
       "votoparlamentar": {
         "faixas": [
@@ -117,15 +124,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 3152,
+            "hi": 3166,
             "lo": 1888,
-            "n": 1186,
+            "n": 1200,
             "lo_data": "2024-11-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2937
+        "total_fonte": 2951
       },
       "expedientemateria": {
         "faixas": [
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 3274,
+            "hi": 3287,
             "lo": 1760,
-            "n": 1458,
+            "n": 1471,
             "lo_data": "2024-07-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3141
+        "total_fonte": 3154
       },
       "normajuridica": {
         "faixas": [
@@ -182,20 +189,20 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 13921,
+            "hi": 13951,
             "lo": 9514,
-            "n": 4138,
+            "n": 4165,
             "lo_data": "2024-12-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13101
+        "total_fonte": 13128
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-16T23:59:00.492Z",
-      "tipos_resultado": "2026-12-06T23:56:33.283Z",
+      "tipos_resultado": "2026-12-22T13:08:39.676Z",
       "tipos_materia": "2026-12-06T23:57:34.045Z",
       "mandatos": "2026-12-06T23:58:34.329Z",
       "tipos_norma": "2026-12-07T00:07:43.140Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-07T00:13:49.883Z",
       "autores": "2026-12-07T00:14:50.455Z"
     },
-    "ultima_requisicao": "2026-12-20T10:57:16.348Z",
+    "ultima_requisicao": "2026-12-22T13:08:36.251Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
