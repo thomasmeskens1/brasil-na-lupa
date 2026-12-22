@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-19T20:39:15.905Z",
-  "ultima_execucao": "2026-12-19T20:38:51.342Z",
+  "atualizado_em": "2026-12-22T00:03:07.255Z",
+  "ultima_execucao": "2026-12-21T23:53:42.284Z",
   "uf": "PB",
   "casa": "cm-santa-helena",
   "orgao": "Câmara Municipal de Santa Helena",
   "host": "sapl.santahelena.pb.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-19"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Helena (API REST pública)",
       "url": "https://sapl.santahelena.pb.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Helena",
-      "acessado_em": "2026-12-19"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.santahelena.pb.leg.br": null
+    "sapl.santahelena.pb.leg.br": {
+      "lido_em": "2026-12-21T23:53:42.284Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -188,7 +195,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-12T21:02:15.083Z",
       "tipos_resultado": "2026-12-14T07:26:39.626Z",
-      "tipos_materia": "2026-11-28T00:54:56.649Z",
+      "tipos_materia": "2026-12-22T00:03:07.254Z",
       "mandatos": "2026-11-29T14:32:20.778Z",
       "tipos_norma": "2026-12-01T08:08:31.343Z",
       "tipos_sessao": "2026-12-03T05:20:31.746Z",
@@ -198,7 +205,7 @@
       "status_tramitacao": "2026-12-09T19:24:31.394Z",
       "autores": "2026-12-11T08:53:47.404Z"
     },
-    "ultima_requisicao": "2026-12-19T20:38:51.342Z",
+    "ultima_requisicao": "2026-12-22T00:02:54.755Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

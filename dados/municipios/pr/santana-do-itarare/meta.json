@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-19T20:39:20.208Z",
-  "ultima_execucao": "2026-12-19T20:38:51.793Z",
+  "atualizado_em": "2026-12-22T00:13:13.665Z",
+  "ultima_execucao": "2026-12-21T23:53:42.734Z",
   "uf": "PR",
   "casa": "cm-santana-do-itarare",
   "orgao": "Câmara Municipal de Santana do Itararé",
   "host": "sapl.santanadoitarare.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-19"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santana do Itararé (API REST pública)",
       "url": "https://sapl.santanadoitarare.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Santana do Itararé",
-      "acessado_em": "2026-12-19"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.santanadoitarare.pr.leg.br": null
+    "sapl.santanadoitarare.pr.leg.br": {
+      "lido_em": "2026-12-21T23:53:42.734Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 973,
+    "proposicoes": 984,
     "normas": 486,
     "sessoes": 205,
     "itens_pauta": 780,
@@ -157,15 +164,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2756,
+            "hi": 2759,
             "lo": 1879,
-            "n": 853,
+            "n": 856,
             "lo_data": "2024-04-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2638
+        "total_fonte": 2641
       },
       "normajuridica": {
         "faixas": [
@@ -198,7 +205,7 @@
       "legislaturas": "2026-12-09T19:34:43.354Z",
       "tipos_resultado": "2026-12-11T09:03:55.404Z",
       "tipos_materia": "2026-12-16T01:40:39.292Z",
-      "mandatos": "2026-11-26T15:46:36.630Z",
+      "mandatos": "2026-12-22T00:13:13.665Z",
       "tipos_norma": "2026-11-28T01:05:07.618Z",
       "tipos_sessao": "2026-11-29T14:42:30.643Z",
       "partidos": "2026-12-01T08:18:36.534Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-06T15:09:23.990Z",
       "autores": "2026-12-08T06:29:21.325Z"
     },
-    "ultima_requisicao": "2026-12-19T20:38:51.793Z",
+    "ultima_requisicao": "2026-12-22T00:13:05.803Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

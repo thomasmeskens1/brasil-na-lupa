@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-19T20:39:14.733Z",
-  "ultima_execucao": "2026-12-19T20:38:51.423Z",
+  "atualizado_em": "2026-12-22T00:03:07.074Z",
+  "ultima_execucao": "2026-12-21T23:53:42.366Z",
   "uf": "MG",
   "casa": "cm-santa-margarida",
   "orgao": "Câmara Municipal de Santa Margarida",
   "host": "sapl.santamargarida.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-02",
-    "fim": "2026-12-19"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Margarida (API REST pública)",
       "url": "https://sapl.santamargarida.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Margarida",
-      "acessado_em": "2026-12-19"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.santamargarida.mg.leg.br": null
+    "sapl.santamargarida.mg.leg.br": {
+      "lido_em": "2026-12-21T23:53:42.366Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 430,
+    "proposicoes": 437,
     "normas": 0,
-    "sessoes": 121,
-    "itens_pauta": 890,
+    "sessoes": 122,
+    "itens_pauta": 908,
     "votacoes": 405,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 153,
@@ -116,54 +123,54 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 911,
+            "hi": 922,
             "lo": 432,
-            "n": 432,
+            "n": 443,
             "lo_data": "2024-02-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 755
+        "total_fonte": 766
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 593,
+            "hi": 600,
             "lo": 159,
-            "n": 428,
+            "n": 435,
             "lo_data": "2022-10-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 561
+        "total_fonte": 568
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 146,
+            "hi": 147,
             "lo": 15,
-            "n": 121,
+            "n": 122,
             "lo_data": "2021-09-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 121
+        "total_fonte": 122
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 643,
+            "hi": 650,
             "lo": 200,
-            "n": 430,
+            "n": 437,
             "lo_data": "2023-02-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 614
+        "total_fonte": 621
       },
       "normajuridica": {
         "faixas": [],
@@ -188,7 +195,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-12T21:02:15.249Z",
       "tipos_resultado": "2026-12-14T07:26:39.174Z",
-      "tipos_materia": "2026-11-28T01:00:58.714Z",
+      "tipos_materia": "2026-12-22T00:03:07.074Z",
       "mandatos": "2026-11-29T14:32:21.872Z",
       "tipos_norma": "2026-12-01T08:08:30.268Z",
       "tipos_sessao": "2026-12-03T05:20:30.828Z",
@@ -198,7 +205,7 @@
       "status_tramitacao": "2026-12-09T19:24:34.534Z",
       "autores": "2026-12-11T08:53:47.153Z"
     },
-    "ultima_requisicao": "2026-12-19T20:38:51.423Z",
+    "ultima_requisicao": "2026-12-22T00:02:54.756Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

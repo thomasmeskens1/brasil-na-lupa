@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-19T20:39:07.439Z",
-  "ultima_execucao": "2026-12-19T20:38:50.997Z",
+  "atualizado_em": "2026-12-22T00:04:58.783Z",
+  "ultima_execucao": "2026-12-21T23:53:41.941Z",
   "uf": "MG",
   "casa": "cm-santa-barbara",
   "orgao": "Câmara Municipal de Santa Bárbara",
   "host": "sapl.santabarbara.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-19"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Bárbara (API REST pública)",
       "url": "https://sapl.santabarbara.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Bárbara",
-      "acessado_em": "2026-12-19"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.santabarbara.mg.leg.br": null
+    "sapl.santabarbara.mg.leg.br": {
+      "lido_em": "2026-12-21T23:53:41.941Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-14T07:28:34.515Z",
-      "tipos_resultado": "2026-11-28T00:56:53.401Z",
+      "tipos_resultado": "2026-12-22T00:04:58.782Z",
       "tipos_materia": "2026-11-29T14:34:18.157Z",
       "mandatos": "2026-12-01T08:10:21.838Z",
       "tipos_norma": "2026-12-03T05:22:24.880Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-11T08:55:42.113Z",
       "autores": "2026-12-12T21:04:12.960Z"
     },
-    "ultima_requisicao": "2026-12-19T20:38:50.997Z",
+    "ultima_requisicao": "2026-12-22T00:04:56.916Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

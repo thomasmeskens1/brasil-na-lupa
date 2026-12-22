@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-19T20:39:16.195Z",
-  "ultima_execucao": "2026-12-19T20:38:51.704Z",
+  "atualizado_em": "2026-12-22T00:13:11.817Z",
+  "ultima_execucao": "2026-12-21T23:53:42.644Z",
   "uf": "AP",
   "casa": "cm-santana",
   "orgao": "Câmara Municipal de Santana",
   "host": "sapl.santana.ap.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-19"
+    "fim": "2026-12-21"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santana (API REST pública)",
       "url": "https://sapl.santana.ap.leg.br/api/",
       "orgao": "Câmara Municipal de Santana",
-      "acessado_em": "2026-12-19"
+      "acessado_em": "2026-12-21"
     }
   ],
   "robots": {
-    "sapl.santana.ap.leg.br": null
+    "sapl.santana.ap.leg.br": {
+      "lido_em": "2026-12-21T23:53:42.644Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,45 +81,45 @@
   "contagens": {
     "parlamentares": 18,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 5315,
-    "normas": 322,
+    "proposicoes": 5326,
+    "normas": 323,
     "sessoes": 304,
     "itens_pauta": 9872,
-    "votacoes": 4117,
+    "votacoes": 4164,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 76,
-      "inexistentes-na-fonte": 3725,
-      "coletados": 316
+      "inexistentes-na-fonte": 3763,
+      "coletados": 325
     },
-    "votos_individuais": 3847
+    "votos_individuais": 3928
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 9411,
+            "hi": 9458,
             "lo": 5266,
-            "n": 4103,
+            "n": 4150,
             "lo_data": "2024-11-18"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 9276
+        "total_fonte": 9323
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 4090,
+            "hi": 4171,
             "lo": 47,
-            "n": 3847,
+            "n": 3928,
             "lo_data": "2021-02-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3878
+        "total_fonte": 3959
       },
       "ordemdia": {
         "faixas": [
@@ -156,28 +163,28 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 13291,
+            "hi": 13294,
             "lo": 8045,
-            "n": 5235,
+            "n": 5238,
             "lo_data": "2024-11-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13168
+        "total_fonte": 13171
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1651,
+            "hi": 1652,
             "lo": 1345,
-            "n": 301,
+            "n": 302,
             "lo_data": "2024-04-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1608
+        "total_fonte": 1609
       },
       "tramitacao": {
         "faixas": [
@@ -197,7 +204,7 @@
       "legislaturas": "2026-12-11T09:03:53.547Z",
       "tipos_resultado": "2026-12-14T07:36:44.121Z",
       "tipos_materia": "2026-12-16T01:40:39.677Z",
-      "mandatos": "2026-11-28T01:05:02.375Z",
+      "mandatos": "2026-12-22T00:13:11.817Z",
       "tipos_norma": "2026-11-29T14:42:30.448Z",
       "tipos_sessao": "2026-12-01T08:18:36.811Z",
       "partidos": "2026-12-03T05:31:39.370Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-08T06:29:21.485Z",
       "autores": "2026-12-09T19:34:44.064Z"
     },
-    "ultima_requisicao": "2026-12-19T20:38:51.704Z",
+    "ultima_requisicao": "2026-12-22T00:13:05.802Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
