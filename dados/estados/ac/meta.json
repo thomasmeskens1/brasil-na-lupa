@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T20:47:18.198Z",
-  "ultima_execucao": "2026-12-22T20:47:07.768Z",
+  "atualizado_em": "2026-12-23T20:13:45.538Z",
+  "ultima_execucao": "2026-12-23T20:02:33.139Z",
   "uf": "AC",
   "casa": "aleac",
   "orgao": "Assembleia Legislativa do Estado do Acre (ALEAC)",
   "host": "sapl.al.ac.leg.br",
   "periodo": {
     "inicio": "2023-02-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Assembleia Legislativa do Estado do Acre (ALEAC) (API REST pública)",
       "url": "https://sapl.al.ac.leg.br/api/",
       "orgao": "Assembleia Legislativa do Estado do Acre (ALEAC)",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.al.ac.leg.br": null
+    "sapl.al.ac.leg.br": {
+      "lido_em": "2026-12-23T20:02:33.140Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -200,13 +207,13 @@
       "mandatos": "2026-12-18T19:11:15.085Z",
       "tipos_norma": "2026-12-19T18:42:16.310Z",
       "tipos_sessao": "2026-12-20T18:40:28.337Z",
-      "partidos": "2026-12-11T07:32:50.425Z",
+      "partidos": "2026-12-23T20:13:45.537Z",
       "filiacoes": "2026-12-12T07:22:44.644Z",
       "parlamentares": "2026-12-13T05:53:10.095Z",
       "status_tramitacao": "2026-12-14T05:20:20.937Z",
       "autores": "2026-12-15T11:44:18.116Z"
     },
-    "ultima_requisicao": "2026-12-22T20:47:07.768Z",
+    "ultima_requisicao": "2026-12-23T20:13:44.144Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
