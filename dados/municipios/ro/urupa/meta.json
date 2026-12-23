@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:28.487Z",
-  "ultima_execucao": "2026-12-22T12:49:14.563Z",
+  "atualizado_em": "2026-12-23T22:31:30.727Z",
+  "ultima_execucao": "2026-12-23T22:20:06.490Z",
   "uf": "RO",
   "casa": "cm-urupa",
   "orgao": "Câmara Municipal de Urupá",
   "host": "sapl.urupa.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Urupá (API REST pública)",
       "url": "https://sapl.urupa.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Urupá",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.urupa.ro.leg.br": null
+    "sapl.urupa.ro.leg.br": {
+      "lido_em": "2026-12-23T22:20:06.490Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,13 +81,13 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 445,
-    "normas": 307,
-    "sessoes": 223,
-    "itens_pauta": 443,
-    "votacoes": 173,
+    "proposicoes": 446,
+    "normas": 310,
+    "sessoes": 225,
+    "itens_pauta": 444,
+    "votacoes": 174,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 168,
+      "inexistentes-na-fonte": 169,
       "coletados": 4,
       "nao-se-aplica": 1
     },
@@ -91,15 +98,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 178,
+            "hi": 179,
             "lo": 1,
-            "n": 173,
+            "n": 174,
             "lo_data": "2019-10-31"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 173
+        "total_fonte": 174
       },
       "votoparlamentar": {
         "faixas": [
@@ -117,15 +124,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 537,
+            "hi": 538,
             "lo": 174,
-            "n": 318,
+            "n": 319,
             "lo_data": "2021-03-01"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 482
+        "total_fonte": 483
       },
       "expedientemateria": {
         "faixas": [
@@ -143,41 +150,41 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 342,
+            "hi": 345,
             "lo": 122,
-            "n": 204,
+            "n": 206,
             "lo_data": "2021-09-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 314
+        "total_fonte": 316
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1584,
+            "hi": 1585,
             "lo": 1153,
-            "n": 403,
+            "n": 404,
             "lo_data": "2022-06-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1540
+        "total_fonte": 1541
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 982,
+            "hi": 985,
             "lo": 671,
-            "n": 305,
+            "n": 308,
             "lo_data": "2022-08-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 954
+        "total_fonte": 957
       },
       "tramitacao": {
         "faixas": [
@@ -196,7 +203,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-13T07:20:33.331Z",
       "tipos_resultado": "2026-12-16T23:50:56.169Z",
-      "tipos_materia": "2026-11-18T14:30:34.776Z",
+      "tipos_materia": "2026-12-23T22:31:30.726Z",
       "mandatos": "2026-11-21T13:53:26.416Z",
       "tipos_norma": "2026-11-23T16:26:56.360Z",
       "tipos_sessao": "2026-11-28T01:05:12.566Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:23:16.122Z",
       "autores": "2026-12-11T22:17:02.894Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:14.563Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.965Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

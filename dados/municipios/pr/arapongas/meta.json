@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:35.638Z",
-  "ultima_execucao": "2026-12-22T12:49:15.602Z",
+  "atualizado_em": "2026-12-23T22:39:38.300Z",
+  "ultima_execucao": "2026-12-23T22:20:07.762Z",
   "uf": "PR",
   "casa": "cm-arapongas",
   "orgao": "Câmara Municipal de Arapongas",
   "host": "sapl.arapongas.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Arapongas (API REST pública)",
       "url": "https://sapl.arapongas.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Arapongas",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.arapongas.pr.leg.br": null
+    "sapl.arapongas.pr.leg.br": {
+      "lido_em": "2026-12-23T22:20:07.762Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 16,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 2716,
-    "normas": 795,
-    "sessoes": 305,
-    "itens_pauta": 2287,
+    "proposicoes": 2720,
+    "normas": 803,
+    "sessoes": 306,
+    "itens_pauta": 2298,
     "votacoes": 697,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 675,
-      "em-coleta": 22
+      "inexistentes-na-fonte": 683,
+      "em-coleta": 14
     },
     "votos_individuais": 15
   },
@@ -116,15 +123,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 3742,
+            "hi": 3745,
             "lo": 2911,
-            "n": 810,
+            "n": 813,
             "lo_data": "2024-04-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3609
+        "total_fonte": 3612
       },
       "expedientemateria": {
         "faixas": [
@@ -142,59 +149,59 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 669,
+            "hi": 670,
             "lo": 362,
-            "n": 305,
+            "n": 306,
             "lo_data": "2022-08-15"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 657
+        "total_fonte": 658
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 10521,
+            "hi": 10525,
             "lo": 7913,
-            "n": 2594,
+            "n": 2598,
             "lo_data": "2024-11-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10268
+        "total_fonte": 10272
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 6231,
+            "hi": 6239,
             "lo": 5435,
-            "n": 795,
+            "n": 803,
             "lo_data": "1971-10-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 6201
+        "total_fonte": 6209
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 39015,
+            "hi": 39039,
             "lo": 29425,
-            "n": 9417,
+            "n": 9441,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 35201
+        "total_fonte": 35225
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-17T12:07:27.313Z",
-      "tipos_resultado": "2026-11-29T23:46:01.403Z",
+      "tipos_resultado": "2026-12-23T22:39:38.300Z",
       "tipos_materia": "2026-12-02T00:19:47.607Z",
       "mandatos": "2026-12-03T19:27:56.470Z",
       "tipos_norma": "2026-12-05T15:01:24.592Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-14T23:12:07.224Z",
       "autores": "2026-12-16T08:32:50.058Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:15.602Z",
+    "ultima_requisicao": "2026-12-23T22:39:33.242Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

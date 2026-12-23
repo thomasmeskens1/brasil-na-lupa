@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:44.543Z",
-  "ultima_execucao": "2026-12-22T12:49:16.468Z",
+  "atualizado_em": "2026-12-23T22:34:35.318Z",
+  "ultima_execucao": "2026-12-23T22:20:08.779Z",
   "uf": "SP",
   "casa": "cm-barrinha",
   "orgao": "Câmara Municipal de Barrinha",
   "host": "sapl.barrinha.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Barrinha (API REST pública)",
       "url": "https://sapl.barrinha.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Barrinha",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.barrinha.sp.leg.br": null
+    "sapl.barrinha.sp.leg.br": {
+      "lido_em": "2026-12-23T22:20:08.779Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 15,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,12 +83,12 @@
     "parlamentares_em_exercicio": 11,
     "proposicoes": 1754,
     "normas": 305,
-    "sessoes": 205,
-    "itens_pauta": 2020,
+    "sessoes": 206,
+    "itens_pauta": 2022,
     "votacoes": 533,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 440,
-      "em-coleta": 6,
+      "inexistentes-na-fonte": 442,
+      "em-coleta": 4,
       "coletados": 87
     },
     "votos_individuais": 939
@@ -199,14 +206,14 @@
       "tipos_materia": "2026-12-17T12:07:30.438Z",
       "mandatos": "2026-12-18T21:42:44.931Z",
       "tipos_norma": "2026-12-21T13:29:31.709Z",
-      "tipos_sessao": "2026-12-02T00:19:51.607Z",
+      "tipos_sessao": "2026-12-23T22:34:35.318Z",
       "partidos": "2026-12-03T19:27:57.812Z",
       "filiacoes": "2026-12-05T15:01:28.013Z",
       "parlamentares": "2026-12-08T17:29:37.218Z",
       "status_tramitacao": "2026-12-10T07:31:32.665Z",
       "autores": "2026-12-11T22:25:16.689Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:16.468Z",
+    "ultima_requisicao": "2026-12-23T22:34:28.246Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

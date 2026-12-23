@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:36.120Z",
-  "ultima_execucao": "2026-12-22T12:49:15.665Z",
+  "atualizado_em": "2026-12-23T22:31:35.965Z",
+  "ultima_execucao": "2026-12-23T22:20:07.839Z",
   "uf": "PR",
   "casa": "cm-araruna",
   "orgao": "Câmara Municipal de Araruna",
   "host": "sapl.araruna.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araruna (API REST pública)",
       "url": "https://sapl.araruna.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Araruna",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.araruna.pr.leg.br": null
+    "sapl.araruna.pr.leg.br": {
+      "lido_em": "2026-12-23T22:20:07.839Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-16T08:24:43.060Z",
       "tipos_resultado": "2026-12-17T11:59:17.283Z",
-      "tipos_materia": "2026-11-29T23:35:51.242Z",
+      "tipos_materia": "2026-12-23T22:31:35.965Z",
       "mandatos": "2026-12-02T00:11:39.435Z",
       "tipos_norma": "2026-12-03T19:19:45.652Z",
       "tipos_sessao": "2026-12-05T14:53:19.381Z",
@@ -204,7 +211,7 @@
       "status_tramitacao": "2026-12-11T22:17:05.690Z",
       "autores": "2026-12-14T23:03:58.564Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:15.665Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.978Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

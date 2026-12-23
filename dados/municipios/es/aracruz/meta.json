@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:33.678Z",
-  "ultima_execucao": "2026-12-22T12:49:15.481Z",
+  "atualizado_em": "2026-12-23T22:31:35.126Z",
+  "ultima_execucao": "2026-12-23T22:20:07.500Z",
   "uf": "ES",
   "casa": "cm-aracruz",
   "orgao": "Câmara Municipal de Aracruz",
   "host": "sapl.aracruz.es.leg.br",
   "periodo": {
     "inicio": null,
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Aracruz (API REST pública)",
       "url": "https://sapl.aracruz.es.leg.br/api/",
       "orgao": "Câmara Municipal de Aracruz",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.aracruz.es.leg.br": null
+    "sapl.aracruz.es.leg.br": {
+      "lido_em": "2026-12-23T22:20:07.500Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-16T08:24:41.519Z",
       "tipos_resultado": "2026-12-16T23:50:59.998Z",
-      "tipos_materia": "2026-12-02T00:11:38.239Z",
+      "tipos_materia": "2026-12-23T22:31:35.125Z",
       "tipos_norma": "2026-12-03T19:19:45.444Z",
       "tipos_sessao": "2026-12-05T14:53:18.592Z",
       "partidos": "2026-12-07T00:05:54.232Z",
@@ -203,7 +210,7 @@
       "status_tramitacao": "2026-12-11T22:17:04.544Z",
       "autores": "2026-12-14T23:03:57.377Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:15.481Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.976Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:31.120Z",
-  "ultima_execucao": "2026-12-22T12:49:14.888Z",
+  "atualizado_em": "2026-12-23T22:31:32.346Z",
+  "ultima_execucao": "2026-12-23T22:20:06.794Z",
   "uf": "MA",
   "casa": "cm-vila-nova-dos-martirios",
   "orgao": "Câmara Municipal de Vila Nova dos Martírios",
   "host": "sapl.vilanovadosmartirios.ma.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Vila Nova dos Martírios (API REST pública)",
       "url": "https://sapl.vilanovadosmartirios.ma.leg.br/api/",
       "orgao": "Câmara Municipal de Vila Nova dos Martírios",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.vilanovadosmartirios.ma.leg.br": null
+    "sapl.vilanovadosmartirios.ma.leg.br": {
+      "lido_em": "2026-12-23T22:20:06.794Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,7 +82,7 @@
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
     "proposicoes": 720,
-    "normas": 287,
+    "normas": 289,
     "sessoes": 93,
     "itens_pauta": 508,
     "votacoes": 338,
@@ -168,15 +175,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 288,
+            "hi": 290,
             "lo": 1,
-            "n": 287,
+            "n": 289,
             "lo_data": "1997-01-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 287
+        "total_fonte": 289
       },
       "tramitacao": {
         "faixas": [
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-17T01:20:14.915Z",
+      "legislaturas": "2026-12-23T22:31:32.346Z",
       "tipos_resultado": "2026-11-21T13:45:22.513Z",
       "tipos_materia": "2026-12-03T19:20:51.581Z",
       "mandatos": "2026-12-05T14:53:14.190Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-14T23:03:54.067Z",
       "autores": "2026-12-16T23:50:58.776Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:14.888Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.970Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

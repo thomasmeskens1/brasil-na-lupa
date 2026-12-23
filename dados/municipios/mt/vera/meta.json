@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:30.548Z",
-  "ultima_execucao": "2026-12-22T12:49:14.846Z",
+  "atualizado_em": "2026-12-23T22:31:32.935Z",
+  "ultima_execucao": "2026-12-23T22:20:06.747Z",
   "uf": "MT",
   "casa": "cm-vera",
   "orgao": "Câmara Municipal de Vera",
   "host": "sapl.vera.mt.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Vera (API REST pública)",
       "url": "https://sapl.vera.mt.leg.br/api/",
       "orgao": "Câmara Municipal de Vera",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.vera.mt.leg.br": null
+    "sapl.vera.mt.leg.br": {
+      "lido_em": "2026-12-23T22:20:06.747Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,11 +83,11 @@
     "parlamentares_em_exercicio": 9,
     "proposicoes": 501,
     "normas": 277,
-    "sessoes": 128,
+    "sessoes": 129,
     "itens_pauta": 706,
-    "votacoes": 504,
+    "votacoes": 507,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 489,
+      "inexistentes-na-fonte": 492,
       "coletados": 12,
       "nao-se-aplica": 1,
       "em-coleta": 2
@@ -92,15 +99,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 547,
+            "hi": 550,
             "lo": 37,
-            "n": 502,
+            "n": 505,
             "lo_data": "2023-12-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 538
+        "total_fonte": 541
       },
       "votoparlamentar": {
         "faixas": [
@@ -144,15 +151,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 129,
+            "hi": 130,
             "lo": 1,
-            "n": 127,
+            "n": 128,
             "lo_data": "2023-10-23"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 127
+        "total_fonte": 128
       },
       "materialegislativa": {
         "faixas": [
@@ -183,21 +190,21 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 3217,
+            "hi": 3223,
             "lo": 923,
-            "n": 2240,
+            "n": 2246,
             "lo_data": "2024-11-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3149
+        "total_fonte": 3155
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-14T23:03:52.701Z",
       "tipos_resultado": "2026-12-16T23:50:57.133Z",
-      "tipos_materia": "2026-11-21T13:45:22.130Z",
+      "tipos_materia": "2026-12-23T22:31:32.935Z",
       "mandatos": "2026-11-23T16:18:49.899Z",
       "tipos_norma": "2026-12-03T19:19:42.237Z",
       "tipos_sessao": "2026-12-05T14:53:16.965Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-11T22:17:02.613Z",
       "autores": "2026-12-13T07:20:31.603Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:14.846Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.972Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:40.902Z",
-  "ultima_execucao": "2026-12-22T12:49:15.929Z",
+  "atualizado_em": "2026-12-23T22:31:36.484Z",
+  "ultima_execucao": "2026-12-23T22:20:08.158Z",
   "uf": "MG",
   "casa": "cm-arcos",
   "orgao": "Câmara Municipal de Arcos",
   "host": "sapl.arcos.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Arcos (API REST pública)",
       "url": "https://sapl.arcos.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Arcos",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.arcos.mg.leg.br": null
+    "sapl.arcos.mg.leg.br": {
+      "lido_em": "2026-12-23T22:20:08.158Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-17T11:59:18.487Z",
-      "tipos_resultado": "2026-11-29T23:35:51.837Z",
+      "tipos_resultado": "2026-12-23T22:31:36.482Z",
       "tipos_materia": "2026-12-02T00:11:40.428Z",
       "mandatos": "2026-12-03T19:19:46.123Z",
       "tipos_norma": "2026-12-05T14:53:19.980Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-14T23:03:58.790Z",
       "autores": "2026-12-16T08:25:45.032Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:15.929Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.979Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

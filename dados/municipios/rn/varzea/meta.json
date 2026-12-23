@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:45.059Z",
-  "ultima_execucao": "2026-12-22T12:49:14.816Z",
+  "atualizado_em": "2026-12-23T22:31:31.983Z",
+  "ultima_execucao": "2026-12-23T22:20:06.711Z",
   "uf": "RN",
   "casa": "cm-varzea",
   "orgao": "Câmara Municipal de Várzea",
   "host": "sapl.varzea.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Várzea (API REST pública)",
       "url": "https://sapl.varzea.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Várzea",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.varzea.rn.leg.br": null
+    "sapl.varzea.rn.leg.br": {
+      "lido_em": "2026-12-23T22:20:06.711Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-16T23:50:57.720Z",
-      "tipos_resultado": "2026-11-17T01:20:14.715Z",
+      "tipos_resultado": "2026-12-23T22:31:31.983Z",
       "tipos_materia": "2026-11-21T13:45:21.722Z",
       "mandatos": "2026-11-23T16:18:50.309Z",
       "tipos_norma": "2026-12-05T14:53:16.773Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-13T07:20:32.111Z",
       "autores": "2026-12-14T23:03:53.176Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:14.816Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.969Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

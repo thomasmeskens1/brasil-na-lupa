@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T12:49:35.097Z",
-  "ultima_execucao": "2026-12-22T12:49:15.556Z",
+  "atualizado_em": "2026-12-23T22:31:36.058Z",
+  "ultima_execucao": "2026-12-23T22:20:07.702Z",
   "uf": "MG",
   "casa": "cm-araguari",
   "orgao": "Câmara Municipal de Araguari",
   "host": "sapl.araguari.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-23"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araguari (API REST pública)",
       "url": "https://sapl.araguari.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Araguari",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-23"
     }
   ],
   "robots": {
-    "sapl.araguari.mg.leg.br": null
+    "sapl.araguari.mg.leg.br": {
+      "lido_em": "2026-12-23T22:20:07.703Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 20,
     "parlamentares_em_exercicio": 16,
-    "proposicoes": 8223,
+    "proposicoes": 8233,
     "normas": 150,
     "sessoes": 300,
     "itens_pauta": 885,
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 26168,
+            "hi": 26179,
             "lo": 17998,
-            "n": 8120,
+            "n": 8131,
             "lo_data": "2024-11-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 25806
+        "total_fonte": 25817
       },
       "normajuridica": {
         "faixas": [
@@ -182,20 +189,20 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 10731,
+            "hi": 10749,
             "lo": 7084,
-            "n": 3543,
+            "n": 3561,
             "lo_data": "2024-11-19"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10376
+        "total_fonte": 10394
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-17T11:59:16.482Z",
-      "tipos_resultado": "2026-11-29T23:44:00.416Z",
+      "tipos_resultado": "2026-12-23T22:31:36.057Z",
       "tipos_materia": "2026-12-02T00:19:48.065Z",
       "mandatos": "2026-12-03T19:27:55.085Z",
       "tipos_norma": "2026-12-05T15:01:23.099Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-14T23:12:07.929Z",
       "autores": "2026-12-16T08:31:47.157Z"
     },
-    "ultima_requisicao": "2026-12-22T12:49:15.556Z",
+    "ultima_requisicao": "2026-12-23T22:31:24.978Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
