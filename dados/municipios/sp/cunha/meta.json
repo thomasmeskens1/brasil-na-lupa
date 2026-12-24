@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T22:34:17.639Z",
-  "ultima_execucao": "2026-12-22T22:33:48.364Z",
+  "atualizado_em": "2026-12-24T12:48:46.445Z",
+  "ultima_execucao": "2026-12-24T12:37:30.074Z",
   "uf": "SP",
   "casa": "cm-cunha",
   "orgao": "Câmara Municipal de Cunha",
   "host": "sapl.cunha.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cunha (API REST pública)",
       "url": "https://sapl.cunha.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Cunha",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.cunha.sp.leg.br": null
+    "sapl.cunha.sp.leg.br": {
+      "lido_em": "2026-12-24T12:37:30.074Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T22:29:05.318Z",
+      "legislaturas": "2026-12-24T12:48:46.444Z",
       "tipos_resultado": "2026-11-17T14:55:30.557Z",
       "tipos_materia": "2026-12-02T15:05:30.523Z",
       "mandatos": "2026-12-04T06:35:02.358Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-18T21:42:48.521Z",
       "autores": "2026-12-21T13:22:27.764Z"
     },
-    "ultima_requisicao": "2026-12-22T22:33:48.364Z",
+    "ultima_requisicao": "2026-12-24T12:48:42.267Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

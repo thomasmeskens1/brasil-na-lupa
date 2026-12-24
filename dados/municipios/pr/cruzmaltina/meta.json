@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T22:34:18.086Z",
-  "ultima_execucao": "2026-12-22T22:33:48.315Z",
+  "atualizado_em": "2026-12-24T12:48:48.603Z",
+  "ultima_execucao": "2026-12-24T12:37:29.992Z",
   "uf": "PR",
   "casa": "cm-cruzmaltina",
   "orgao": "Câmara Municipal de Cruzmaltina",
   "host": "sapl.cruzmaltina.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cruzmaltina (API REST pública)",
       "url": "https://sapl.cruzmaltina.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Cruzmaltina",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.cruzmaltina.pr.leg.br": null
+    "sapl.cruzmaltina.pr.leg.br": {
+      "lido_em": "2026-12-24T12:37:29.992Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,55 +84,55 @@
     "proposicoes": 403,
     "normas": 306,
     "sessoes": 206,
-    "itens_pauta": 576,
-    "votacoes": 401,
+    "itens_pauta": 580,
+    "votacoes": 405,
     "votacoes_por_situacao_dos_votos": {
-      "coletados": 310,
+      "coletados": 314,
       "nao-se-aplica": 7,
       "inexistentes-na-fonte": 84
     },
-    "votos_individuais": 2691
+    "votos_individuais": 2727
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1067,
+            "hi": 1071,
             "lo": 631,
-            "n": 401,
+            "n": 405,
             "lo_data": "2023-09-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 876
+        "total_fonte": 880
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 4027,
+            "hi": 4063,
             "lo": 1239,
-            "n": 2691,
+            "n": 2727,
             "lo_data": "2024-07-04"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3665
+        "total_fonte": 3701
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 995,
+            "hi": 999,
             "lo": 391,
-            "n": 493,
+            "n": 497,
             "lo_data": "2022-12-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 826
+        "total_fonte": 830
       },
       "expedientemateria": {
         "faixas": [
@@ -204,9 +211,9 @@
       "filiacoes": "2026-12-17T11:59:25.996Z",
       "parlamentares": "2026-12-18T21:34:40.092Z",
       "status_tramitacao": "2026-12-21T13:21:28.739Z",
-      "autores": "2026-11-06T10:56:44.083Z"
+      "autores": "2026-12-24T12:48:48.603Z"
     },
-    "ultima_requisicao": "2026-12-22T22:33:48.315Z",
+    "ultima_requisicao": "2026-12-24T12:48:42.266Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

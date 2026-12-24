@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T22:34:18.654Z",
-  "ultima_execucao": "2026-12-22T22:33:48.245Z",
+  "atualizado_em": "2026-12-24T12:47:43.871Z",
+  "ultima_execucao": "2026-12-24T12:37:29.862Z",
   "uf": "PR",
   "casa": "cm-santa-helena",
   "orgao": "Câmara Municipal de Santa Helena",
   "host": "sapl.santahelena.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Helena (API REST pública)",
       "url": "https://sapl.santahelena.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Helena",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.santahelena.pr.leg.br": null
+    "sapl.santahelena.pr.leg.br": {
+      "lido_em": "2026-12-24T12:37:29.862Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -78,10 +85,10 @@
     "normas": 423,
     "sessoes": 74,
     "itens_pauta": 719,
-    "votacoes": 535,
+    "votacoes": 536,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 476,
-      "em-coleta": 59
+      "em-coleta": 60
     },
     "votos_individuais": 0
   },
@@ -90,15 +97,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 587,
+            "hi": 588,
             "lo": 8,
-            "n": 535,
+            "n": 536,
             "lo_data": "2026-02-20"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 531
+        "total_fonte": 532
       },
       "votoparlamentar": {
         "faixas": [],
@@ -191,14 +198,14 @@
       "tipos_materia": "2026-12-17T11:58:24.676Z",
       "mandatos": "2026-12-18T21:33:40.213Z",
       "tipos_norma": "2026-12-21T13:20:26.116Z",
-      "tipos_sessao": "2026-11-07T12:20:12.859Z",
+      "tipos_sessao": "2026-12-24T12:47:43.871Z",
       "partidos": "2026-11-07T12:21:15.825Z",
       "filiacoes": "2026-11-07T12:22:15.275Z",
       "parlamentares": "2026-11-07T12:23:15.847Z",
       "status_tramitacao": "2026-11-07T12:24:16.799Z",
       "autores": "2026-11-07T12:25:16.972Z"
     },
-    "ultima_requisicao": "2026-12-22T22:33:48.245Z",
+    "ultima_requisicao": "2026-12-24T12:47:40.612Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

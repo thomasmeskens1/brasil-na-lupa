@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T22:34:19.452Z",
-  "ultima_execucao": "2026-12-22T22:33:48.156Z",
+  "atualizado_em": "2026-12-24T12:48:48.989Z",
+  "ultima_execucao": "2026-12-24T12:37:29.715Z",
   "uf": "RS",
   "casa": "cm-constantina",
   "orgao": "Câmara Municipal de Constantina",
   "host": "sapl.constantina.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Constantina (API REST pública)",
       "url": "https://sapl.constantina.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Constantina",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.constantina.rs.leg.br": null
+    "sapl.constantina.rs.leg.br": {
+      "lido_em": "2026-12-24T12:37:29.715Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,8 +83,8 @@
     "parlamentares_em_exercicio": 8,
     "proposicoes": 537,
     "normas": 107,
-    "sessoes": 202,
-    "itens_pauta": 1002,
+    "sessoes": 203,
+    "itens_pauta": 1005,
     "votacoes": 502,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 166,
@@ -129,28 +136,28 @@
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1792,
+            "hi": 1795,
             "lo": 1290,
-            "n": 498,
+            "n": 501,
             "lo_data": "2023-10-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1762
+        "total_fonte": 1765
       },
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 428,
+            "hi": 429,
             "lo": 224,
-            "n": 202,
+            "n": 203,
             "lo_data": "2020-08-10"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 418
+        "total_fonte": 419
       },
       "materialegislativa": {
         "faixas": [
@@ -194,7 +201,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-21T13:21:26.943Z",
-      "tipos_resultado": "2026-11-15T22:21:57.935Z",
+      "tipos_resultado": "2026-12-24T12:48:48.988Z",
       "tipos_materia": "2026-11-17T14:46:26.883Z",
       "mandatos": "2026-11-18T23:51:25.674Z",
       "tipos_norma": "2026-11-27T01:24:28.306Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-17T11:59:23.357Z",
       "autores": "2026-12-18T21:34:39.977Z"
     },
-    "ultima_requisicao": "2026-12-22T22:33:48.157Z",
+    "ultima_requisicao": "2026-12-24T12:48:42.262Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

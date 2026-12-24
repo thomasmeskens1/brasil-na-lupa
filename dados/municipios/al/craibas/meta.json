@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-22T22:34:18.326Z",
-  "ultima_execucao": "2026-12-22T22:33:48.281Z",
+  "atualizado_em": "2026-12-24T12:48:45.406Z",
+  "ultima_execucao": "2026-12-24T12:37:29.937Z",
   "uf": "AL",
   "casa": "cm-craibas",
   "orgao": "Câmara Municipal de Craíbas",
   "host": "sapl.craibas.al.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-22"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Craíbas (API REST pública)",
       "url": "https://sapl.craibas.al.leg.br/api/",
       "orgao": "Câmara Municipal de Craíbas",
-      "acessado_em": "2026-12-22"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.craibas.al.leg.br": null
+    "sapl.craibas.al.leg.br": {
+      "lido_em": "2026-12-24T12:37:29.937Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -193,7 +200,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T22:20:57.982Z",
+      "legislaturas": "2026-12-24T12:48:45.406Z",
       "tipos_resultado": "2026-11-17T14:46:25.486Z",
       "tipos_materia": "2026-11-18T23:51:26.242Z",
       "mandatos": "2026-12-04T06:26:55.086Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-18T21:34:39.272Z",
       "autores": "2026-12-21T13:21:29.598Z"
     },
-    "ultima_requisicao": "2026-12-22T22:33:48.281Z",
+    "ultima_requisicao": "2026-12-24T12:48:42.266Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
