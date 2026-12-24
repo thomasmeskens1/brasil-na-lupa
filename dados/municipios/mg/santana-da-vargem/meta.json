@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:00.200Z",
-  "ultima_execucao": "2026-12-23T12:28:46.687Z",
+  "atualizado_em": "2026-12-24T22:36:25.627Z",
+  "ultima_execucao": "2026-12-24T22:16:52.986Z",
   "uf": "MG",
   "casa": "cm-santana-da-vargem",
   "orgao": "Câmara Municipal de Santana da Vargem",
   "host": "sapl.santanadavargem.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santana da Vargem (API REST pública)",
       "url": "https://sapl.santanadavargem.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Santana da Vargem",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.santanadavargem.mg.leg.br": null
+    "sapl.santanadavargem.mg.leg.br": {
+      "lido_em": "2026-12-24T22:16:52.987Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,15 +81,15 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1999,
-    "normas": 398,
+    "proposicoes": 2000,
+    "normas": 406,
     "sessoes": 302,
-    "itens_pauta": 1376,
+    "itens_pauta": 1384,
     "votacoes": 771,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 627,
+      "inexistentes-na-fonte": 635,
       "coletados": 129,
-      "em-coleta": 15
+      "em-coleta": 7
     },
     "votos_individuais": 1134
   },
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 5384,
+            "hi": 5385,
             "lo": 3511,
-            "n": 1851,
+            "n": 1852,
             "lo_data": "2024-07-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 5288
+        "total_fonte": 5289
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 764,
+            "hi": 772,
             "lo": 376,
-            "n": 389,
+            "n": 397,
             "lo_data": "2023-12-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 763
+        "total_fonte": 771
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 21516,
+            "hi": 21570,
             "lo": 11305,
-            "n": 10054,
+            "n": 10104,
             "lo_data": "2024-10-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 20917
+        "total_fonte": 20967
       }
     },
     "tabelas_em": {
@@ -199,14 +206,14 @@
       "tipos_materia": "2026-12-14T07:36:47.286Z",
       "mandatos": "2026-12-16T01:40:39.084Z",
       "tipos_norma": "2026-12-22T00:13:13.806Z",
-      "tipos_sessao": "2026-11-29T14:42:31.056Z",
+      "tipos_sessao": "2026-12-24T22:36:25.627Z",
       "partidos": "2026-12-01T08:18:35.127Z",
       "filiacoes": "2026-12-03T05:30:39.064Z",
       "parlamentares": "2026-12-05T00:37:34.326Z",
       "status_tramitacao": "2026-12-06T15:09:24.068Z",
       "autores": "2026-12-08T06:28:20.894Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:46.687Z",
+    "ultima_requisicao": "2026-12-24T22:36:17.892Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

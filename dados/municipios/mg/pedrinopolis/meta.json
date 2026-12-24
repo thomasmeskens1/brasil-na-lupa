@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:05.606Z",
-  "ultima_execucao": "2026-12-23T12:28:45.852Z",
+  "atualizado_em": "2026-12-24T22:28:08.902Z",
+  "ultima_execucao": "2026-12-24T22:16:51.691Z",
   "uf": "MG",
   "casa": "cm-pedrinopolis",
   "orgao": "Câmara Municipal de Pedrinópolis",
   "host": "sapl.pedrinopolis.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pedrinópolis (API REST pública)",
       "url": "https://sapl.pedrinopolis.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Pedrinópolis",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.pedrinopolis.mg.leg.br": null
+    "sapl.pedrinopolis.mg.leg.br": {
+      "lido_em": "2026-12-24T22:16:51.691Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T22:02:45.717Z",
+      "legislaturas": "2026-12-24T22:28:08.902Z",
       "tipos_resultado": "2026-11-29T14:42:25.449Z",
       "tipos_materia": "2026-12-01T08:12:26.310Z",
       "mandatos": "2026-12-03T05:22:27.708Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-12T21:04:12.109Z",
       "autores": "2026-12-22T00:05:05.908Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.852Z",
+    "ultima_requisicao": "2026-12-24T22:28:03.709Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

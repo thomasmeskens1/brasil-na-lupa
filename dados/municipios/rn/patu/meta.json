@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:07.437Z",
-  "ultima_execucao": "2026-12-23T12:28:45.558Z",
+  "atualizado_em": "2026-12-24T22:28:10.097Z",
+  "ultima_execucao": "2026-12-24T22:16:51.251Z",
   "uf": "RN",
   "casa": "cm-patu",
   "orgao": "Câmara Municipal de Patu",
   "host": "sapl.patu.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Patu (API REST pública)",
       "url": "https://sapl.patu.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Patu",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.patu.rn.leg.br": null
+    "sapl.patu.rn.leg.br": {
+      "lido_em": "2026-12-24T22:16:51.251Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -192,7 +199,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T21:54:37.779Z",
+      "legislaturas": "2026-12-24T22:28:10.097Z",
       "tipos_resultado": "2026-11-18T00:13:16.371Z",
       "tipos_materia": "2026-12-03T05:22:26.098Z",
       "mandatos": "2026-12-05T00:29:19.827Z",
@@ -204,7 +211,7 @@
       "status_tramitacao": "2026-12-19T20:50:16.986Z",
       "autores": "2026-12-22T00:05:03.334Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.558Z",
+    "ultima_requisicao": "2026-12-24T22:28:03.706Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

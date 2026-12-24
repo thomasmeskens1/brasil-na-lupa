@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:10.232Z",
-  "ultima_execucao": "2026-12-23T12:28:45.135Z",
+  "atualizado_em": "2026-12-24T22:26:14.022Z",
+  "ultima_execucao": "2026-12-24T22:16:50.629Z",
   "uf": "RO",
   "casa": "cm-parecis",
   "orgao": "Câmara Municipal de Parecis",
   "host": "sapl.parecis.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Parecis (API REST pública)",
       "url": "https://sapl.parecis.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Parecis",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.parecis.ro.leg.br": null
+    "sapl.parecis.ro.leg.br": {
+      "lido_em": "2026-12-24T22:16:50.629Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -196,9 +203,9 @@
       "filiacoes": "2026-12-16T16:15:35.945Z",
       "parlamentares": "2026-12-19T20:48:09.768Z",
       "status_tramitacao": "2026-12-22T00:03:04.307Z",
-      "autores": "2026-11-06T23:04:24.684Z"
+      "autores": "2026-12-24T22:26:14.021Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.135Z",
+    "ultima_requisicao": "2026-12-24T22:26:01.703Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

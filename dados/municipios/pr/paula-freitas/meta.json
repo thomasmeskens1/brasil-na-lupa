@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:07.230Z",
-  "ultima_execucao": "2026-12-23T12:28:45.584Z",
+  "atualizado_em": "2026-12-24T22:26:14.805Z",
+  "ultima_execucao": "2026-12-24T22:16:51.290Z",
   "uf": "PR",
   "casa": "cm-paula-freitas",
   "orgao": "Câmara Municipal de Paula Freitas",
   "host": "sapl.paulafreitas.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Paula Freitas (API REST pública)",
       "url": "https://sapl.paulafreitas.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Paula Freitas",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.paulafreitas.pr.leg.br": null
+    "sapl.paulafreitas.pr.leg.br": {
+      "lido_em": "2026-12-24T22:16:51.290Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -188,7 +195,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-22T00:03:05.503Z",
-      "tipos_resultado": "2026-11-18T00:11:20.763Z",
+      "tipos_resultado": "2026-12-24T22:26:14.805Z",
       "tipos_materia": "2026-12-01T08:08:23.235Z",
       "mandatos": "2026-12-03T05:20:28.105Z",
       "tipos_norma": "2026-12-05T00:27:24.298Z",
@@ -199,7 +206,7 @@
       "status_tramitacao": "2026-12-16T16:18:31.111Z",
       "autores": "2026-12-19T20:48:11.922Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.584Z",
+    "ultima_requisicao": "2026-12-24T22:26:01.704Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

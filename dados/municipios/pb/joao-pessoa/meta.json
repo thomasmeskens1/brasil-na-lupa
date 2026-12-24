@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T12:49:41.194Z",
-  "ultima_execucao": "2026-12-24T12:37:27.971Z",
+  "atualizado_em": "2026-12-24T22:50:23.781Z",
+  "ultima_execucao": "2026-12-24T22:16:48.858Z",
   "uf": "PB",
   "casa": "cm-joao-pessoa",
   "orgao": "Câmara Municipal de João Pessoa",
@@ -20,19 +20,61 @@
   ],
   "robots": {
     "sapl.joaopessoa.pb.leg.br": {
-      "lido_em": "2026-12-24T12:37:27.971Z",
-      "status": 200,
-      "crawl_delay_s": 60,
+      "lido_em": "2026-12-24T22:16:48.858Z",
+      "status": 429,
+      "crawl_delay_s": null,
       "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
+      "disallow": []
     }
   },
   "execucao": {
-    "requisicoes": 13,
-    "falhas": []
+    "requisicoes": 34,
+    "falhas": [
+      "fluxo-registrovotacao: HTTP 429 em /api/sessao/registrovotacao/?o=-id&page=1&page_size=1000",
+      "fluxo-votoparlamentar: HTTP 429 em /api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000",
+      "fluxo-ordemdia: HTTP 429 em /api/sessao/ordemdia/?o=-id&page=1&page_size=1000",
+      "fluxo-expedientemateria: HTTP 429 em /api/sessao/expedientemateria/?o=-id&page=1&page_size=1000",
+      "fluxo-sessaoplenaria: HTTP 429 em /api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000",
+      "fluxo-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-id&page=1&page_size=1000",
+      "fluxo-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-id&page=1&page_size=1000",
+      "fluxo-tramitacao: HTTP 429 em /api/materia/tramitacao/?o=-id&page=1&page_size=1000",
+      "rev-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "rev-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "tab-legislaturas: HTTP 429 em /api/parlamentares/legislatura/?page=1&page_size=1000",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000: HTTP 429",
+      "/api/parlamentares/legislatura/?page=1&page_size=1000: HTTP 429",
+      "/api/parlamentares/legislatura/?page=1&page_size=1000: HTTP 429",
+      "/api/parlamentares/legislatura/?page=1&page_size=1000: HTTP 429"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -213,7 +255,7 @@
       "status_tramitacao": "2026-12-23T22:31:15.091Z",
       "autores": "2026-12-24T12:49:41.187Z"
     },
-    "ultima_requisicao": "2026-12-24T12:49:39.973Z",
+    "ultima_requisicao": "2026-12-24T22:50:23.319Z",
     "pendencias_inexistentes": [
       "materia-22566",
       "materia-179997"

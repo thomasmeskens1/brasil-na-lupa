@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:05.539Z",
-  "ultima_execucao": "2026-12-23T12:28:45.864Z",
+  "atualizado_em": "2026-12-24T22:36:15.922Z",
+  "ultima_execucao": "2026-12-24T22:16:51.706Z",
   "uf": "ES",
   "casa": "cm-pedro-canario",
   "orgao": "Câmara Municipal de Pedro Canário",
   "host": "sapl.pedrocanario.es.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pedro Canário (API REST pública)",
       "url": "https://sapl.pedrocanario.es.leg.br/api/",
       "orgao": "Câmara Municipal de Pedro Canário",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.pedrocanario.es.leg.br": null
+    "sapl.pedrocanario.es.leg.br": {
+      "lido_em": "2026-12-24T22:16:51.706Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 706,
-    "normas": 330,
+    "proposicoes": 714,
+    "normas": 333,
     "sessoes": 198,
     "itens_pauta": 394,
     "votacoes": 295,
@@ -169,15 +176,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 4305,
+            "hi": 4308,
             "lo": 3979,
-            "n": 326,
+            "n": 329,
             "lo_data": "1998-01-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 4263
+        "total_fonte": 4266
       },
       "tramitacao": {
         "faixas": [
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T22:02:45.114Z",
+      "legislaturas": "2026-12-24T22:36:15.922Z",
       "tipos_resultado": "2026-11-29T14:42:26.076Z",
       "tipos_materia": "2026-12-01T08:18:31.558Z",
       "mandatos": "2026-12-03T05:30:36.195Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-12T21:12:21.646Z",
       "autores": "2026-12-22T00:13:09.599Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.864Z",
+    "ultima_requisicao": "2026-12-24T22:36:12.099Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:09.163Z",
-  "ultima_execucao": "2026-12-23T12:28:45.296Z",
+  "atualizado_em": "2026-12-24T22:36:14.326Z",
+  "ultima_execucao": "2026-12-24T22:16:50.875Z",
   "uf": "SP",
   "casa": "cm-pariquera-acu",
   "orgao": "Câmara Municipal de Pariquera-Açu",
   "host": "sapl.pariqueraacu.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Pariquera-Açu (API REST pública)",
       "url": "https://sapl.pariqueraacu.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Pariquera-Açu",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.pariqueraacu.sp.leg.br": null
+    "sapl.pariqueraacu.sp.leg.br": {
+      "lido_em": "2026-12-24T22:16:50.875Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,11 @@
     "proposicoes": 1044,
     "normas": 304,
     "sessoes": 213,
-    "itens_pauta": 1122,
+    "itens_pauta": 1130,
     "votacoes": 440,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 305,
-      "em-coleta": 22,
+      "inexistentes-na-fonte": 313,
+      "em-coleta": 14,
       "coletados": 113
     },
     "votos_individuais": 972
@@ -194,7 +201,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-14T22:02:46.325Z",
+      "legislaturas": "2026-12-24T22:36:14.326Z",
       "tipos_resultado": "2026-11-18T00:21:24.180Z",
       "tipos_materia": "2026-12-03T05:31:35.055Z",
       "mandatos": "2026-12-05T00:37:28.495Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-19T20:59:18.170Z",
       "autores": "2026-12-22T00:13:09.157Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.296Z",
+    "ultima_requisicao": "2026-12-24T22:36:12.096Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

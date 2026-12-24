@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T12:53:49.500Z",
-  "ultima_execucao": "2026-12-24T12:37:28.798Z",
+  "atualizado_em": "2026-12-24T23:02:40.489Z",
+  "ultima_execucao": "2026-12-24T22:16:49.608Z",
   "uf": "RR",
   "casa": "cm-boa-vista",
   "orgao": "Câmara Municipal de Boa Vista",
@@ -20,19 +20,67 @@
   ],
   "robots": {
     "sapl.boavista.rr.leg.br": {
-      "lido_em": "2026-12-24T12:37:28.798Z",
-      "status": 200,
-      "crawl_delay_s": 60,
+      "lido_em": "2026-12-24T22:16:49.608Z",
+      "status": 429,
+      "crawl_delay_s": null,
       "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
+      "disallow": []
     }
   },
   "execucao": {
-    "requisicoes": 17,
-    "falhas": []
+    "requisicoes": 46,
+    "falhas": [
+      "fluxo-sessaoplenaria: HTTP 429 em /api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000",
+      "fluxo-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-id&page=1&page_size=1000",
+      "fluxo-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-id&page=1&page_size=1000",
+      "fluxo-tramitacao: HTTP 429 em /api/materia/tramitacao/?o=-id&page=1&page_size=1000",
+      "pend-materia-62251: HTTP 429 em /api/materia/materialegislativa/62251/",
+      "pend-materia-61156: HTTP 429 em /api/materia/materialegislativa/61156/",
+      "pend-materia-61367: HTTP 429 em /api/materia/materialegislativa/61367/",
+      "pend-materia-61934: HTTP 429 em /api/materia/materialegislativa/61934/",
+      "pend-materia-61541: HTTP 429 em /api/materia/materialegislativa/61541/",
+      "pend-materia-61647: HTTP 429 em /api/materia/materialegislativa/61647/",
+      "pend-materia-62443: HTTP 429 em /api/materia/materialegislativa/62443/",
+      "pend-materia-61650: HTTP 429 em /api/materia/materialegislativa/61650/",
+      "rev-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "rev-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "tab-legislaturas: HTTP 429 em /api/parlamentares/legislatura/?page=1&page_size=1000",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/62251/: HTTP 429",
+      "/api/materia/materialegislativa/62251/: HTTP 429",
+      "/api/materia/materialegislativa/62251/: HTTP 429",
+      "/api/materia/materialegislativa/61156/: HTTP 429",
+      "/api/materia/materialegislativa/61156/: HTTP 429",
+      "/api/materia/materialegislativa/61156/: HTTP 429",
+      "/api/materia/materialegislativa/61367/: HTTP 429",
+      "/api/materia/materialegislativa/61367/: HTTP 429",
+      "/api/materia/materialegislativa/61367/: HTTP 429",
+      "/api/materia/materialegislativa/61934/: HTTP 429",
+      "/api/materia/materialegislativa/61934/: HTTP 429",
+      "/api/materia/materialegislativa/61934/: HTTP 429",
+      "/api/materia/materialegislativa/61541/: HTTP 429",
+      "/api/materia/materialegislativa/61541/: HTTP 429",
+      "/api/materia/materialegislativa/61541/: HTTP 429",
+      "/api/materia/materialegislativa/61647/: HTTP 429",
+      "/api/materia/materialegislativa/61647/: HTTP 429",
+      "/api/materia/materialegislativa/61647/: HTTP 429",
+      "/api/materia/materialegislativa/62443/: HTTP 429",
+      "/api/materia/materialegislativa/62443/: HTTP 429",
+      "/api/materia/materialegislativa/62443/: HTTP 429",
+      "/api/materia/materialegislativa/61650/: HTTP 429",
+      "/api/materia/materialegislativa/61650/: HTTP 429"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -187,7 +235,7 @@
       "status_tramitacao": "2026-12-23T22:40:28.603Z",
       "autores": "2026-12-24T12:53:49.500Z"
     },
-    "ultima_requisicao": "2026-12-24T12:53:48.187Z",
+    "ultima_requisicao": "2026-12-24T23:02:38.795Z",
     "pendencias_inexistentes": [
       "materia-76477"
     ],

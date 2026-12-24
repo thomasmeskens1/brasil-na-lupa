@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:02.161Z",
-  "ultima_execucao": "2026-12-23T12:28:46.414Z",
+  "atualizado_em": "2026-12-24T22:36:19.420Z",
+  "ultima_execucao": "2026-12-24T22:16:52.459Z",
   "uf": "PE",
   "casa": "cm-santa-cruz-do-capibaribe",
   "orgao": "Câmara Municipal de Santa Cruz do Capibaribe",
   "host": "sapl.santacruzdocapibaribe.pe.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santa Cruz do Capibaribe (API REST pública)",
       "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/api/",
       "orgao": "Câmara Municipal de Santa Cruz do Capibaribe",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.santacruzdocapibaribe.pe.leg.br": null
+    "sapl.santacruzdocapibaribe.pe.leg.br": {
+      "lido_em": "2026-12-24T22:16:52.459Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,10 +81,10 @@
   "contagens": {
     "parlamentares": 17,
     "parlamentares_em_exercicio": 17,
-    "proposicoes": 6658,
-    "normas": 1064,
-    "sessoes": 307,
-    "itens_pauta": 7773,
+    "proposicoes": 6680,
+    "normas": 1065,
+    "sessoes": 308,
+    "itens_pauta": 7774,
     "votacoes": 6206,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 6140,
@@ -118,15 +125,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 16686,
+            "hi": 16687,
             "lo": 7981,
-            "n": 7769,
+            "n": 7770,
             "lo_data": "2024-12-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 15007
+        "total_fonte": 15008
       },
       "expedientemateria": {
         "faixas": [
@@ -144,28 +151,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 390,
+            "hi": 391,
             "lo": 63,
-            "n": 307,
+            "n": 308,
             "lo_data": "2022-07-26"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 365
+        "total_fonte": 366
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 20464,
+            "hi": 20478,
             "lo": 13857,
-            "n": 6578,
+            "n": 6592,
             "lo_data": "2024-11-07"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 20334
+        "total_fonte": 20348
       },
       "normajuridica": {
         "faixas": [
@@ -183,22 +190,22 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 53753,
+            "hi": 53769,
             "lo": 26786,
-            "n": 26479,
+            "n": 26495,
             "lo_data": "2024-12-23"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 52593
+        "total_fonte": 52609
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-12T21:12:19.858Z",
       "tipos_resultado": "2026-12-14T07:36:45.346Z",
       "tipos_materia": "2026-12-22T00:15:11.946Z",
-      "mandatos": "2026-11-29T14:42:26.717Z",
+      "mandatos": "2026-12-24T22:36:19.420Z",
       "tipos_norma": "2026-12-01T08:18:35.392Z",
       "tipos_sessao": "2026-12-03T05:31:39.007Z",
       "partidos": "2026-12-05T00:37:31.983Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-09T19:36:42.926Z",
       "autores": "2026-12-11T09:03:55.342Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:46.414Z",
+    "ultima_requisicao": "2026-12-24T22:36:17.893Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

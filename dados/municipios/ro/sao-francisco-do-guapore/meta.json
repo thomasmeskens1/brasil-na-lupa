@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:11.368Z",
-  "ultima_execucao": "2026-12-23T12:28:47.131Z",
+  "atualizado_em": "2026-12-24T22:38:20.354Z",
+  "ultima_execucao": "2026-12-24T22:16:53.663Z",
   "uf": "RO",
   "casa": "cm-sao-francisco-do-guapore",
   "orgao": "Câmara Municipal de São Francisco do Guaporé",
   "host": "sapl.saofranciscodoguapore.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Francisco do Guaporé (API REST pública)",
       "url": "https://sapl.saofranciscodoguapore.ro.leg.br/api/",
       "orgao": "Câmara Municipal de São Francisco do Guaporé",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.saofranciscodoguapore.ro.leg.br": null
+    "sapl.saofranciscodoguapore.ro.leg.br": {
+      "lido_em": "2026-12-24T22:16:53.663Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 22,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,9 +81,9 @@
   "contagens": {
     "parlamentares": 11,
     "parlamentares_em_exercicio": 11,
-    "proposicoes": 2017,
-    "normas": 500,
-    "sessoes": 206,
+    "proposicoes": 2025,
+    "normas": 501,
+    "sessoes": 207,
     "itens_pauta": 2317,
     "votacoes": 1938,
     "votacoes_por_situacao_dos_votos": {
@@ -144,15 +151,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 401,
+            "hi": 402,
             "lo": 190,
-            "n": 206,
+            "n": 207,
             "lo_data": "2022-11-14"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 385
+        "total_fonte": 386
       },
       "materialegislativa": {
         "faixas": [
@@ -170,28 +177,28 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 3002,
+            "hi": 3003,
             "lo": 2503,
-            "n": 494,
+            "n": 495,
             "lo_data": "2024-04-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2981
+        "total_fonte": 2982
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 16541,
+            "hi": 16840,
             "lo": 10793,
-            "n": 5621,
+            "n": 5896,
             "lo_data": "2024-11-11"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 16200
+        "total_fonte": 16475
       }
     },
     "tabelas_em": {
@@ -199,7 +206,7 @@
       "tipos_resultado": "2026-12-16T01:40:40.700Z",
       "tipos_materia": "2026-12-16T23:58:52.829Z",
       "mandatos": "2026-12-18T12:02:12.601Z",
-      "tipos_norma": "2026-11-23T16:26:50.505Z",
+      "tipos_norma": "2026-12-24T22:38:20.354Z",
       "tipos_sessao": "2026-11-25T02:00:25.395Z",
       "partidos": "2026-11-28T01:05:09.546Z",
       "filiacoes": "2026-11-29T14:42:33.386Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-08T06:29:22.603Z",
       "autores": "2026-12-09T19:34:46.773Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:47.131Z",
+    "ultima_requisicao": "2026-12-24T22:38:19.895Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

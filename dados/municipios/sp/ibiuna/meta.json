@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:04.579Z",
-  "ultima_execucao": "2026-12-23T12:28:46.014Z",
+  "atualizado_em": "2026-12-24T22:36:15.216Z",
+  "ultima_execucao": "2026-12-24T22:16:51.938Z",
   "uf": "SP",
   "casa": "cm-ibiuna",
   "orgao": "Câmara Municipal de Ibiúna",
   "host": "sapl.ibiuna.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ibiúna (API REST pública)",
       "url": "https://sapl.ibiuna.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Ibiúna",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.ibiuna.sp.leg.br": null
+    "sapl.ibiuna.sp.leg.br": {
+      "lido_em": "2026-12-24T22:16:51.938Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 15,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 2882,
+    "proposicoes": 2890,
     "normas": 499,
     "sessoes": 206,
     "itens_pauta": 3453,
@@ -197,7 +204,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-12T21:12:21.405Z",
       "tipos_resultado": "2026-12-22T00:16:11.320Z",
-      "tipos_materia": "2026-11-28T01:09:05.338Z",
+      "tipos_materia": "2026-12-24T22:36:15.216Z",
       "mandatos": "2026-11-29T14:42:27.129Z",
       "tipos_norma": "2026-12-01T08:18:31.111Z",
       "tipos_sessao": "2026-12-03T05:31:35.641Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-09T19:35:39.402Z",
       "autores": "2026-12-11T09:04:52.413Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:46.014Z",
+    "ultima_requisicao": "2026-12-24T22:36:12.098Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

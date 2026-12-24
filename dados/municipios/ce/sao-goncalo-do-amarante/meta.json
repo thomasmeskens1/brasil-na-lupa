@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:11.662Z",
-  "ultima_execucao": "2026-12-23T12:28:47.195Z",
+  "atualizado_em": "2026-12-24T22:36:21.318Z",
+  "ultima_execucao": "2026-12-24T22:16:53.757Z",
   "uf": "CE",
   "casa": "cm-sao-goncalo-do-amarante",
   "orgao": "Câmara Municipal de São Gonçalo do Amarante",
   "host": "sapl.saogoncalodoamarante.ce.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Gonçalo do Amarante (API REST pública)",
       "url": "https://sapl.saogoncalodoamarante.ce.leg.br/api/",
       "orgao": "Câmara Municipal de São Gonçalo do Amarante",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.saogoncalodoamarante.ce.leg.br": null
+    "sapl.saogoncalodoamarante.ce.leg.br": {
+      "lido_em": "2026-12-24T22:16:53.757Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,8 +81,8 @@
   "contagens": {
     "parlamentares": 16,
     "parlamentares_em_exercicio": 15,
-    "proposicoes": 1932,
-    "normas": 500,
+    "proposicoes": 1940,
+    "normas": 551,
     "sessoes": 204,
     "itens_pauta": 2475,
     "votacoes": 1795,
@@ -169,15 +176,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1859,
+            "hi": 1880,
             "lo": 1360,
-            "n": 498,
+            "n": 519,
             "lo_data": "2023-06-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1837
+        "total_fonte": 1858
       },
       "tramitacao": {
         "faixas": [
@@ -198,7 +205,7 @@
       "tipos_resultado": "2026-12-16T01:40:40.932Z",
       "tipos_materia": "2026-12-16T23:58:49.724Z",
       "mandatos": "2026-12-18T11:47:58.322Z",
-      "tipos_norma": "2026-11-23T16:26:51.301Z",
+      "tipos_norma": "2026-12-24T22:36:21.318Z",
       "tipos_sessao": "2026-11-25T02:00:25.849Z",
       "partidos": "2026-11-28T01:05:09.545Z",
       "filiacoes": "2026-11-29T14:42:32.278Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-08T06:28:22.987Z",
       "autores": "2026-12-09T19:34:46.178Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:47.195Z",
+    "ultima_requisicao": "2026-12-24T22:36:17.898Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:09.287Z",
-  "ultima_execucao": "2026-12-23T12:28:45.279Z",
+  "atualizado_em": "2026-12-24T22:28:10.854Z",
+  "ultima_execucao": "2026-12-24T22:16:50.850Z",
   "uf": "AM",
   "casa": "cm-parintins",
   "orgao": "Câmara Municipal de Parintins",
   "host": "sapl.parintins.am.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Parintins (API REST pública)",
       "url": "https://sapl.parintins.am.leg.br/api/",
       "orgao": "Câmara Municipal de Parintins",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.parintins.am.leg.br": null
+    "sapl.parintins.am.leg.br": {
+      "lido_em": "2026-12-24T22:16:50.850Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,7 +82,7 @@
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
     "proposicoes": 4084,
-    "normas": 950,
+    "normas": 1085,
     "sessoes": 396,
     "itens_pauta": 8332,
     "votacoes": 3919,
@@ -169,15 +176,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1748,
+            "hi": 1794,
             "lo": 847,
-            "n": 897,
+            "n": 943,
             "lo_data": "2000-03-24"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1734
+        "total_fonte": 1780
       },
       "tramitacao": {
         "faixas": [
@@ -203,10 +210,10 @@
       "partidos": "2026-12-16T16:24:35.403Z",
       "filiacoes": "2026-12-19T20:50:17.152Z",
       "parlamentares": "2026-12-22T00:05:03.653Z",
-      "status_tramitacao": "2026-11-06T23:03:23.466Z",
+      "status_tramitacao": "2026-12-24T22:28:10.851Z",
       "autores": "2026-11-06T23:04:27.854Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:45.279Z",
+    "ultima_requisicao": "2026-12-24T22:28:03.705Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

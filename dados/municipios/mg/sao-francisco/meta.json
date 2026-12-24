@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:29:11.146Z",
-  "ultima_execucao": "2026-12-23T12:28:47.044Z",
+  "atualizado_em": "2026-12-24T22:28:18.351Z",
+  "ultima_execucao": "2026-12-24T22:16:53.532Z",
   "uf": "MG",
   "casa": "cm-sao-francisco",
   "orgao": "Câmara Municipal de São Francisco",
   "host": "sapl.saofrancisco.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Francisco (API REST pública)",
       "url": "https://sapl.saofrancisco.mg.leg.br/api/",
       "orgao": "Câmara Municipal de São Francisco",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.saofrancisco.mg.leg.br": null
+    "sapl.saofrancisco.mg.leg.br": {
+      "lido_em": "2026-12-24T22:16:53.532Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -196,7 +203,7 @@
       "legislaturas": "2026-12-16T01:33:34.291Z",
       "tipos_resultado": "2026-12-16T23:50:42.327Z",
       "tipos_materia": "2026-12-18T11:39:49.304Z",
-      "mandatos": "2026-11-23T16:18:41.513Z",
+      "mandatos": "2026-12-24T22:28:18.350Z",
       "tipos_norma": "2026-11-25T01:52:17.939Z",
       "tipos_sessao": "2026-11-28T00:57:00.616Z",
       "partidos": "2026-11-29T14:34:24.601Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-09T19:26:39.864Z",
       "autores": "2026-12-11T08:55:48.225Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:47.044Z",
+    "ultima_requisicao": "2026-12-24T22:28:09.755Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

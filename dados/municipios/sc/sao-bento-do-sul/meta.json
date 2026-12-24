@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-23T12:28:57.956Z",
-  "ultima_execucao": "2026-12-23T12:28:46.994Z",
+  "atualizado_em": "2026-12-24T22:28:16.647Z",
+  "ultima_execucao": "2026-12-24T22:16:53.454Z",
   "uf": "SC",
   "casa": "cm-sao-bento-do-sul",
   "orgao": "Câmara Municipal de São Bento do Sul",
   "host": "sapl.saobentodosul.sc.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de São Bento do Sul (API REST pública)",
       "url": "https://sapl.saobentodosul.sc.leg.br/api/",
       "orgao": "Câmara Municipal de São Bento do Sul",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
-    "sapl.saobentodosul.sc.leg.br": null
+    "sapl.saobentodosul.sc.leg.br": {
+      "lido_em": "2026-12-24T22:16:53.454Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 10,
-    "proposicoes": 3821,
+    "proposicoes": 3830,
     "normas": 204,
     "sessoes": 217,
     "itens_pauta": 5821,
@@ -112,7 +119,7 @@
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 10018
+        "total_fonte": 10017
       },
       "ordemdia": {
         "faixas": [
@@ -156,15 +163,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 13933,
+            "hi": 13942,
             "lo": 10136,
-            "n": 3780,
+            "n": 3789,
             "lo_data": "2024-10-08"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 13839
+        "total_fonte": 13848
       },
       "normajuridica": {
         "faixas": [
@@ -182,22 +189,22 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 25550,
+            "hi": 25559,
             "lo": 15526,
-            "n": 9922,
+            "n": 9931,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 25278
+        "total_fonte": 25287
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-11T09:03:55.788Z",
       "tipos_resultado": "2026-12-16T01:37:36.248Z",
       "tipos_materia": "2026-12-16T23:50:44.132Z",
-      "mandatos": "2026-11-25T02:00:24.824Z",
+      "mandatos": "2026-12-24T22:28:16.643Z",
       "tipos_norma": "2026-11-28T01:05:09.046Z",
       "tipos_sessao": "2026-11-29T14:42:32.279Z",
       "partidos": "2026-12-01T08:18:37.018Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-08T06:28:21.637Z",
       "autores": "2026-12-09T19:37:46.696Z"
     },
-    "ultima_requisicao": "2026-12-23T12:28:46.994Z",
+    "ultima_requisicao": "2026-12-24T22:28:09.508Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
