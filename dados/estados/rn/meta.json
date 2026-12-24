@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-23T18:57:21.882Z",
-  "ultima_execucao": "2026-12-23T18:57:21.882Z",
+  "atualizado_em": "2026-12-24T18:33:59.257Z",
+  "ultima_execucao": "2026-12-24T18:33:59.257Z",
   "uf": "RN",
   "casa": "alrn",
   "periodo": {
@@ -11,10 +11,10 @@
       2023
     ],
     "inicio_cobertura": "2023-01-01",
-    "fim": "2026-12-23"
+    "fim": "2026-12-24"
   },
   "modo": "incremental",
-  "duracao_s": 278,
+  "duracao_s": 170,
   "orcamento_min": 20,
   "contagens": {
     "parlamentares": {
@@ -61,54 +61,12 @@
     },
     "votacoes_nesta_execucao": {
       "processos_na_lista": 2108,
-      "processos_consultados": 49,
-      "votacoes_gravadas": 50,
-      "puladas_sem_mudanca": 1483,
+      "processos_consultados": 46,
+      "votacoes_gravadas": 45,
+      "puladas_sem_mudanca": 1486,
       "sem_votos_conferidos": 0
     },
     "proposicoes_nesta_execucao": {
-      "2023": {
-        "processos_no_ano": 4392,
-        "no_indice": 630,
-        "por_sigla": {
-          "MSG": 2,
-          "PDL": 1,
-          "PEC": 2,
-          "PL": 512,
-          "PLC": 29,
-          "PRES": 84
-        },
-        "situacao_consultada_nesta_execucao": 0,
-        "sem_situacao": 630
-      },
-      "2024": {
-        "processos_no_ano": 3811,
-        "no_indice": 662,
-        "por_sigla": {
-          "MSG": 6,
-          "PEC": 1,
-          "PL": 550,
-          "PLC": 30,
-          "PRES": 64,
-          "VET": 11
-        },
-        "situacao_consultada_nesta_execucao": 258,
-        "sem_situacao": 0
-      },
-      "2025": {
-        "processos_no_ano": 4355,
-        "no_indice": 742,
-        "por_sigla": {
-          "MSG": 4,
-          "PEC": 1,
-          "PL": 661,
-          "PLC": 26,
-          "PRES": 23,
-          "VET": 27
-        },
-        "situacao_consultada_nesta_execucao": 98,
-        "sem_situacao": 0
-      },
       "2026": {
         "processos_no_ano": 3686,
         "no_indice": 542,
@@ -120,7 +78,7 @@
           "PRES": 12,
           "VET": 17
         },
-        "situacao_consultada_nesta_execucao": 44,
+        "situacao_consultada_nesta_execucao": 41,
         "sem_situacao": 0
       }
     },
@@ -154,33 +112,33 @@
         }
       }
     },
-    "requisicoes": 561
+    "requisicoes": 168
   },
   "fontes": [
     {
       "titulo": "API eLegis — Transparência Legislativa da ALRN",
       "url": "https://api-transparencialegislativa.al.rn.leg.br/elegis-api-transp-legislativa",
       "orgao": "Assembleia Legislativa do Estado do Rio Grande do Norte (ALRN)",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     },
     {
       "titulo": "Transparência Legislativa da ALRN",
       "url": "https://transparencialegislativa.al.rn.leg.br",
       "orgao": "Assembleia Legislativa do Estado do Rio Grande do Norte (ALRN)",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     },
     {
       "titulo": "Legislação — portal da ALRN",
       "url": "https://www.al.rn.leg.br/legislacao/leis-ordinarias",
       "orgao": "Assembleia Legislativa do Estado do Rio Grande do Norte (ALRN)",
-      "acessado_em": "2026-12-23"
+      "acessado_em": "2026-12-24"
     }
   ],
   "robots": {
     "api-transparencialegislativa.al.rn.leg.br": {
       "url": "https://api-transparencialegislativa.al.rn.leg.br/robots.txt",
       "status": 404,
-      "lido_em": "2026-12-23T18:52:43.552Z",
+      "lido_em": "2026-12-24T18:31:09.717Z",
       "crawl_delay_s": null,
       "disallow": [],
       "allow": [],
@@ -189,7 +147,7 @@
     "transparencialegislativa.al.rn.leg.br": {
       "url": "https://transparencialegislativa.al.rn.leg.br/robots.txt",
       "status": 200,
-      "lido_em": "2026-12-23T18:52:44.686Z",
+      "lido_em": "2026-12-24T18:31:11.006Z",
       "crawl_delay_s": null,
       "disallow": [],
       "allow": [],
@@ -198,7 +156,7 @@
     "www.al.rn.leg.br": {
       "url": "https://www.al.rn.leg.br/robots.txt",
       "status": 200,
-      "lido_em": "2026-12-23T18:52:45.900Z",
+      "lido_em": "2026-12-24T18:31:12.231Z",
       "crawl_delay_s": null,
       "disallow": [],
       "allow": [],
@@ -217,7 +175,6 @@
     "Índice de proposições por ano do processo (filtro \"ano\" da fonte); entram PL, PLC, PEC, PDL, PRES, VET e Mensagens. Situação = última tramitação, consultada em rodízio (no máximo RN_MAX_TRAMITACOES por execução; padrão 400).",
     "Leis: lista oficial do portal da ALRN com o PDF de cada lei. O serviço privado leisestaduais.com.br, linkado no portal, não é usado.",
     "Decretos do Governador: o Diário Oficial do RN só publica PDF diário, sem fonte estruturada; não coletados nesta versão.",
-    "Pendências desta execução: proposições 2023: 630 sem situação (tramitação) ainda; entram nas próximas execuções",
     "Falhas nesta execução: votações: HTTP 500 em https://api-transparencialegislativa.al.rn.leg.br/elegis-api-transp-legislativa/processo/37879/detalhamento-votacao/2464"
   ],
   "cursor": {
@@ -1757,7 +1714,7 @@
       "2023": "2026-12-23",
       "2024": "2026-12-23",
       "2025": "2026-12-23",
-      "2026": "2026-12-23"
+      "2026": "2026-12-24"
     }
   }
 }
