@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T18:12:18.672Z",
-  "verificado_em": "2026-12-24T18:12:18.672Z",
+  "atualizado_em": "2026-12-24T23:23:04.439Z",
+  "verificado_em": "2026-12-24T23:23:04.439Z",
   "periodo": {
     "inicio": "2026-10-25",
     "fim": "2027-01-23",
@@ -126,11 +126,15 @@
     "Relator: Câmara, campo \"relator\" da pauta; Senado, nome citado no texto do parecer que acompanha o item (\"Relator: Senador …\"). Sem isso, \"Informação não disponível em fonte oficial\".",
     "Arquivos de pauta de dias que saíram da janela não são apagados; sessoes.json lista só a janela atual.",
     "Câmara: a hora vem de \"dataHoraInicio\" da lista de eventos do Plenário. O detalhe do evento (/eventos/{id}) às vezes traz outro horário (ex.: evento 83066: 15:12 na lista, 10:00 no detalhe); a fonte não explica a diferença e o coletor não escolhe entre os dois além de usar a lista.",
-    "Senado: a página oficial da sessão mostra no resultado só os itens apreciados; itens \"Não apreciado\" constam da pauta dos dados abertos, mas podem não aparecer na página."
+    "Senado: a página oficial da sessão mostra no resultado só os itens apreciados; itens \"Não apreciado\" constam da pauta dos dados abertos, mas podem não aparecer na página.",
+    "Coleta incompleta: mantidas as sessões anteriores de camara, senado, congresso."
   ],
-  "falhas": [],
+  "falhas": [
+    "Câmara: coleta não concluída (fetch failed); mantidas as sessões da coleta anterior",
+    "Senado: coleta não concluída (fetch failed); mantidas as sessões da coleta anterior"
+  ],
   "execucao": {
-    "requisicoes": 178,
-    "retentativas": 0
+    "requisicoes": 23,
+    "retentativas": 20
   }
 }
