@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-24T12:37:58.805Z",
-  "ultima_execucao": "2026-12-24T12:37:30.675Z",
+  "atualizado_em": "2026-12-25T23:14:54.569Z",
+  "ultima_execucao": "2026-12-25T22:16:50.986Z",
   "uf": "MG",
   "casa": "cm-divinopolis",
   "orgao": "Câmara Municipal de Divinópolis",
   "host": "sapl.divinopolis.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-24"
+    "fim": "2026-12-25"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,16 +15,71 @@
       "titulo": "SAPL — Câmara Municipal de Divinópolis (API REST pública)",
       "url": "https://sapl.divinopolis.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Divinópolis",
-      "acessado_em": "2026-12-24"
+      "acessado_em": "2026-12-25"
     }
   ],
   "robots": {
-    "sapl.divinopolis.mg.leg.br": null
+    "sapl.divinopolis.mg.leg.br": {
+      "lido_em": "2026-12-25T22:16:50.986Z",
+      "status": 429,
+      "crawl_delay_s": null,
+      "intervalo_usado_s": 61,
+      "disallow": []
+    }
   },
   "execucao": {
-    "requisicoes": 1,
+    "requisicoes": 58,
     "falhas": [
-      "robots.txt: fetch failed"
+      "fluxo-registrovotacao: HTTP 429 em /api/sessao/registrovotacao/?o=-id&page=1&page_size=1000",
+      "fluxo-votoparlamentar: HTTP 429 em /api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000",
+      "fluxo-ordemdia: HTTP 429 em /api/sessao/ordemdia/?o=-id&page=1&page_size=1000",
+      "fluxo-expedientemateria: HTTP 429 em /api/sessao/expedientemateria/?o=-id&page=1&page_size=1000",
+      "fluxo-sessaoplenaria: HTTP 429 em /api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000",
+      "fluxo-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-id&page=1&page_size=1000",
+      "fluxo-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-id&page=1&page_size=1000",
+      "fluxo-tramitacao: HTTP 429 em /api/materia/tramitacao/?o=-id&page=1&page_size=1000",
+      "pend-materia-41199: HTTP 429 em /api/materia/materialegislativa/41199/",
+      "pend-materia-41187: HTTP 429 em /api/materia/materialegislativa/41187/",
+      "pend-materia-41194: HTTP 429 em /api/materia/materialegislativa/41194/",
+      "pend-materia-40785: HTTP 429 em /api/materia/materialegislativa/40785/",
+      "pend-materia-41030: HTTP 429 em /api/materia/materialegislativa/41030/",
+      "pend-materia-41161: HTTP 429 em /api/materia/materialegislativa/41161/",
+      "pend-materia-36911: HTTP 429 em /api/materia/materialegislativa/36911/",
+      "pend-materia-41150: HTTP 429 em /api/materia/materialegislativa/41150/",
+      "rev-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "rev-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-data_ultima_atualizacao&page=1&page_size=1000",
+      "tab-autores: HTTP 429 em /api/base/autor/?page=1&page_size=1000",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/41199/: HTTP 429",
+      "/api/materia/materialegislativa/41199/: HTTP 429",
+      "/api/materia/materialegislativa/41199/: HTTP 429",
+      "/api/materia/materialegislativa/41187/: HTTP 429",
+      "/api/materia/materialegislativa/41187/: HTTP 429",
+      "/api/materia/materialegislativa/41187/: HTTP 429",
+      "/api/materia/materialegislativa/41194/: HTTP 429"
     ]
   },
   "cobertura": {
@@ -206,7 +261,7 @@
       "status_tramitacao": "2026-12-21T13:52:53.915Z",
       "autores": "2026-11-06T11:04:53.652Z"
     },
-    "ultima_requisicao": "2026-12-24T12:37:30.675Z",
+    "ultima_requisicao": "2026-12-25T23:14:53.789Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

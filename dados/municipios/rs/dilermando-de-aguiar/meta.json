@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-24T12:38:00.803Z",
-  "ultima_execucao": "2026-12-24T12:37:30.479Z",
+  "atualizado_em": "2026-12-25T22:28:06.752Z",
+  "ultima_execucao": "2026-12-25T22:16:50.807Z",
   "uf": "RS",
   "casa": "cm-dilermando-de-aguiar",
   "orgao": "Câmara Municipal de Dilermando de Aguiar",
   "host": "sapl.dilermandodeaguiar.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-24"
+    "fim": "2026-12-25"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Dilermando de Aguiar (API REST pública)",
       "url": "https://sapl.dilermandodeaguiar.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Dilermando de Aguiar",
-      "acessado_em": "2026-12-24"
+      "acessado_em": "2026-12-25"
     }
   ],
   "robots": {
-    "sapl.dilermandodeaguiar.rs.leg.br": null
+    "sapl.dilermandodeaguiar.rs.leg.br": {
+      "lido_em": "2026-12-25T22:16:50.807Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 662,
-    "normas": 218,
+    "proposicoes": 664,
+    "normas": 219,
     "sessoes": 206,
     "itens_pauta": 926,
-    "votacoes": 422,
+    "votacoes": 424,
     "votacoes_por_situacao_dos_votos": {
       "em-coleta": 5,
-      "inexistentes-na-fonte": 399,
+      "inexistentes-na-fonte": 401,
       "coletados": 18
     },
     "votos_individuais": 198
@@ -91,15 +98,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1667,
+            "hi": 1669,
             "lo": 1244,
-            "n": 417,
+            "n": 419,
             "lo_data": "2024-01-25"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1652
+        "total_fonte": 1654
       },
       "votoparlamentar": {
         "faixas": [
@@ -156,41 +163,41 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2465,
+            "hi": 2467,
             "lo": 1858,
-            "n": 606,
+            "n": 608,
             "lo_data": "2024-07-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2427
+        "total_fonte": 2429
       },
       "normajuridica": {
         "faixas": [
           {
-            "hi": 220,
+            "hi": 221,
             "lo": 2,
-            "n": 218,
+            "n": 219,
             "lo_data": "2015-02-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 218
+        "total_fonte": 219
       },
       "tramitacao": {
         "faixas": [
           {
-            "hi": 7576,
+            "hi": 7584,
             "lo": 5945,
-            "n": 1625,
+            "n": 1633,
             "lo_data": "2024-11-06"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 7513
+        "total_fonte": 7521
       }
     },
     "tabelas_em": {
@@ -204,9 +211,9 @@
       "filiacoes": "2026-12-09T03:27:42.520Z",
       "parlamentares": "2026-12-10T21:11:23.704Z",
       "status_tramitacao": "2026-12-21T13:21:29.743Z",
-      "autores": "2026-11-06T10:56:47.323Z"
+      "autores": "2026-12-25T22:28:06.752Z"
     },
-    "ultima_requisicao": "2026-12-24T12:37:30.479Z",
+    "ultima_requisicao": "2026-12-25T22:28:04.208Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

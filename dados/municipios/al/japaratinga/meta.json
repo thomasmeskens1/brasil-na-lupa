@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-24T12:37:45.849Z",
-  "ultima_execucao": "2026-12-24T12:37:32.532Z",
+  "atualizado_em": "2026-12-25T22:26:18.382Z",
+  "ultima_execucao": "2026-12-25T22:16:52.462Z",
   "uf": "AL",
   "casa": "cm-japaratinga",
   "orgao": "Câmara Municipal de Japaratinga",
   "host": "sapl.japaratinga.al.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-24"
+    "fim": "2026-12-25"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Japaratinga (API REST pública)",
       "url": "https://sapl.japaratinga.al.leg.br/api/",
       "orgao": "Câmara Municipal de Japaratinga",
-      "acessado_em": "2026-12-24"
+      "acessado_em": "2026-12-25"
     }
   ],
   "robots": {
-    "sapl.japaratinga.al.leg.br": null
+    "sapl.japaratinga.al.leg.br": {
+      "lido_em": "2026-12-25T22:16:52.462Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,13 +81,13 @@
   "contagens": {
     "parlamentares": 13,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 333,
+    "proposicoes": 338,
     "normas": 205,
     "sessoes": 23,
-    "itens_pauta": 130,
-    "votacoes": 96,
+    "itens_pauta": 137,
+    "votacoes": 102,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 85,
+      "inexistentes-na-fonte": 91,
       "coletados": 11
     },
     "votos_individuais": 91
@@ -90,15 +97,15 @@
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 128,
+            "hi": 134,
             "lo": 4,
-            "n": 96,
+            "n": 102,
             "lo_data": "2026-03-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 96
+        "total_fonte": 95
       },
       "votoparlamentar": {
         "faixas": [
@@ -116,15 +123,15 @@
       "ordemdia": {
         "faixas": [
           {
-            "hi": 152,
+            "hi": 160,
             "lo": 15,
-            "n": 130,
+            "n": 137,
             "lo_data": "2026-03-05"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 129
+        "total_fonte": 133
       },
       "expedientemateria": {
         "faixas": [],
@@ -148,15 +155,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 1835,
+            "hi": 1840,
             "lo": 1579,
-            "n": 254,
+            "n": 259,
             "lo_data": "2015-04-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1803
+        "total_fonte": 1806
       },
       "normajuridica": {
         "faixas": [
@@ -187,11 +194,11 @@
       "tipos_sessao": "2026-12-15T13:43:24.762Z",
       "partidos": "2026-12-16T16:15:27.475Z",
       "filiacoes": "2026-12-17T21:45:24.360Z",
-      "parlamentares": "2026-11-30T17:12:46.554Z",
+      "parlamentares": "2026-12-25T22:26:18.382Z",
       "status_tramitacao": "2026-12-02T14:51:33.350Z",
       "autores": "2026-12-04T06:25:06.764Z"
     },
-    "ultima_requisicao": "2026-12-24T12:37:32.532Z",
+    "ultima_requisicao": "2026-12-25T22:26:03.151Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
