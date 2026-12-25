@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-24T20:25:52.569Z",
-  "ultima_execucao": "2026-12-24T20:02:26.084Z",
+  "atualizado_em": "2026-12-25T20:18:08.465Z",
+  "ultima_execucao": "2026-12-25T19:54:43.873Z",
   "uf": "PI",
   "casa": "alepi",
   "orgao": "Assembleia Legislativa do Estado do Piauí (Alepi)",
   "host": "sapl.al.pi.leg.br",
   "periodo": {
     "inicio": "2023-02-01",
-    "fim": "2026-12-24"
+    "fim": "2026-12-25"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,24 +15,53 @@
       "titulo": "SAPL — Assembleia Legislativa do Estado do Piauí (Alepi) (API REST pública)",
       "url": "https://sapl.al.pi.leg.br/api/",
       "orgao": "Assembleia Legislativa do Estado do Piauí (Alepi)",
-      "acessado_em": "2026-12-24"
+      "acessado_em": "2026-12-25"
     }
   ],
   "robots": {
     "sapl.al.pi.leg.br": {
-      "lido_em": "2026-12-24T20:02:26.084Z",
-      "status": 200,
-      "crawl_delay_s": 60,
+      "lido_em": "2026-12-25T19:54:43.873Z",
+      "status": 429,
+      "crawl_delay_s": null,
       "intervalo_usado_s": 61,
-      "disallow": [
-        "/materia/docacessorio/pdf/*",
-        "/materia/docacessorio/zip/*"
-      ]
+      "disallow": []
     }
   },
   "execucao": {
     "requisicoes": 24,
-    "falhas": []
+    "falhas": [
+      "fluxo-registrovotacao: HTTP 429 em /api/sessao/registrovotacao/?o=-id&page=1&page_size=1000",
+      "fluxo-votoparlamentar: HTTP 429 em /api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000",
+      "fluxo-ordemdia: HTTP 429 em /api/sessao/ordemdia/?o=-id&page=1&page_size=1000",
+      "fluxo-expedientemateria: HTTP 429 em /api/sessao/expedientemateria/?o=-id&page=1&page_size=1000",
+      "fluxo-sessaoplenaria: HTTP 429 em /api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000",
+      "fluxo-materialegislativa: HTTP 429 em /api/materia/materialegislativa/?o=-id&page=1&page_size=1000",
+      "fluxo-normajuridica: HTTP 429 em /api/norma/normajuridica/?o=-id&page=1&page_size=1000",
+      "fluxo-tramitacao: HTTP 429 em /api/materia/tramitacao/?o=-id&page=1&page_size=1000",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/registrovotacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/votoparlamentar/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/ordemdia/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/expedientemateria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/sessao/sessaoplenaria/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/materialegislativa/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/norma/normajuridica/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429",
+      "/api/materia/tramitacao/?o=-id&page=1&page_size=1000: HTTP 429"
+    ]
   },
   "cobertura": {
     "registrovotacao": {
@@ -214,7 +243,7 @@
       "status_tramitacao": "2026-12-13T06:00:16.831Z",
       "autores": "2026-12-14T05:29:30.015Z"
     },
-    "ultima_requisicao": "2026-12-24T20:25:49.304Z",
+    "ultima_requisicao": "2026-12-25T20:18:07.053Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
