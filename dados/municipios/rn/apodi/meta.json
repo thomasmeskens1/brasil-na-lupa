@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-26T21:10:19.390Z",
-  "ultima_execucao": "2026-12-26T21:09:56.357Z",
+  "atualizado_em": "2026-12-28T14:41:23.847Z",
+  "ultima_execucao": "2026-12-28T14:31:01.689Z",
   "uf": "RN",
   "casa": "cm-apodi",
   "orgao": "Câmara Municipal de Apodi",
   "host": "sapl.apodi.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-26"
+    "fim": "2026-12-28"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Apodi (API REST pública)",
       "url": "https://sapl.apodi.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Apodi",
-      "acessado_em": "2026-12-26"
+      "acessado_em": "2026-12-28"
     }
   ],
   "robots": {
-    "sapl.apodi.rn.leg.br": null
+    "sapl.apodi.rn.leg.br": {
+      "lido_em": "2026-12-28T14:31:01.689Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 11,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -188,7 +195,7 @@
       "legislaturas": "2026-12-16T23:50:02.032Z",
       "tipos_resultado": "2026-12-23T22:30:34.126Z",
       "tipos_materia": "2026-12-25T12:32:56.670Z",
-      "mandatos": "2026-11-21T13:44:21.768Z",
+      "mandatos": "2026-12-28T14:41:23.847Z",
       "tipos_norma": "2026-11-23T16:17:49.384Z",
       "tipos_sessao": "2026-11-28T00:57:10.613Z",
       "partidos": "2026-12-07T00:04:48.896Z",
@@ -197,7 +204,7 @@
       "status_tramitacao": "2026-12-11T22:16:03.280Z",
       "autores": "2026-12-13T07:19:27.921Z"
     },
-    "ultima_requisicao": "2026-12-26T21:09:56.357Z",
+    "ultima_requisicao": "2026-12-28T14:41:18.672Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
