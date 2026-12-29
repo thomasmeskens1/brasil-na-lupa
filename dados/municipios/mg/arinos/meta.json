@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:34.557Z",
-  "ultima_execucao": "2026-12-28T14:31:03.322Z",
+  "atualizado_em": "2026-12-29T23:07:27.329Z",
+  "ultima_execucao": "2026-12-29T22:56:05.851Z",
   "uf": "MG",
   "casa": "cm-arinos",
   "orgao": "Câmara Municipal de Arinos",
   "host": "sapl.arinos.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Arinos (API REST pública)",
       "url": "https://sapl.arinos.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Arinos",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.arinos.mg.leg.br": null
+    "sapl.arinos.mg.leg.br": {
+      "lido_em": "2026-12-29T22:56:05.851Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -196,7 +203,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-17T11:59:18.890Z",
       "tipos_resultado": "2026-12-23T22:31:37.351Z",
-      "tipos_materia": "2026-12-02T00:19:49.489Z",
+      "tipos_materia": "2026-12-29T23:07:27.328Z",
       "mandatos": "2026-12-03T19:27:55.618Z",
       "tipos_norma": "2026-12-05T15:01:24.189Z",
       "tipos_sessao": "2026-12-07T00:13:59.697Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-14T23:03:59.182Z",
       "autores": "2026-12-16T08:24:43.781Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:03.322Z",
+    "ultima_requisicao": "2026-12-29T23:07:18.501Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

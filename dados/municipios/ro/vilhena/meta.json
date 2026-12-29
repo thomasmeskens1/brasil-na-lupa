@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:49.478Z",
-  "ultima_execucao": "2026-12-28T14:31:02.157Z",
+  "atualizado_em": "2026-12-29T23:15:28.174Z",
+  "ultima_execucao": "2026-12-29T22:56:04.697Z",
   "uf": "RO",
   "casa": "cm-vilhena",
   "orgao": "Câmara Municipal de Vilhena - RO",
   "host": "sapl.vilhena.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Vilhena - RO (API REST pública)",
       "url": "https://sapl.vilhena.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Vilhena - RO",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.vilhena.ro.leg.br": null
+    "sapl.vilhena.ro.leg.br": {
+      "lido_em": "2026-12-29T22:56:04.697Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 15,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 2585,
+    "proposicoes": 2593,
     "normas": 982,
     "sessoes": 205,
     "itens_pauta": 1765,
@@ -195,7 +202,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-23T22:39:36.128Z",
       "tipos_resultado": "2026-12-25T12:42:03.673Z",
-      "tipos_materia": "2026-12-03T19:27:54.002Z",
+      "tipos_materia": "2026-12-29T23:15:28.174Z",
       "mandatos": "2026-12-05T15:01:20.194Z",
       "tipos_norma": "2026-12-07T00:13:56.746Z",
       "tipos_sessao": "2026-12-08T17:29:32.535Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-14T23:12:05.098Z",
       "autores": "2026-12-16T23:59:56.117Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:02.157Z",
+    "ultima_requisicao": "2026-12-29T23:15:26.488Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

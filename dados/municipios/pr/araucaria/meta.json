@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:35.396Z",
-  "ultima_execucao": "2026-12-28T14:31:03.238Z",
+  "atualizado_em": "2026-12-29T23:55:06.967Z",
+  "ultima_execucao": "2026-12-29T22:56:05.766Z",
   "uf": "PR",
   "casa": "cm-araucaria",
   "orgao": "Câmara Municipal de Araucária",
   "host": "sapl.araucaria.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araucária (API REST pública)",
       "url": "https://sapl.araucaria.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Araucária",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.araucaria.pr.leg.br": null
+    "sapl.araucaria.pr.leg.br": {
+      "lido_em": "2026-12-29T22:56:05.766Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 59,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -57,7 +64,7 @@
       "concluida": true
     },
     "tramitacao": {
-      "desde": "2025-10-20",
+      "desde": "2025-08-28",
       "concluida": false
     }
   },
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 15,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 7084,
+    "proposicoes": 7092,
     "normas": 508,
     "sessoes": 306,
     "itens_pauta": 13780,
@@ -184,9 +191,9 @@
         "faixas": [
           {
             "hi": 153745,
-            "lo": 126431,
-            "n": 27048,
-            "lo_data": "2025-10-20"
+            "lo": 122930,
+            "n": 30461,
+            "lo_data": "2025-08-28"
           }
         ],
         "concluido": false,
@@ -197,7 +204,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-17T12:07:25.826Z",
       "tipos_resultado": "2026-12-23T22:41:38.215Z",
-      "tipos_materia": "2026-12-02T00:20:46.629Z",
+      "tipos_materia": "2026-12-29T23:15:30.897Z",
       "mandatos": "2026-12-03T19:27:56.929Z",
       "tipos_norma": "2026-12-05T15:01:24.903Z",
       "tipos_sessao": "2026-12-07T00:14:00.016Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-14T23:13:07.478Z",
       "autores": "2026-12-16T08:33:53.186Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:03.238Z",
+    "ultima_requisicao": "2026-12-29T23:55:05.686Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:32:00.549Z",
-  "ultima_execucao": "2026-12-28T14:31:05.121Z",
+  "atualizado_em": "2026-12-29T23:07:35.704Z",
+  "ultima_execucao": "2026-12-29T22:56:07.628Z",
   "uf": "PR",
   "casa": "cm-cornelio-procopio",
   "orgao": "Câmara Municipal de Cornélio Procópio",
   "host": "sapl.cornelioprocopio.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cornélio Procópio (API REST pública)",
       "url": "https://sapl.cornelioprocopio.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Cornélio Procópio",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.cornelioprocopio.pr.leg.br": null
+    "sapl.cornelioprocopio.pr.leg.br": {
+      "lido_em": "2026-12-29T22:56:07.628Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,9 +81,9 @@
   "contagens": {
     "parlamentares": 14,
     "parlamentares_em_exercicio": 13,
-    "proposicoes": 2637,
+    "proposicoes": 2640,
     "normas": 286,
-    "sessoes": 48,
+    "sessoes": 49,
     "itens_pauta": 590,
     "votacoes": 395,
     "votacoes_por_situacao_dos_votos": {
@@ -141,28 +148,28 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 65,
+            "hi": 66,
             "lo": 6,
-            "n": 48,
+            "n": 49,
             "lo_data": "2026-06-30"
           }
         ],
         "concluido": true,
         "tamanho_pagina": null,
-        "total_fonte": 47
+        "total_fonte": 48
       },
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2654,
+            "hi": 2657,
             "lo": 1,
-            "n": 2637,
+            "n": 2640,
             "lo_data": "2026-06-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2637
+        "total_fonte": 2640
       },
       "normajuridica": {
         "faixas": [
@@ -180,21 +187,21 @@
       "tramitacao": {
         "faixas": [
           {
-            "hi": 1156,
+            "hi": 1162,
             "lo": 1,
-            "n": 1112,
+            "n": 1118,
             "lo_data": "2026-06-22"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1110
+        "total_fonte": 1116
       }
     },
     "tabelas_em": {
       "legislaturas": "2026-12-21T13:21:27.767Z",
       "tipos_resultado": "2026-12-24T12:48:48.433Z",
-      "tipos_materia": "2026-11-17T14:46:27.086Z",
+      "tipos_materia": "2026-12-29T23:07:35.703Z",
       "mandatos": "2026-11-18T23:51:24.885Z",
       "tipos_norma": "2026-11-27T01:25:27.558Z",
       "tipos_sessao": "2026-12-05T23:54:17.331Z",
@@ -204,7 +211,7 @@
       "status_tramitacao": "2026-12-17T12:16:38.993Z",
       "autores": "2026-12-18T21:34:39.127Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:05.121Z",
+    "ultima_requisicao": "2026-12-29T23:07:23.530Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:56.294Z",
-  "ultima_execucao": "2026-12-28T14:31:05.030Z",
+  "atualizado_em": "2026-12-29T23:07:34.398Z",
+  "ultima_execucao": "2026-12-29T22:56:07.537Z",
   "uf": "RS",
   "casa": "cm-constantina",
   "orgao": "Câmara Municipal de Constantina",
   "host": "sapl.constantina.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Constantina (API REST pública)",
       "url": "https://sapl.constantina.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Constantina",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.constantina.rs.leg.br": null
+    "sapl.constantina.rs.leg.br": {
+      "lido_em": "2026-12-29T22:56:07.537Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,70 +81,70 @@
   "contagens": {
     "parlamentares": 12,
     "parlamentares_em_exercicio": 8,
-    "proposicoes": 537,
+    "proposicoes": 538,
     "normas": 107,
     "sessoes": 203,
-    "itens_pauta": 1005,
-    "votacoes": 502,
+    "itens_pauta": 1019,
+    "votacoes": 513,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 166,
-      "coletados": 336
+      "coletados": 347
     },
-    "votos_individuais": 2938
+    "votos_individuais": 3037
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 1389,
+            "hi": 1400,
             "lo": 884,
-            "n": 502,
+            "n": 513,
             "lo_data": "2023-11-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1353
+        "total_fonte": 1364
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 8575,
+            "hi": 8674,
             "lo": 5620,
-            "n": 2938,
+            "n": 3037,
             "lo_data": "2024-12-09"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 8540
+        "total_fonte": 8639
       },
       "ordemdia": {
         "faixas": [
           {
-            "hi": 1930,
+            "hi": 1941,
             "lo": 1410,
-            "n": 502,
+            "n": 513,
             "lo_data": "2023-11-27"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1825
+        "total_fonte": 1836
       },
       "expedientemateria": {
         "faixas": [
           {
-            "hi": 1795,
+            "hi": 1798,
             "lo": 1290,
-            "n": 501,
+            "n": 504,
             "lo_data": "2023-10-16"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1765
+        "total_fonte": 1768
       },
       "sessaoplenaria": {
         "faixas": [
@@ -155,15 +162,15 @@
       "materialegislativa": {
         "faixas": [
           {
-            "hi": 2298,
+            "hi": 2299,
             "lo": 1788,
-            "n": 506,
+            "n": 507,
             "lo_data": "2024-01-03"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 2250
+        "total_fonte": 2251
       },
       "normajuridica": {
         "faixas": [
@@ -195,7 +202,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-21T13:21:26.943Z",
       "tipos_resultado": "2026-12-24T12:48:48.988Z",
-      "tipos_materia": "2026-11-17T14:46:26.883Z",
+      "tipos_materia": "2026-12-29T23:07:34.397Z",
       "mandatos": "2026-11-18T23:51:25.674Z",
       "tipos_norma": "2026-11-27T01:24:28.306Z",
       "tipos_sessao": "2026-12-05T23:43:07.341Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-17T11:59:23.357Z",
       "autores": "2026-12-18T21:34:39.977Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:05.030Z",
+    "ultima_requisicao": "2026-12-29T23:07:23.532Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

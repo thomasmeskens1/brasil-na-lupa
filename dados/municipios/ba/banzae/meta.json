@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:33.409Z",
-  "ultima_execucao": "2026-12-28T14:31:03.408Z",
+  "atualizado_em": "2026-12-29T23:15:32.756Z",
+  "ultima_execucao": "2026-12-29T22:56:05.934Z",
   "uf": "BA",
   "casa": "cm-banzae",
   "orgao": "Câmara Municipal de Banzaê",
   "host": "sapl.banzae.ba.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Banzaê (API REST pública)",
       "url": "https://sapl.banzae.ba.leg.br/api/",
       "orgao": "Câmara Municipal de Banzaê",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.banzae.ba.leg.br": null
+    "sapl.banzae.ba.leg.br": {
+      "lido_em": "2026-12-29T22:56:05.934Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,12 +84,12 @@
     "proposicoes": 629,
     "normas": 186,
     "sessoes": 162,
-    "itens_pauta": 823,
+    "itens_pauta": 831,
     "votacoes": 414,
     "votacoes_por_situacao_dos_votos": {
-      "inexistentes-na-fonte": 367,
-      "em-coleta": 32,
-      "coletados": 15
+      "inexistentes-na-fonte": 375,
+      "coletados": 15,
+      "em-coleta": 24
     },
     "votos_individuais": 146
   },
@@ -198,7 +205,7 @@
       "tipos_resultado": "2026-12-17T12:07:26.901Z",
       "tipos_materia": "2026-12-18T21:42:42.602Z",
       "mandatos": "2026-12-23T22:39:38.995Z",
-      "tipos_norma": "2026-12-03T19:27:56.997Z",
+      "tipos_norma": "2026-12-29T23:15:32.756Z",
       "tipos_sessao": "2026-12-05T15:01:27.163Z",
       "partidos": "2026-12-07T00:14:00.281Z",
       "filiacoes": "2026-12-08T17:29:35.800Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-11T22:25:14.448Z",
       "autores": "2026-12-14T23:12:09.158Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:03.408Z",
+    "ultima_requisicao": "2026-12-29T23:15:26.509Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

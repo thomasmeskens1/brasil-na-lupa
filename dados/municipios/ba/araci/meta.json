@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:45.841Z",
-  "ultima_execucao": "2026-12-28T14:31:02.591Z",
+  "atualizado_em": "2026-12-29T23:07:26.248Z",
+  "ultima_execucao": "2026-12-29T22:56:05.128Z",
   "uf": "BA",
   "casa": "cm-araci",
   "orgao": "Câmara Municipal de Araci",
   "host": "sapl.araci.ba.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Araci (API REST pública)",
       "url": "https://sapl.araci.ba.leg.br/api/",
       "orgao": "Câmara Municipal de Araci",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.araci.ba.leg.br": null
+    "sapl.araci.ba.leg.br": {
+      "lido_em": "2026-12-29T22:56:05.128Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -195,7 +202,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-16T23:59:01.100Z",
       "tipos_resultado": "2026-12-23T22:35:35.369Z",
-      "tipos_materia": "2026-12-02T00:19:46.115Z",
+      "tipos_materia": "2026-12-29T23:07:26.247Z",
       "mandatos": "2026-12-03T19:27:55.001Z",
       "tipos_norma": "2026-12-05T15:01:21.807Z",
       "tipos_sessao": "2026-12-07T00:13:58.074Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-14T23:12:06.916Z",
       "autores": "2026-12-16T08:32:48.670Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:02.591Z",
+    "ultima_requisicao": "2026-12-29T23:07:18.494Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

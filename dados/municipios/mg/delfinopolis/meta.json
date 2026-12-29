@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:32:07.855Z",
-  "ultima_execucao": "2026-12-28T14:31:05.812Z",
+  "atualizado_em": "2026-12-29T23:05:44.234Z",
+  "ultima_execucao": "2026-12-29T22:56:08.232Z",
   "uf": "MG",
   "casa": "cm-delfinopolis",
   "orgao": "Câmara Municipal de Delfinópolis",
   "host": "sapl.delfinopolis.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Delfinópolis (API REST pública)",
       "url": "https://sapl.delfinopolis.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Delfinópolis",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.delfinopolis.mg.leg.br": null
+    "sapl.delfinopolis.mg.leg.br": {
+      "lido_em": "2026-12-29T22:56:08.232Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -188,7 +195,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-25T22:26:04.888Z",
       "tipos_resultado": "2026-12-27T12:04:21.105Z",
-      "tipos_materia": "2026-11-30T17:13:32.649Z",
+      "tipos_materia": "2026-12-29T23:05:44.234Z",
       "mandatos": "2026-12-02T14:51:19.678Z",
       "tipos_norma": "2026-12-04T06:24:55.020Z",
       "tipos_sessao": "2026-12-05T23:41:08.131Z",
@@ -198,7 +205,7 @@
       "status_tramitacao": "2026-12-14T23:02:11.398Z",
       "autores": "2026-12-21T13:19:29.076Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:05.812Z",
+    "ultima_requisicao": "2026-12-29T23:05:21.534Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:54.535Z",
-  "ultima_execucao": "2026-12-28T14:31:04.776Z",
+  "atualizado_em": "2026-12-29T23:15:34.829Z",
+  "ultima_execucao": "2026-12-29T22:56:07.281Z",
   "uf": "MG",
   "casa": "cm-congonhas",
   "orgao": "Câmara Municipal de Congonhas",
   "host": "sapl.congonhas.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Congonhas (API REST pública)",
       "url": "https://sapl.congonhas.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Congonhas",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.congonhas.mg.leg.br": null
+    "sapl.congonhas.mg.leg.br": {
+      "lido_em": "2026-12-29T22:56:07.282Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,11 @@
     "proposicoes": 5817,
     "normas": 898,
     "sessoes": 207,
-    "itens_pauta": 5557,
+    "itens_pauta": 5565,
     "votacoes": 1647,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 37,
-      "inexistentes-na-fonte": 1485,
+      "em-coleta": 29,
+      "inexistentes-na-fonte": 1493,
       "nao-se-aplica": 121,
       "coletados": 4
     },
@@ -198,7 +205,7 @@
       "legislaturas": "2026-12-21T13:29:35.159Z",
       "tipos_resultado": "2026-12-22T23:21:39.979Z",
       "tipos_materia": "2026-12-24T12:56:52.055Z",
-      "mandatos": "2026-11-19T00:03:33.181Z",
+      "mandatos": "2026-12-29T23:15:34.829Z",
       "tipos_norma": "2026-11-27T01:36:31.972Z",
       "tipos_sessao": "2026-12-05T23:54:14.424Z",
       "partidos": "2026-12-07T17:48:55.857Z",
@@ -207,7 +214,7 @@
       "status_tramitacao": "2026-12-17T12:10:32.770Z",
       "autores": "2026-12-18T21:47:47.924Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:04.776Z",
+    "ultima_requisicao": "2026-12-29T23:15:33.366Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

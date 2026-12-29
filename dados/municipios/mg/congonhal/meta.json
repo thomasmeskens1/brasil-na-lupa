@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:19.591Z",
-  "ultima_execucao": "2026-12-28T14:31:04.627Z",
+  "atualizado_em": "2026-12-29T23:07:35.303Z",
+  "ultima_execucao": "2026-12-29T22:56:07.162Z",
   "uf": "MG",
   "casa": "cm-congonhal",
   "orgao": "Câmara Municipal de Congonhal",
   "host": "sapl.congonhal.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Congonhal (API REST pública)",
       "url": "https://sapl.congonhal.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Congonhal",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.congonhal.mg.leg.br": null
+    "sapl.congonhal.mg.leg.br": {
+      "lido_em": "2026-12-29T22:56:07.162Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -195,7 +202,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-22T22:45:03.647Z",
       "tipos_resultado": "2026-12-24T12:48:44.929Z",
-      "tipos_materia": "2026-11-17T14:46:26.289Z",
+      "tipos_materia": "2026-12-29T23:07:35.303Z",
       "mandatos": "2026-11-18T23:51:25.060Z",
       "tipos_norma": "2026-11-27T01:24:29.916Z",
       "tipos_sessao": "2026-12-07T17:40:47.335Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-18T21:34:36.310Z",
       "autores": "2026-12-21T13:22:26.944Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:04.627Z",
+    "ultima_requisicao": "2026-12-29T23:07:23.527Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

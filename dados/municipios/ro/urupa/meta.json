@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:54.323Z",
-  "ultima_execucao": "2026-12-28T14:31:01.793Z",
+  "atualizado_em": "2026-12-29T23:07:23.360Z",
+  "ultima_execucao": "2026-12-29T22:56:04.333Z",
   "uf": "RO",
   "casa": "cm-urupa",
   "orgao": "Câmara Municipal de Urupá",
   "host": "sapl.urupa.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Urupá (API REST pública)",
       "url": "https://sapl.urupa.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Urupá",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.urupa.ro.leg.br": null
+    "sapl.urupa.ro.leg.br": {
+      "lido_em": "2026-12-29T22:56:04.333Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,7 +82,7 @@
     "parlamentares": 9,
     "parlamentares_em_exercicio": 9,
     "proposicoes": 446,
-    "normas": 310,
+    "normas": 313,
     "sessoes": 225,
     "itens_pauta": 444,
     "votacoes": 174,
@@ -169,15 +176,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 985,
+            "hi": 988,
             "lo": 671,
-            "n": 308,
+            "n": 311,
             "lo_data": "2022-08-02"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 957
+        "total_fonte": 960
       },
       "tramitacao": {
         "faixas": [
@@ -198,7 +205,7 @@
       "tipos_resultado": "2026-12-16T23:50:56.169Z",
       "tipos_materia": "2026-12-23T22:31:30.726Z",
       "mandatos": "2026-12-25T12:33:55.755Z",
-      "tipos_norma": "2026-11-23T16:26:56.360Z",
+      "tipos_norma": "2026-12-29T23:07:23.360Z",
       "tipos_sessao": "2026-11-28T01:05:12.566Z",
       "partidos": "2026-12-05T15:01:20.117Z",
       "filiacoes": "2026-12-07T00:13:55.520Z",
@@ -206,7 +213,7 @@
       "status_tramitacao": "2026-12-10T07:23:16.122Z",
       "autores": "2026-12-11T22:17:02.894Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:01.793Z",
+    "ultima_requisicao": "2026-12-29T23:07:18.482Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:32:08.433Z",
-  "ultima_execucao": "2026-12-28T14:31:05.442Z",
+  "atualizado_em": "2026-12-29T23:05:36.002Z",
+  "ultima_execucao": "2026-12-29T22:56:07.768Z",
   "uf": "RN",
   "casa": "cm-cruzeta",
   "orgao": "Câmara Municipal de Cruzeta",
   "host": "sapl.cruzeta.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Cruzeta (API REST pública)",
       "url": "https://sapl.cruzeta.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Cruzeta",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.cruzeta.rn.leg.br": null
+    "sapl.cruzeta.rn.leg.br": {
+      "lido_em": "2026-12-29T22:56:07.768Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -188,7 +195,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-25T22:26:10.606Z",
-      "tipos_resultado": "2026-11-17T14:52:31.088Z",
+      "tipos_resultado": "2026-12-29T23:05:36.002Z",
       "tipos_materia": "2026-12-04T06:32:58.633Z",
       "mandatos": "2026-12-05T23:49:13.944Z",
       "tipos_norma": "2026-12-07T17:40:49.339Z",
@@ -199,7 +206,7 @@
       "status_tramitacao": "2026-12-21T13:19:32.013Z",
       "autores": "2026-12-24T12:47:44.516Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:05.442Z",
+    "ultima_requisicao": "2026-12-29T23:05:21.531Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

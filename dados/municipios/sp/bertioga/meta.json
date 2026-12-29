@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-28T14:31:24.672Z",
-  "ultima_execucao": "2026-12-28T14:31:04.302Z",
+  "atualizado_em": "2026-12-29T23:15:37.929Z",
+  "ultima_execucao": "2026-12-29T22:56:06.837Z",
   "uf": "SP",
   "casa": "cm-bertioga",
   "orgao": "Câmara Municipal de Bertioga",
   "host": "sapl.bertioga.sp.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-29"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Bertioga (API REST pública)",
       "url": "https://sapl.bertioga.sp.leg.br/api/",
       "orgao": "Câmara Municipal de Bertioga",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-29"
     }
   ],
   "robots": {
-    "sapl.bertioga.sp.leg.br": null
+    "sapl.bertioga.sp.leg.br": {
+      "lido_em": "2026-12-29T22:56:06.837Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -77,11 +84,12 @@
     "proposicoes": 1022,
     "normas": 662,
     "sessoes": 198,
-    "itens_pauta": 537,
+    "itens_pauta": 545,
     "votacoes": 100,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 88,
-      "em-coleta": 12
+      "coletados": 8,
+      "em-coleta": 4
     },
     "votos_individuais": 100
   },
@@ -201,11 +209,11 @@
       "tipos_sessao": "2026-12-18T21:42:45.550Z",
       "partidos": "2026-12-21T13:29:32.361Z",
       "filiacoes": "2026-12-22T22:53:10.306Z",
-      "parlamentares": "2026-12-03T19:27:59.192Z",
+      "parlamentares": "2026-12-29T23:15:37.929Z",
       "status_tramitacao": "2026-12-05T15:01:28.550Z",
       "autores": "2026-12-08T17:29:37.886Z"
     },
-    "ultima_requisicao": "2026-12-28T14:31:04.302Z",
+    "ultima_requisicao": "2026-12-29T23:15:33.367Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
