@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-29T01:22:18.308Z",
-  "ultima_execucao": "2026-12-29T01:22:04.125Z",
+  "atualizado_em": "2026-12-30T13:07:43.647Z",
+  "ultima_execucao": "2026-12-30T12:58:23.186Z",
   "uf": "RN",
   "casa": "cm-lagoa-nova",
   "orgao": "Câmara Municipal de Lagoa Nova",
   "host": "sapl.lagoanova.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lagoa Nova (API REST pública)",
       "url": "https://sapl.lagoanova.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Lagoa Nova",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-30"
     }
   ],
   "robots": {
-    "sapl.lagoanova.rn.leg.br": null
+    "sapl.lagoanova.rn.leg.br": {
+      "lido_em": "2026-12-30T12:58:23.186Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 10,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -193,12 +200,12 @@
       "tipos_norma": "2026-12-17T21:45:31.323Z",
       "tipos_sessao": "2026-12-19T20:48:06.891Z",
       "partidos": "2026-12-27T12:04:35.710Z",
-      "filiacoes": "2026-11-26T01:24:32.505Z",
+      "filiacoes": "2026-12-30T13:07:43.647Z",
       "parlamentares": "2026-12-02T14:52:30.972Z",
       "status_tramitacao": "2026-12-04T06:25:06.251Z",
       "autores": "2026-12-07T17:39:06.736Z"
     },
-    "ultima_requisicao": "2026-12-29T01:22:04.125Z",
+    "ultima_requisicao": "2026-12-30T13:07:33.186Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

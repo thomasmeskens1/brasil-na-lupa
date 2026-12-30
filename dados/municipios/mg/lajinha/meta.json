@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-29T01:22:17.997Z",
-  "ultima_execucao": "2026-12-29T01:22:04.184Z",
+  "atualizado_em": "2026-12-30T13:09:43.435Z",
+  "ultima_execucao": "2026-12-30T12:58:23.220Z",
   "uf": "MG",
   "casa": "cm-lajinha",
   "orgao": "Câmara Municipal de Lajinha",
   "host": "sapl.lajinha.mg.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-28"
+    "fim": "2026-12-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Lajinha (API REST pública)",
       "url": "https://sapl.lajinha.mg.leg.br/api/",
       "orgao": "Câmara Municipal de Lajinha",
-      "acessado_em": "2026-12-28"
+      "acessado_em": "2026-12-30"
     }
   ],
   "robots": {
-    "sapl.lajinha.mg.leg.br": null
+    "sapl.lajinha.mg.leg.br": {
+      "lido_em": "2026-12-30T12:58:23.220Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -200,12 +207,12 @@
       "tipos_norma": "2026-12-19T20:54:08.850Z",
       "tipos_sessao": "2026-12-22T00:04:54.874Z",
       "partidos": "2026-12-27T12:06:36.035Z",
-      "filiacoes": "2026-11-26T01:34:37.816Z",
+      "filiacoes": "2026-12-30T13:09:43.434Z",
       "parlamentares": "2026-12-02T15:01:35.707Z",
       "status_tramitacao": "2026-12-04T06:38:08.879Z",
       "autores": "2026-12-07T17:49:04.963Z"
     },
-    "ultima_requisicao": "2026-12-29T01:22:04.184Z",
+    "ultima_requisicao": "2026-12-30T13:09:35.283Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
