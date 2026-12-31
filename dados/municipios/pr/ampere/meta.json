@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-29T13:41:44.164Z",
-  "ultima_execucao": "2026-12-29T13:41:18.797Z",
+  "atualizado_em": "2026-12-31T00:01:23.990Z",
+  "ultima_execucao": "2026-12-30T23:53:03.523Z",
   "uf": "PR",
   "casa": "cm-ampere",
   "orgao": "Câmara Municipal de Ampére",
   "host": "sapl.ampere.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-29"
+    "fim": "2026-12-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Ampére (API REST pública)",
       "url": "https://sapl.ampere.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Ampére",
-      "acessado_em": "2026-12-29"
+      "acessado_em": "2026-12-30"
     }
   ],
   "robots": {
-    "sapl.ampere.pr.leg.br": null
+    "sapl.ampere.pr.leg.br": {
+      "lido_em": "2026-12-30T23:53:03.523Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 9,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -178,7 +185,7 @@
       }
     },
     "tabelas_em": {
-      "legislaturas": "2026-11-15T12:57:51.842Z",
+      "legislaturas": "2026-12-31T00:01:23.990Z",
       "tipos_resultado": "2026-11-17T01:17:10.315Z",
       "tipos_materia": "2026-11-18T14:19:22.738Z",
       "mandatos": "2026-11-21T13:42:17.142Z",
@@ -190,7 +197,7 @@
       "status_tramitacao": "2026-12-23T22:28:18.986Z",
       "autores": "2026-12-25T12:30:46.656Z"
     },
-    "ultima_requisicao": "2026-12-29T13:41:18.797Z",
+    "ultima_requisicao": "2026-12-31T00:01:13.196Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-29T13:41:33.772Z",
-  "ultima_execucao": "2026-12-29T13:41:18.265Z",
+  "atualizado_em": "2026-12-31T00:12:25.642Z",
+  "ultima_execucao": "2026-12-30T23:53:02.507Z",
   "uf": "RS",
   "casa": "cm-acegua",
   "orgao": "Câmara Municipal de Aceguá",
   "host": "sapl.acegua.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-29"
+    "fim": "2026-12-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Aceguá (API REST pública)",
       "url": "https://sapl.acegua.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Aceguá",
-      "acessado_em": "2026-12-29"
+      "acessado_em": "2026-12-30"
     }
   ],
   "robots": {
-    "sapl.acegua.rs.leg.br": null
+    "sapl.acegua.rs.leg.br": {
+      "lido_em": "2026-12-30T23:53:02.507Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,14 +81,14 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1425,
+    "proposicoes": 1430,
     "normas": 308,
     "sessoes": 205,
-    "itens_pauta": 1377,
+    "itens_pauta": 1380,
     "votacoes": 406,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 104,
-      "inexistentes-na-fonte": 296,
+      "inexistentes-na-fonte": 299,
+      "em-coleta": 101,
       "coletados": 6
     },
     "votos_individuais": 68
@@ -200,13 +207,13 @@
       "mandatos": "2026-12-18T11:48:00.673Z",
       "tipos_norma": "2026-12-20T11:16:36.516Z",
       "tipos_sessao": "2026-12-27T21:59:12.974Z",
-      "partidos": "2026-11-25T02:00:26.845Z",
+      "partidos": "2026-12-31T00:12:25.642Z",
       "filiacoes": "2026-11-28T01:05:09.549Z",
       "parlamentares": "2026-11-29T14:42:32.970Z",
       "status_tramitacao": "2026-12-01T08:18:38.035Z",
       "autores": "2026-12-08T06:28:23.305Z"
     },
-    "ultima_requisicao": "2026-12-29T13:41:18.265Z",
+    "ultima_requisicao": "2026-12-31T00:12:22.287Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-29T13:41:30.813Z",
-  "ultima_execucao": "2026-12-29T13:41:18.541Z",
+  "atualizado_em": "2026-12-31T00:04:25.161Z",
+  "ultima_execucao": "2026-12-30T23:53:03.102Z",
   "uf": "RO",
   "casa": "cm-alta-floresta-doeste",
   "orgao": "Câmara Municipal de Alta Floresta D'Oeste",
   "host": "sapl.altaflorestadoeste.ro.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-29"
+    "fim": "2026-12-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Alta Floresta D'Oeste (API REST pública)",
       "url": "https://sapl.altaflorestadoeste.ro.leg.br/api/",
       "orgao": "Câmara Municipal de Alta Floresta D'Oeste",
-      "acessado_em": "2026-12-29"
+      "acessado_em": "2026-12-30"
     }
   ],
   "robots": {
-    "sapl.altaflorestadoeste.ro.leg.br": null
+    "sapl.altaflorestadoeste.ro.leg.br": {
+      "lido_em": "2026-12-30T23:53:03.102Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -76,43 +83,43 @@
     "parlamentares_em_exercicio": 10,
     "proposicoes": 767,
     "normas": 4,
-    "sessoes": 197,
+    "sessoes": 198,
     "itens_pauta": 917,
-    "votacoes": 473,
+    "votacoes": 482,
     "votacoes_por_situacao_dos_votos": {
       "inexistentes-na-fonte": 108,
-      "coletados": 362,
+      "coletados": 371,
       "nao-se-aplica": 3
     },
-    "votos_individuais": 2864
+    "votos_individuais": 2945
   },
   "cursor": {
     "fluxos": {
       "registrovotacao": {
         "faixas": [
           {
-            "hi": 484,
+            "hi": 493,
             "lo": 1,
-            "n": 473,
+            "n": 482,
             "lo_data": "2023-12-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 473
+        "total_fonte": 482
       },
       "votoparlamentar": {
         "faixas": [
           {
-            "hi": 3871,
+            "hi": 3952,
             "lo": 944,
-            "n": 2864,
+            "n": 2945,
             "lo_data": "2024-11-12"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 3781
+        "total_fonte": 3862
       },
       "ordemdia": {
         "faixas": [
@@ -143,15 +150,15 @@
       "sessaoplenaria": {
         "faixas": [
           {
-            "hi": 209,
+            "hi": 210,
             "lo": 1,
-            "n": 197,
+            "n": 198,
             "lo_data": "2023-07-13"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 197
+        "total_fonte": 198
       },
       "materialegislativa": {
         "faixas": [
@@ -199,14 +206,14 @@
       "tipos_materia": "2026-12-22T13:00:30.748Z",
       "mandatos": "2026-12-23T22:31:19.529Z",
       "tipos_norma": "2026-12-27T21:51:08.359Z",
-      "tipos_sessao": "2026-11-21T13:53:25.594Z",
+      "tipos_sessao": "2026-12-31T00:04:25.160Z",
       "partidos": "2026-11-23T16:26:54.484Z",
       "filiacoes": "2026-11-25T02:00:27.290Z",
       "parlamentares": "2026-11-28T01:05:11.952Z",
       "status_tramitacao": "2026-11-29T14:40:31.384Z",
       "autores": "2026-12-01T08:10:34.899Z"
     },
-    "ultima_requisicao": "2026-12-29T13:41:18.541Z",
+    "ultima_requisicao": "2026-12-31T00:04:16.325Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

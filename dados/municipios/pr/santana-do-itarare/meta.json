@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-29T13:41:41.806Z",
-  "ultima_execucao": "2026-12-29T13:41:17.427Z",
+  "atualizado_em": "2026-12-31T00:12:27.709Z",
+  "ultima_execucao": "2026-12-30T23:53:01.387Z",
   "uf": "PR",
   "casa": "cm-santana-do-itarare",
   "orgao": "Câmara Municipal de Santana do Itararé",
   "host": "sapl.santanadoitarare.pr.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-29"
+    "fim": "2026-12-30"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Santana do Itararé (API REST pública)",
       "url": "https://sapl.santanadoitarare.pr.leg.br/api/",
       "orgao": "Câmara Municipal de Santana do Itararé",
-      "acessado_em": "2026-12-29"
+      "acessado_em": "2026-12-30"
     }
   ],
   "robots": {
-    "sapl.santanadoitarare.pr.leg.br": null
+    "sapl.santanadoitarare.pr.leg.br": {
+      "lido_em": "2026-12-30T23:53:01.387Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -74,7 +81,7 @@
   "contagens": {
     "parlamentares": 10,
     "parlamentares_em_exercicio": 9,
-    "proposicoes": 1008,
+    "proposicoes": 1016,
     "normas": 486,
     "sessoes": 205,
     "itens_pauta": 780,
@@ -202,12 +209,12 @@
       "tipos_norma": "2026-12-24T22:36:21.185Z",
       "tipos_sessao": "2026-12-26T12:08:02.985Z",
       "partidos": "2026-12-27T21:59:10.667Z",
-      "filiacoes": "2026-12-03T05:30:38.858Z",
+      "filiacoes": "2026-12-31T00:12:27.709Z",
       "parlamentares": "2026-12-05T00:38:33.373Z",
       "status_tramitacao": "2026-12-06T15:09:23.990Z",
       "autores": "2026-12-08T06:29:21.325Z"
     },
-    "ultima_requisicao": "2026-12-29T13:41:17.427Z",
+    "ultima_requisicao": "2026-12-31T00:12:22.281Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
