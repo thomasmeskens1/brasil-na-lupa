@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-30T12:58:41.862Z",
-  "ultima_execucao": "2026-12-30T12:58:24.004Z",
+  "atualizado_em": "2027-01-01T14:07:36.198Z",
+  "ultima_execucao": "2027-01-01T13:48:10.417Z",
   "uf": "RS",
   "casa": "cm-paraiso-do-sul",
   "orgao": "Câmara Municipal de Paraíso do Sul",
   "host": "sapl.paraisodosul.rs.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-30"
+    "fim": "2027-01-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Paraíso do Sul (API REST pública)",
       "url": "https://sapl.paraisodosul.rs.leg.br/api/",
       "orgao": "Câmara Municipal de Paraíso do Sul",
-      "acessado_em": "2026-12-30"
+      "acessado_em": "2027-01-01"
     }
   ],
   "robots": {
-    "sapl.paraisodosul.rs.leg.br": null
+    "sapl.paraisodosul.rs.leg.br": {
+      "lido_em": "2027-01-01T13:48:10.417Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 20,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -75,13 +82,13 @@
     "parlamentares": 14,
     "parlamentares_em_exercicio": 14,
     "proposicoes": 615,
-    "normas": 198,
+    "normas": 214,
     "sessoes": 205,
-    "itens_pauta": 772,
+    "itens_pauta": 780,
     "votacoes": 102,
     "votacoes_por_situacao_dos_votos": {
-      "em-coleta": 51,
-      "inexistentes-na-fonte": 51
+      "em-coleta": 43,
+      "inexistentes-na-fonte": 59
     },
     "votos_individuais": 17
   },
@@ -168,15 +175,15 @@
       "normajuridica": {
         "faixas": [
           {
-            "hi": 1985,
+            "hi": 2001,
             "lo": 1787,
-            "n": 198,
+            "n": 214,
             "lo_data": "2018-09-17"
           }
         ],
         "concluido": true,
         "tamanho_pagina": 100,
-        "total_fonte": 1956
+        "total_fonte": 1972
       },
       "tramitacao": {
         "faixas": [
@@ -195,7 +202,7 @@
     "tabelas_em": {
       "legislaturas": "2026-12-24T22:36:13.075Z",
       "tipos_resultado": "2026-12-26T12:07:50.700Z",
-      "tipos_materia": "2026-11-20T23:46:07.488Z",
+      "tipos_materia": "2027-01-01T14:07:36.198Z",
       "mandatos": "2026-11-22T13:46:53.771Z",
       "tipos_norma": "2026-12-06T15:09:17.245Z",
       "tipos_sessao": "2026-12-08T06:28:13.319Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-22T00:13:09.519Z",
       "autores": "2026-12-23T12:48:08.113Z"
     },
-    "ultima_requisicao": "2026-12-30T12:58:24.004Z",
+    "ultima_requisicao": "2027-01-01T14:07:32.876Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }

@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-30T12:58:43.627Z",
-  "ultima_execucao": "2026-12-30T12:58:24.203Z",
+  "atualizado_em": "2027-01-01T13:59:35.292Z",
+  "ultima_execucao": "2027-01-01T13:48:10.670Z",
   "uf": "RN",
   "casa": "cm-parelhas",
   "orgao": "Câmara Municipal de Parelhas",
   "host": "sapl.parelhas.rn.leg.br",
   "periodo": {
     "inicio": "2025-01-01",
-    "fim": "2026-12-30"
+    "fim": "2027-01-01"
   },
   "modo": "incremental",
   "fontes": [
@@ -15,17 +15,24 @@
       "titulo": "SAPL — Câmara Municipal de Parelhas (API REST pública)",
       "url": "https://sapl.parelhas.rn.leg.br/api/",
       "orgao": "Câmara Municipal de Parelhas",
-      "acessado_em": "2026-12-30"
+      "acessado_em": "2027-01-01"
     }
   ],
   "robots": {
-    "sapl.parelhas.rn.leg.br": null
+    "sapl.parelhas.rn.leg.br": {
+      "lido_em": "2027-01-01T13:48:10.670Z",
+      "status": 200,
+      "crawl_delay_s": 60,
+      "intervalo_usado_s": 61,
+      "disallow": [
+        "/materia/docacessorio/pdf/*",
+        "/materia/docacessorio/zip/*"
+      ]
+    }
   },
   "execucao": {
-    "requisicoes": 1,
-    "falhas": [
-      "robots.txt: fetch failed"
-    ]
+    "requisicoes": 12,
+    "falhas": []
   },
   "cobertura": {
     "registrovotacao": {
@@ -194,7 +201,7 @@
     },
     "tabelas_em": {
       "legislaturas": "2026-12-27T21:50:55.964Z",
-      "tipos_resultado": "2026-11-18T00:21:22.382Z",
+      "tipos_resultado": "2027-01-01T13:59:35.291Z",
       "tipos_materia": "2026-12-05T00:39:28.167Z",
       "mandatos": "2026-12-06T15:01:10.296Z",
       "tipos_norma": "2026-12-08T06:20:07.104Z",
@@ -205,7 +212,7 @@
       "status_tramitacao": "2026-12-24T22:30:07.760Z",
       "autores": "2026-12-26T11:59:46.732Z"
     },
-    "ultima_requisicao": "2026-12-30T12:58:24.203Z",
+    "ultima_requisicao": "2027-01-01T13:59:24.558Z",
     "pendencias_inexistentes": [],
     "page_size_solicitado": 1000
   }
